@@ -1,0 +1,48 @@
+# Mini-projet NoSQL - Base de données orientée graphe "Bibliothèque" (Neo4j)
+# + intégration dans l'écosystème Big Data (Apache Hive).
+#
+# Démarrage :   docker compose up -d
+# Neo4j Browser : http://localhost:7474   (utilisateur neo4j / mot de passe : biblio2026)
+# HiveServer2   : jdbc:hive2://localhost:10000   (interface web : http://localhost:10002)
+#
+# Le mot de passe ci-dessous est un mot de passe de démonstration pour un
+# environnement local de TP ; il ne doit pas être réutilisé ailleurs.
+
+services:
+  neo4j:
+    image: neo4j:5.26-community
+    container_name: biblio_neo4j
+    ports:
+      - "7474:7474"   # Neo4j Browser (HTTP)
+      - "7687:7687"   # protocole Bolt (drivers, cypher-shell)
+    environment:
+      NEO4J_AUTH: neo4j/biblio2026
+      NEO4J_server_memory_heap_initial__size: 512m
+      NEO4J_server_memory_heap_max__size: 1G
+      NEO4J_server_memory_pagecache_size: 512m
+      NEO4J_dbms_security_allow__csv__import__from__file__urls: "true"
+    volumes:
+      - neo4j_data:/data
+      - ./donnees/import:/import          # fichiers CSV lus par LOAD CSV
+      - ./cypher:/cypher                  # scripts Cypher (cypher-shell -f)
+    healthcheck:
+      test: ["CMD-SHELL", "cypher-shell -u neo4j -p biblio2026 'RETURN 1' || exit 1"]
+      interval: 10s
+      timeout: 10s
+      retries: 20
+
+  hive:
+    image: apache/hive:4.0.1
+    container_name: biblio_hive
+    profiles: ["bigdata"]               # démarré avec : docker compose --profile bigdata up -d
+    ports:
+      - "10000:10000"  # HiveServer2 (JDBC / beeline)
+      - "10002:10002"  # interface web HiveServer2
+    environment:
+      SERVICE_NAME: hiveserver2         # metastore Derby embarqué, comme dans le TP Hive
+    volumes:
+      - ./bigdata/export:/data/bibliotheque   # CSV exportés depuis Neo4j
+      - ./bigdata/hive:/scripts               # scripts HiveQL
+
+volumes:
+  neo4j_data:

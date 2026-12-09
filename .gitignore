@@ -1,0 +1,13 @@
+# Environnement Python
+.venv/
+__pycache__/
+*.pyc
+
+# Fichiers produits par l'export Neo4j -> Hive (régénérés par scripts/exporter_vers_hive.py)
+bigdata/export/
+
+# Fichiers temporaires Word / système
+~$*
+*.tmp
+Thumbs.db
+desktop.ini
