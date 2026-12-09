@@ -11,3 +11,8 @@ bigdata/export/
 *.tmp
 Thumbs.db
 desktop.ini
+
+# Rapport remis au professeur : non publié dans le dépôt
+rapport/
+scripts/generer_rapport.py
+scripts/exporter_pdf.ps1
