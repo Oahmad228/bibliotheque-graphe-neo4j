@@ -1,0 +1,109 @@
++-------------+------------+
+| table_hive  | nb_lignes  |
++-------------+------------+
+| livres      | 2522       |
+| emprunts    | 41362      |
+| notes       | 10196      |
++-------------+------------+
++-------------+
+|  partition  |
++-------------+
+| annee=2024  |
+| annee=2025  |
+| annee=2026  |
++-------------+
++--------+---------------------+--------------+
+| annee  |       domaine       | nb_emprunts  |
++--------+---------------------+--------------+
+| 2024   | Économie & Gestion  | 1912         |
+| 2024   | Informatique        | 1898         |
+| 2024   | Sciences humaines   | 1782         |
+| 2024   | Sciences            | 1762         |
+| 2024   | Jeunesse            | 1661         |
+| 2024   | Arts                | 1522         |
+| 2024   | Littérature         | 1357         |
+| 2025   | Économie & Gestion  | 2350         |
+| 2025   | Informatique        | 2283         |
+| 2025   | Sciences humaines   | 2237         |
+| 2025   | Sciences            | 2096         |
+| 2025   | Jeunesse            | 1859         |
+| 2025   | Arts                | 1857         |
+| 2025   | Littérature         | 1694         |
+| 2026   | Informatique        | 2490         |
+| 2026   | Économie & Gestion  | 2488         |
+| 2026   | Sciences humaines   | 2400         |
+| 2026   | Sciences            | 2262         |
+| 2026   | Jeunesse            | 1871         |
+| 2026   | Arts                | 1796         |
+| 2026   | Littérature         | 1785         |
++--------+---------------------+--------------+
++----------------+-----------+------------+------------------+---------------------+
+| type_adherent  | emprunts  | en_retard  | taux_retard_pct  | retard_moyen_jours  |
++----------------+-----------+------------+------------------+---------------------+
+| Externe        | 8169      | 1943       | 23.8             | 20.3                |
+| Etudiant       | 28627     | 4279       | 14.9             | 20.3                |
+| Enseignant     | 4566      | 388        | 8.5              | 20.7                |
++----------------+-----------+------------+------------------+---------------------+
++-------------------------------------+-------+----------------------------------------------------+--------------+
+|                site                 | rang  |                       titre                        | nb_emprunts  |
++-------------------------------------+-------+----------------------------------------------------+--------------+
+| Annexe Lettres & Sciences Humaines  | 1     | Introduction à la mécanique quantique : études de cas | 122          |
+| Annexe Lettres & Sciences Humaines  | 2     | Retour vers l'aube                                 | 77           |
+| Annexe Lettres & Sciences Humaines  | 3     | La musique gnaoua : une histoire — repères         | 70           |
+| Annexe Sciences & Techniques        | 1     | Après l'hiver : perspectives                       | 307          |
+| Annexe Sciences & Techniques        | 2     | Introduction à la mécanique quantique : études de cas | 167          |
+| Annexe Sciences & Techniques        | 3     | Sapiens : une brève histoire de l'humanité         | 148          |
+| Bibliothèque Centrale               | 1     | Le Petit Prince                                    | 202          |
+| Bibliothèque Centrale               | 2     | L'analyse pour l'ingénieur : études de cas         | 199          |
+| Bibliothèque Centrale               | 3     | La tortue et le grand voyage : enjeux et débats    | 118          |
+| Médiathèque Gueliz                  | 1     | Regards sur le zellige : le récit                  | 129          |
+| Médiathèque Gueliz                  | 2     | Regards sur la photographie : édition augmentée    | 114          |
+| Médiathèque Gueliz                  | 3     | L'art et Majorelle                                 | 113          |
+| Médiathèque Maarif                  | 1     | Introduction à Cassandra : études de cas           | 134          |
+| Médiathèque Maarif                  | 2     | Petit Lion et le grand voyage : enjeux et débats   | 105          |
+| Médiathèque Maarif                  | 3     | Regards sur la photographie : édition augmentée    | 101          |
+| Point Lecture Agdal                 | 1     | La tortue et le grand voyage : enjeux et débats    | 159          |
+| Point Lecture Agdal                 | 2     | Al-Muqaddima (Discours sur l'histoire universelle) | 64           |
+| Point Lecture Agdal                 | 3     | Fondements de la topologie                         | 48           |
++-------------------------------------+-------+----------------------------------------------------+--------------+
++---------------------+----------------------+----------------------+
+|       domaine       | duree_moyenne_jours  | duree_mediane_jours  |
++---------------------+----------------------+----------------------+
+| Jeunesse            | 16.2                 | 13.0                 |
+| Sciences            | 16.1                 | 13.0                 |
+| Économie & Gestion  | 16.0                 | 13.0                 |
+| Littérature         | 15.9                 | 13.0                 |
+| Arts                | 15.8                 | 13.0                 |
+| Informatique        | 15.8                 | 13.0                 |
+| Sciences humaines   | 15.8                 | 13.0                 |
++---------------------+----------------------+----------------------+
++-------------------------------------+--------+-------+----------------------+
+|                site                 | annee  |  nb   | nb_annee_precedente  |
++-------------------------------------+--------+-------+----------------------+
+| Annexe Lettres & Sciences Humaines  | 2024   | 1585  | NULL                 |
+| Annexe Lettres & Sciences Humaines  | 2025   | 1966  | 1585                 |
+| Annexe Lettres & Sciences Humaines  | 2026   | 1997  | 1966                 |
+| Annexe Sciences & Techniques        | 2024   | 2403  | NULL                 |
+| Annexe Sciences & Techniques        | 2025   | 2939  | 2403                 |
+| Annexe Sciences & Techniques        | 2026   | 3045  | 2939                 |
+| Bibliothèque Centrale               | 2024   | 3190  | NULL                 |
+| Bibliothèque Centrale               | 2025   | 3934  | 3190                 |
+| Bibliothèque Centrale               | 2026   | 4166  | 3934                 |
+| Médiathèque Gueliz                  | 2024   | 1645  | NULL                 |
+| Médiathèque Gueliz                  | 2025   | 1896  | 1645                 |
+| Médiathèque Gueliz                  | 2026   | 2001  | 1896                 |
+| Médiathèque Maarif                  | 2024   | 2309  | NULL                 |
+| Médiathèque Maarif                  | 2025   | 2707  | 2309                 |
+| Médiathèque Maarif                  | 2026   | 2914  | 2707                 |
+| Point Lecture Agdal                 | 2024   | 762   | NULL                 |
+| Point Lecture Agdal                 | 2025   | 934   | 762                  |
+| Point Lecture Agdal                 | 2026   | 969   | 934                  |
++-------------------------------------+--------+-------+----------------------+
++---------------------+------------+---------------+----------+
+|    connectivite     | nb_livres  | note_moyenne  | nb_avis  |
++---------------------+------------+---------------+----------+
+| 1. >= 500 voisins   | 308        | 3.97          | 5804     |
+| 2. 200-499 voisins  | 824        | 3.34          | 3115     |
+| 3. 50-199 voisins   | 967        | 3.3           | 1162     |
+| 4. < 50 voisins     | 423        | 3.23          | 115      |
++---------------------+------------+---------------+----------+
