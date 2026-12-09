@@ -1,0 +1,2523 @@
+id_livre,titre,annee_publication,langue,nb_pages,id_categorie,id_editeur
+L0001,Les Misérables,1862,fr,1900,C02,E02
+L0002,Notre-Dame de Paris,1831,fr,940,C02,E02
+L0003,L'Étranger,1942,fr,185,C02,E01
+L0004,La Peste,1947,fr,352,C02,E01
+L0005,Le Petit Prince,1943,fr,120,C52,E01
+L0006,1984,1949,fr,400,C06,E01
+L0007,La Ferme des animaux,1945,fr,150,C02,E01
+L0008,Le Passé simple,1954,fr,280,C05,E04
+L0009,La Nuit sacrée,1987,fr,190,C05,E03
+L0010,L'Enfant de sable,1985,fr,210,C05,E03
+L0011,Impasse des deux palais,1956,fr,590,C02,E02
+L0012,Cent ans de solitude,1967,fr,460,C02,E03
+L0013,Chanson douce,2016,fr,240,C02,E01
+L0014,Sapiens : une brève histoire de l'humanité,2011,fr,512,C31,E05
+L0015,"The Art of Computer Programming, Vol. 1",1968,en,672,C21,E06
+L0016,Introduction to Algorithms,1990,en,1312,C21,E07
+L0017,The C Programming Language,1978,en,272,C22,E08
+L0018,Deep Learning,2016,en,800,C26,E07
+L0019,Designing Data-Intensive Applications,2017,en,616,C23,E09
+L0020,Hadoop: The Definitive Guide,2009,en,756,C25,E09
+L0021,Graph Databases,2013,en,224,C24,E09
+L0022,Al-Muqaddima (Discours sur l'histoire universelle),1377,fr,1100,C31,E10
+L0023,Réussir l'entrepreneuriat,2022,en,179,C41,E01
+L0024,Kafka par la pratique,2002,en,208,C26,E02
+L0025,Les statistiques : cours et exercices,2021,fr,679,C14,E07
+L0026,Maîtriser TCP/IP,1971,en,781,C22,E01
+L0027,Penser la mémoire collective,1978,en,826,C32,E06
+L0028,La stratégie au Maroc,1963,fr,584,C44,E16
+L0029,Manuel de la stratégie,2023,en,251,C42,E02
+L0030,Introduction à la chimie organique,2008,fr,439,C13,E23
+L0031,Majorelle : une histoire,1971,fr,291,C63,E14
+L0032,Les chemins de l'enfance,2024,fr,345,C04,E01
+L0033,La musique gnaoua : une histoire,1965,fr,794,C61,E11
+L0034,Une saison pour la caravane,2016,fr,737,C04,E08
+L0035,Maîtriser Spark,1969,en,604,C22,E17
+L0036,La finance islamique : théorie et pratique,1980,ar,755,C43,E02
+L0037,Introduction aux réseaux de neurones,2009,fr,135,C25,E08
+L0038,Maîtriser le NLP,2025,en,534,C24,E10
+L0039,Lettres de la frontière,1985,ar,353,C04,E17
+L0040,Retour vers Essaouira,2019,fr,362,C05,E13
+L0041,Après la mer,2003,fr,446,C06,E25
+L0042,Maîtriser Kubernetes,2002,fr,121,C21,E07
+L0043,Les probabilités pour l'ingénieur,2003,en,705,C13,E14
+L0044,Les clés de la gestion de projet,2022,fr,259,C43,E09
+L0045,Tanger en héritage,2000,fr,481,C03,E07
+L0046,Le silence de Fès,1990,fr,162,C05,E05
+L0047,Découvrir le zellige,2024,ar,408,C63,E02
+L0048,Penser la conscience,2021,fr,600,C32,E19
+L0049,Précis de la chimie organique,2021,fr,579,C13,E16
+L0050,Petit Lion et le grand voyage,2011,fr,112,C51,E24
+L0051,Introduction aux graphes,1977,fr,350,C24,E06
+L0052,La pluie en héritage,2007,fr,213,C07,E12
+L0053,Petit Lion et le grand voyage : regards croisés,1970,fr,89,C53,E07
+L0054,Regards sur la photographie,2010,en,406,C62,E25
+L0055,La comptabilité : théorie et pratique,1987,en,278,C43,E18
+L0056,L'optique : cours et exercices,2021,fr,233,C14,E13
+L0057,Sami et Lina apprend à lire,1982,en,113,C53,E18
+L0058,Les probabilités pour l'ingénieur : carnets,2003,fr,390,C12,E22
+L0059,Les chemins de l'oubli,2022,fr,161,C06,E25
+L0060,Introduction à MongoDB,2024,fr,157,C24,E17
+L0061,Regards sur la photographie : perspectives,1991,ar,775,C63,E05
+L0062,La topologie : cours et exercices,2011,fr,465,C12,E14
+L0063,Le commerce international : théorie et pratique,1968,fr,716,C43,E20
+L0064,Introduction à Hadoop,1994,en,347,C24,E14
+L0065,Nour apprend à lire,2007,en,101,C53,E14
+L0066,Le silence de Fès : enjeux et débats,2019,fr,126,C04,E18
+L0067,La génétique : cours et exercices,2014,fr,284,C11,E19
+L0068,Essai sur la Méditerranée,2021,fr,766,C31,E26
+L0069,Les clés de la fiscalité,1962,fr,766,C42,E14
+L0070,L'algèbre linéaire : cours et exercices,1975,en,521,C14,E16
+L0071,La mémoire en héritage,1965,en,602,C05,E16
+L0072,L'entrepreneuriat : théorie et pratique,2019,fr,232,C45,E01
+L0073,La liberté : une enquête,2011,fr,288,C34,E16
+L0074,Les chemins de Fès,2024,fr,300,C05,E17
+L0075,Apprendre SQL en 30 jours,2011,en,405,C24,E14
+L0076,La mémoire collective : une enquête,1974,fr,473,C33,E26
+L0077,Les probabilités pour l'ingénieur : édition de poche,1991,fr,810,C13,E07
+L0078,Réussir la finance islamique,1964,ar,730,C41,E15
+L0079,Manuel du marketing digital,2005,fr,675,C43,E05
+L0080,Introduction à Hadoop : édition augmentée,2024,en,563,C26,E08
+L0081,L'apprentissage automatique : niveau avancé,2005,fr,419,C22,E19
+L0082,Les aventures de Petit Lion,2007,ar,82,C51,E09
+L0083,Java : le guide complet,2005,fr,478,C24,E16
+L0084,Une saison pour l'aube,2014,ar,271,C05,E22
+L0085,Les clés de la gestion de projet : études de cas,2000,en,326,C41,E16
+L0086,Une saison pour la médina,1979,fr,322,C05,E23
+L0087,Le secret de Nour,2021,en,103,C51,E19
+L0088,La lune apprend à lire,2013,fr,60,C52,E05
+L0089,Manuel du marketing digital : approche critique,1997,fr,248,C43,E24
+L0090,Apprendre les algorithmes en 30 jours,2010,fr,803,C24,E25
+L0091,Lettres de l'hiver,2023,en,661,C07,E19
+L0092,Apprendre SQL en 30 jours : regards croisés,1966,fr,331,C27,E02
+L0093,Introduction à la cybersécurité,1984,en,143,C21,E24
+L0094,Précis des statistiques,2000,fr,136,C14,E08
+L0095,Les clés de l'entrepreneuriat,2014,ar,346,C41,E16
+L0096,Les clés de la stratégie,1973,en,592,C42,E03
+L0097,Les chemins de la frontière,2016,ar,465,C06,E12
+L0098,Fondements de la chimie organique,2023,fr,558,C11,E04
+L0099,Apprendre les algorithmes en 30 jours : édition augmentée,2013,en,831,C27,E04
+L0100,Lettres de Tanger,1984,fr,215,C06,E10
+L0101,La mécanique quantique : cours et exercices,2013,ar,123,C12,E18
+L0102,Cassandra : le guide complet,2024,en,309,C25,E16
+L0103,Retour vers Mogador,2020,fr,544,C06,E11
+L0104,Java par la pratique,1987,en,229,C26,E01
+L0105,La ville : une enquête,2007,fr,487,C33,E05
+L0106,La comptabilité : théorie et pratique — nouvelle édition,1975,ar,455,C41,E18
+L0107,Précis de la thermodynamique,2007,fr,241,C11,E24
+L0108,Après Essaouira,1974,fr,575,C05,E02
+L0109,Introduction à MongoDB : édition de poche,2003,fr,127,C24,E13
+L0110,Fondements de l'écologie,2011,fr,205,C12,E05
+L0111,Kubernetes : le guide complet,2019,en,644,C22,E05
+L0112,Les aventures des étoiles,1995,ar,56,C53,E02
+L0113,Retour vers la pluie,2003,fr,788,C06,E06
+L0114,Fondements de la biochimie,1971,fr,397,C12,E17
+L0115,Penser la ville,2001,en,477,C31,E09
+L0116,Introduction aux microservices,2021,en,259,C25,E02
+L0117,La stratégie au Maroc : édition de poche,2019,en,833,C42,E15
+L0118,Lettres de la mémoire,2014,ar,373,C03,E23
+L0119,Après Fès,2000,ar,437,C05,E05
+L0120,La ville : une enquête — carnets,2021,fr,158,C34,E16
+L0121,Penser la modernité,2013,ar,215,C31,E21
+L0122,Le silence de l'enfance,1994,ar,106,C03,E21
+L0123,Les chemins de la caravane,2002,ar,420,C04,E09
+L0124,Nour apprend à lire : études de cas,2012,ar,98,C53,E20
+L0125,Une saison pour la médina : études de cas,1966,ar,775,C03,E21
+L0126,Maîtriser Hadoop,2001,fr,463,C24,E05
+L0127,Retour vers l'exil,2008,ar,787,C04,E11
+L0128,L'Empire almohade : une enquête,1973,fr,694,C33,E01
+L0129,La fiscalité : théorie et pratique,2022,fr,536,C42,E12
+L0130,Hadoop : niveau avancé,1982,en,308,C21,E02
+L0131,Les probabilités : cours et exercices,2020,en,197,C13,E13
+L0132,Cassandra par la pratique,2005,fr,554,C24,E05
+L0133,Apprendre Java en 30 jours,2017,en,281,C21,E08
+L0134,Une saison pour Fès,2022,ar,217,C04,E26
+L0135,Précis de l'analyse,1978,ar,678,C12,E11
+L0136,Le Maghreb : une enquête,1989,en,830,C32,E22
+L0137,Regards sur l'impressionnisme,1966,en,515,C61,E10
+L0138,Introduction à l'optique,1967,fr,752,C12,E12
+L0139,Maîtriser Java,2007,en,437,C21,E17
+L0140,Introduction à la cybersécurité : approche critique,2025,fr,451,C26,E23
+L0141,Le secret de la tortue,2019,en,103,C51,E21
+L0142,Les probabilités pour l'ingénieur : édition augmentée,1981,fr,278,C13,E17
+L0143,Les chemins de l'aube,2015,fr,202,C04,E24
+L0144,Les aventures de la tortue,2020,fr,50,C51,E14
+L0145,Apprendre Hadoop en 30 jours,2021,fr,511,C22,E25
+L0146,Une saison pour l'enfance,2002,fr,146,C03,E12
+L0147,Retour vers la frontière,1996,fr,420,C03,E13
+L0148,Les chemins de Tanger,2024,ar,798,C05,E07
+L0149,La comptabilité : théorie et pratique — approche critique,1980,fr,417,C41,E26
+L0150,Fondements de la thermodynamique,2002,fr,790,C11,E12
+L0151,Le secret de Sami et Lina,2022,en,97,C52,E09
+L0152,Manuel de la gestion de projet,1962,fr,775,C44,E21
+L0153,Maîtriser le cloud,1963,fr,144,C22,E07
+L0154,Une saison pour la médina : notions essentielles,2023,fr,127,C05,E07
+L0155,Les microservices : niveau avancé,2010,fr,649,C22,E03
+L0156,Les chemins de la poussière,2000,en,841,C07,E08
+L0157,La musique gnaoua : une histoire — édition de poche,2026,ar,773,C63,E16
+L0158,Manuel du marketing digital : édition de poche,2019,ar,332,C41,E06
+L0159,Le secret du dragon de l'Atlas,2012,fr,74,C52,E16
+L0160,Retour vers la poussière,2020,fr,386,C03,E15
+L0161,Manuel de la gouvernance,2016,fr,640,C41,E03
+L0162,Lettres de la frontière : notions essentielles,1964,fr,744,C04,E19
+L0163,Introduction à SQL,2019,fr,635,C25,E09
+L0164,Histoire des migrations,2015,fr,507,C34,E16
+L0165,Lettres de la mer,2011,ar,188,C06,E24
+L0166,Regards sur le zellige,2003,fr,391,C61,E10
+L0167,Après l'oubli,2005,fr,219,C05,E13
+L0168,Histoire de la Méditerranée,2021,fr,96,C34,E06
+L0169,Nour apprend à lire : édition augmentée,2014,fr,85,C51,E02
+L0170,Les réseaux de neurones : le guide complet,2016,en,276,C27,E18
+L0171,Manuel de l'économie circulaire,2008,ar,240,C42,E21
+L0172,Les clés de l'économie circulaire,1987,fr,368,C44,E04
+L0173,La mémoire en héritage : regards croisés,2002,ar,748,C06,E12
+L0174,Lettres de Mogador,2010,fr,211,C05,E02
+L0175,Après la frontière,1978,en,157,C03,E24
+L0176,Une saison pour la mémoire,2004,ar,242,C07,E08
+L0177,Lettres de l'oubli,2010,fr,109,C03,E19
+L0178,Réussir la stratégie,2015,ar,583,C45,E05
+L0179,Après la mémoire,2018,fr,113,C07,E08
+L0180,Linux par la pratique,2021,en,819,C21,E05
+L0181,Les étoiles apprend à lire,2012,fr,71,C52,E16
+L0182,Histoire de la conscience,2004,fr,220,C34,E11
+L0183,Après Tanger,1982,fr,594,C05,E09
+L0184,Le silence de Mogador,2024,fr,614,C07,E12
+L0185,Le silence de l'oubli,1981,fr,232,C04,E05
+L0186,Spark : le guide complet,2022,fr,686,C22,E21
+L0187,Lettres de l'Atlas,2023,fr,134,C05,E07
+L0188,Hadoop par la pratique,2009,fr,325,C21,E15
+L0189,Apprendre les algorithmes en 30 jours : notions essentielles,2009,fr,502,C21,E02
+L0190,Fondements de l'analyse,2017,fr,503,C11,E25
+L0191,Introduction à Kafka,2020,fr,218,C26,E04
+L0192,Retour vers la nuit,1990,fr,392,C03,E18
+L0193,Une saison pour Fès : nouvelle édition,2017,ar,646,C07,E09
+L0194,La Renaissance : une enquête,1960,ar,787,C32,E14
+L0195,Comprendre l'identité,2009,ar,449,C33,E02
+L0196,Kubernetes : niveau avancé,2010,en,274,C24,E19
+L0197,La mécanique quantique : cours et exercices — édition augmentée,1982,ar,713,C11,E06
+L0198,Le secret de Mimi la chatte,1985,fr,55,C52,E17
+L0199,Apprendre Spark en 30 jours,2015,fr,207,C22,E06
+L0200,Fondements de la topologie,2013,en,329,C14,E02
+L0201,Le secret de Petit Lion,2014,ar,76,C52,E21
+L0202,Le droit des affaires : théorie et pratique,2012,fr,492,C44,E12
+L0203,Penser la liberté,2017,fr,456,C32,E06
+L0204,Lettres de la pluie,1962,en,835,C06,E18
+L0205,La caravane en héritage,2020,en,768,C03,E02
+L0206,MongoDB : niveau avancé,2026,en,836,C25,E10
+L0207,L'algèbre linéaire : cours et exercices — enjeux et débats,1999,fr,452,C14,E25
+L0208,La topologie : cours et exercices — études de cas,2024,fr,313,C13,E06
+L0209,Histoire de la mémoire collective,1983,en,562,C31,E06
+L0210,Fondements de la génétique,2009,en,292,C11,E05
+L0211,Introduction aux algorithmes,2026,en,438,C25,E06
+L0212,L'économie circulaire : théorie et pratique,2016,fr,229,C41,E09
+L0213,Les aventures du dragon de l'Atlas,2000,en,112,C51,E09
+L0214,Histoire du Maghreb,2006,fr,733,C33,E05
+L0215,Retour vers Essaouira : enjeux et débats,2022,ar,363,C03,E12
+L0216,Précis de la biochimie,2015,fr,127,C12,E12
+L0217,Introduction au cloud,2019,en,188,C22,E19
+L0218,Spark par la pratique,2026,fr,777,C21,E06
+L0219,La ville : une enquête — édition de poche,1962,en,404,C34,E23
+L0220,Les chemins de l'oubli : notions essentielles,2025,fr,338,C07,E25
+L0221,Le dragon de l'Atlas apprend à lire,2012,en,97,C53,E21
+L0222,Essai sur la Renaissance,2026,fr,504,C33,E08
+L0223,Mogador en héritage,2024,en,215,C04,E04
+L0224,Apprendre Neo4j en 30 jours,2010,fr,91,C26,E12
+L0225,Le Maghreb : une enquête — nouvelle édition,2014,fr,299,C33,E03
+L0226,Penser la modernité : repères,2019,en,667,C32,E17
+L0227,La caravane en héritage : repères,2014,fr,604,C03,E14
+L0228,Réussir la comptabilité,1988,ar,500,C42,E16
+L0229,Une saison pour l'oubli,1999,fr,327,C07,E22
+L0230,Spark : le guide complet — repères,2005,fr,758,C22,E17
+L0231,Le dragon de l'Atlas et le grand voyage,2006,fr,56,C51,E08
+L0232,Réussir la finance islamique : édition de poche,2006,en,287,C43,E15
+L0233,Introduction aux probabilités,2013,fr,496,C11,E10
+L0234,TCP/IP : niveau avancé,2024,fr,613,C21,E03
+L0235,Introduction à Cassandra,1962,fr,381,C26,E25
+L0236,Les algorithmes par la pratique,2021,fr,439,C26,E13
+L0237,Histoire de la conscience : carnets,2023,fr,267,C33,E20
+L0238,Les graphes : niveau avancé,1990,en,414,C24,E15
+L0239,Fondements de la biochimie : enjeux et débats,2009,fr,218,C12,E21
+L0240,Retour vers la caravane,1965,en,483,C06,E01
+L0241,L'entrepreneuriat : théorie et pratique — notions essentielles,2026,en,443,C42,E03
+L0242,Précis de l'écologie,1984,fr,281,C13,E04
+L0243,Lettres de l'aube,2006,ar,472,C06,E18
+L0244,Maîtriser Hadoop : perspectives,2007,fr,501,C22,E24
+L0245,Histoire de l'Andalousie,2002,fr,211,C32,E20
+L0246,Les clés de la gestion de projet : regards croisés,2008,en,325,C41,E18
+L0247,Le zellige : une histoire,2026,en,380,C63,E19
+L0248,Hadoop par la pratique : notions essentielles,1963,en,285,C25,E06
+L0249,Le silence de la frontière,2006,fr,628,C06,E15
+L0250,Le dragon de l'Atlas apprend à lire : études de cas,2026,ar,53,C52,E16
+L0251,Le cinéma marocain : une histoire,2016,ar,251,C61,E03
+L0252,Une saison pour l'enfance : enjeux et débats,2019,fr,288,C06,E19
+L0253,Précis de la thermodynamique : édition de poche,1975,ar,705,C12,E16
+L0254,Introduction au NLP,2011,en,319,C24,E08
+L0255,La cybersécurité : niveau avancé,2005,fr,340,C25,E08
+L0256,Les chemins de la nuit,1977,fr,836,C03,E25
+L0257,TCP/IP : le guide complet,1995,fr,664,C27,E04
+L0258,Après l'exil,1998,fr,329,C06,E13
+L0259,La thermodynamique : cours et exercices,2025,fr,788,C11,E19
+L0260,Introduction à Kubernetes,2021,en,216,C25,E16
+L0261,Le silence de l'Atlas,2021,fr,252,C03,E25
+L0262,Penser la modernité : le récit,2006,fr,406,C33,E14
+L0263,Introduction à Kafka : perspectives,2021,fr,393,C26,E01
+L0264,L'apprentissage automatique par la pratique,1961,fr,223,C21,E21
+L0265,Les aventures de Sami et Lina,1961,fr,44,C51,E06
+L0266,Introduction à Cassandra : repères,2011,en,527,C27,E14
+L0267,Manuel de la stratégie : le récit,2016,fr,148,C45,E24
+L0268,Après l'exil : perspectives,1970,ar,369,C04,E10
+L0269,Maîtriser Java : études de cas,2001,en,477,C27,E13
+L0270,Maîtriser le cloud : le récit,2018,fr,393,C24,E13
+L0271,Penser l'Andalousie,2022,ar,354,C31,E02
+L0272,Les graphes : niveau avancé — nouvelle édition,1964,fr,197,C21,E04
+L0273,L'art et Majorelle,2012,fr,199,C62,E05
+L0274,Après la caravane,2020,fr,514,C06,E05
+L0275,Le dragon de l'Atlas et le grand voyage : nouvelle édition,1969,fr,90,C52,E03
+L0276,Les aventures de Mimi la chatte,2025,fr,99,C53,E03
+L0277,Le silence de la pluie,2017,fr,429,C03,E05
+L0278,Le droit des affaires : théorie et pratique — carnets,2002,en,560,C41,E24
+L0279,Une saison pour l'Atlas,2007,fr,753,C05,E26
+L0280,Les aventures des étoiles : repères,2013,en,57,C53,E19
+L0281,Introduction à TCP/IP,2000,en,166,C27,E06
+L0282,Les réseaux de neurones : le guide complet — enjeux et débats,1998,en,238,C21,E02
+L0283,Précis des statistiques : enjeux et débats,2012,fr,200,C12,E17
+L0284,Le droit des affaires : théorie et pratique — approche critique,1992,fr,525,C45,E12
+L0285,Les chemins de Mogador,1962,fr,213,C07,E18
+L0286,Précis de la génétique,2017,fr,388,C14,E25
+L0287,Manuel de l'économie circulaire : enjeux et débats,2024,fr,500,C43,E06
+L0288,Après Tanger : approche critique,2015,en,623,C05,E10
+L0289,Kafka : niveau avancé,2014,fr,228,C25,E14
+L0290,Essai sur la Renaissance : le récit,2014,fr,196,C33,E06
+L0291,Penser la modernité : édition augmentée,2019,ar,611,C32,E09
+L0292,Python par la pratique,2013,fr,332,C24,E17
+L0293,Après l'Atlas,2018,ar,443,C05,E12
+L0294,MongoDB : niveau avancé — édition de poche,2022,en,721,C21,E06
+L0295,Les chemins de la médina,2009,fr,93,C07,E08
+L0296,Une saison pour l'hiver,1962,ar,667,C05,E04
+L0297,Le droit des affaires au Maroc,1965,fr,549,C42,E20
+L0298,SQL : niveau avancé,1970,fr,310,C24,E02
+L0299,Le silence de l'Atlas : approche critique,2025,fr,163,C03,E07
+L0300,Histoire de la mémoire collective : études de cas,1970,fr,131,C33,E19
+L0301,Comprendre le Maghreb,2020,fr,479,C32,E12
+L0302,Maîtriser Kafka,1962,fr,152,C21,E11
+L0303,Comprendre la Méditerranée,2006,ar,767,C31,E01
+L0304,Retour vers l'exil : enjeux et débats,2003,ar,348,C04,E13
+L0305,Kubernetes : niveau avancé — perspectives,1992,fr,355,C21,E05
+L0306,Une saison pour la mémoire : perspectives,1982,fr,410,C04,E19
+L0307,Fondements de l'écologie : carnets,1965,fr,397,C11,E08
+L0308,Les chemins de la pluie,2026,fr,791,C06,E15
+L0309,Regards sur la photographie : nouvelle édition,1983,ar,387,C61,E13
+L0310,Penser la Méditerranée,2001,ar,828,C32,E10
+L0311,Découvrir la musique gnaoua,2000,ar,256,C62,E03
+L0312,Histoire de la liberté,1979,fr,418,C32,E06
+L0313,Apprendre Java en 30 jours : édition augmentée,2021,fr,841,C24,E16
+L0314,Les chemins de la frontière : édition augmentée,2006,fr,616,C06,E25
+L0315,Retour vers l'exil : édition augmentée,2008,ar,230,C05,E03
+L0316,Les graphes par la pratique,2002,fr,833,C24,E06
+L0317,MongoDB : le guide complet,2011,en,776,C26,E11
+L0318,La génétique pour l'ingénieur,1986,fr,834,C13,E21
+L0319,Les chemins de la pluie : perspectives,2015,ar,762,C07,E08
+L0320,Essai sur la liberté,1988,fr,527,C33,E08
+L0321,L'optique pour l'ingénieur,2026,en,123,C13,E02
+L0322,Retour vers la caravane : édition augmentée,2002,ar,651,C07,E24
+L0323,Après la nuit,2018,ar,373,C03,E24
+L0324,Essai sur l'Empire almohade,1968,fr,651,C33,E04
+L0325,La mer en héritage,2012,fr,109,C06,E16
+L0326,Les chemins de l'aube : études de cas,2001,ar,597,C04,E16
+L0327,Lettres de la poussière,2010,fr,339,C05,E01
+L0328,MongoDB : niveau avancé — carnets,2005,fr,593,C27,E04
+L0329,Apprendre Java en 30 jours : édition de poche,2005,fr,648,C22,E09
+L0330,Le droit des affaires au Maroc : perspectives,2026,fr,445,C44,E04
+L0331,Lettres de la frontière : édition de poche,2025,ar,214,C07,E03
+L0332,Apprendre TCP/IP en 30 jours,2012,en,556,C27,E01
+L0333,La comptabilité : théorie et pratique — édition de poche,2012,fr,746,C41,E01
+L0334,Lettres de la mer : notions essentielles,1963,ar,709,C04,E12
+L0335,Une saison pour l'aube : repères,2003,ar,731,C06,E01
+L0336,Kubernetes par la pratique,1993,en,675,C25,E18
+L0337,Apprendre Spark en 30 jours : repères,2010,en,428,C25,E09
+L0338,Introduction à MongoDB : édition augmentée,2016,en,398,C21,E15
+L0339,Le silence de la médina,1964,fr,392,C07,E09
+L0340,La cybersécurité par la pratique,1961,fr,658,C25,E07
+L0341,Réussir la gouvernance,2007,ar,427,C45,E23
+L0342,La fiscalité : théorie et pratique — carnets,2003,fr,792,C43,E17
+L0343,La liberté : une enquête — carnets,1991,fr,163,C33,E25
+L0344,Java : niveau avancé,2014,fr,760,C24,E06
+L0345,Une saison pour Tanger,2006,fr,722,C04,E02
+L0346,Introduction à l'écologie,2015,ar,555,C13,E20
+L0347,La fiscalité : théorie et pratique — études de cas,2002,fr,553,C45,E13
+L0348,Le chameau bleu apprend à lire,2018,fr,54,C51,E23
+L0349,Les clés de la stratégie : notions essentielles,1997,ar,344,C44,E01
+L0350,L'art et le malhoun,1993,fr,772,C62,E20
+L0351,Manuel de la comptabilité,2006,fr,234,C41,E10
+L0352,Tanger en héritage : édition de poche,2004,fr,721,C06,E03
+L0353,Le silence de la mémoire,2025,ar,742,C07,E23
+L0354,Apprendre TCP/IP en 30 jours : repères,1987,fr,534,C25,E23
+L0355,Après la poussière,2002,fr,264,C05,E22
+L0356,Lettres de la poussière : études de cas,2001,fr,553,C04,E14
+L0357,Introduction aux statistiques,2004,fr,361,C13,E19
+L0358,Une saison pour la nuit,2017,fr,785,C06,E19
+L0359,Les algorithmes : le guide complet,1984,fr,720,C26,E26
+L0360,Les chemins de l'hiver,2018,fr,256,C07,E03
+L0361,Essai sur la modernité,2001,fr,772,C31,E04
+L0362,La lune et le grand voyage,2006,fr,48,C52,E25
+L0363,Python par la pratique : études de cas,2010,fr,515,C21,E15
+L0364,La cybersécurité : le guide complet,2013,fr,583,C24,E24
+L0365,Maîtriser Kafka : approche critique,1989,fr,497,C26,E03
+L0366,Fondements des statistiques,2008,en,236,C13,E12
+L0367,Retour vers l'oubli,1967,fr,299,C07,E10
+L0368,La pluie en héritage : nouvelle édition,2003,ar,269,C07,E23
+L0369,Lettres de Mogador : édition de poche,2012,fr,470,C06,E08
+L0370,Manuel de la stratégie : nouvelle édition,2017,fr,307,C44,E22
+L0371,Une saison pour la mer,2020,ar,399,C03,E13
+L0372,La gestion de projet : théorie et pratique,2021,fr,837,C42,E26
+L0373,La photographie : une histoire,2018,fr,775,C62,E17
+L0374,Le silence de l'oubli : notions essentielles,2019,fr,382,C04,E16
+L0375,Penser l'identité,2006,ar,333,C32,E22
+L0376,L'écologie pour l'ingénieur,1994,fr,697,C11,E14
+L0377,Précis de la mécanique quantique,1969,fr,762,C13,E15
+L0378,Une saison pour la frontière,2017,ar,155,C05,E08
+L0379,Introduction à la topologie,2009,en,545,C11,E11
+L0380,Le silence de l'exil,1984,fr,510,C06,E12
+L0381,Introduction à SQL : le récit,1973,fr,563,C27,E22
+L0382,Les clés du droit des affaires,1977,fr,393,C44,E06
+L0383,Fondements de l'analyse : carnets,1966,ar,789,C11,E03
+L0384,Apprendre Kubernetes en 30 jours,2019,fr,468,C27,E04
+L0385,Lettres de la pluie : études de cas,1967,fr,440,C03,E21
+L0386,La topologie pour l'ingénieur,2026,fr,419,C14,E04
+L0387,Manuel de l'entrepreneuriat,2022,fr,335,C43,E21
+L0388,Lettres d'Essaouira,2010,fr,534,C07,E15
+L0389,Les algorithmes : niveau avancé,2003,fr,316,C26,E10
+L0390,Une saison pour l'exil,2012,fr,704,C06,E17
+L0391,Le secret de Nour : carnets,2017,ar,98,C52,E14
+L0392,Une saison pour la mer : carnets,1967,en,349,C03,E10
+L0393,Une saison pour la frontière : perspectives,2008,fr,719,C06,E15
+L0394,Les chemins de l'Atlas,1963,fr,585,C04,E14
+L0395,Comprendre le Maghreb : édition augmentée,2011,fr,563,C33,E12
+L0396,Une saison pour l'aube : nouvelle édition,2013,fr,250,C06,E12
+L0397,La modernité : une enquête,2019,ar,336,C33,E16
+L0398,Après Essaouira : approche critique,1996,fr,151,C06,E10
+L0399,Introduction à TCP/IP : repères,2007,fr,838,C21,E11
+L0400,Lettres de l'Atlas : approche critique,2000,fr,394,C04,E13
+L0401,Une saison pour l'oubli : notions essentielles,2021,en,545,C04,E03
+L0402,Introduction à Spark,1998,fr,590,C21,E16
+L0403,La génétique : cours et exercices — regards croisés,2024,ar,637,C14,E21
+L0404,L'art et le cinéma marocain,2024,ar,713,C63,E18
+L0405,Les chemins de l'hiver : carnets,2023,ar,708,C07,E14
+L0406,Les chemins de l'enfance : notions essentielles,2019,fr,801,C05,E03
+L0407,Introduction à Kubernetes : nouvelle édition,2024,en,261,C24,E13
+L0408,Apprendre l'apprentissage automatique en 30 jours,1975,fr,212,C26,E03
+L0409,Les chemins de Fès : carnets,2003,en,260,C07,E15
+L0410,Une saison pour la frontière : édition de poche,2005,fr,588,C03,E15
+L0411,Le cloud : le guide complet,2015,en,791,C24,E12
+L0412,Apprendre TCP/IP en 30 jours : regards croisés,2021,fr,792,C27,E17
+L0413,Maîtriser TCP/IP : enjeux et débats,1978,fr,547,C24,E19
+L0414,Réussir la stratégie : approche critique,2019,fr,141,C42,E03
+L0415,La médina en héritage,1982,ar,597,C05,E23
+L0416,L'algèbre linéaire : cours et exercices — repères,1963,fr,585,C11,E16
+L0417,Le secret de Mimi la chatte : notions essentielles,1989,fr,100,C51,E19
+L0418,Le dragon de l'Atlas apprend à lire : perspectives,2022,fr,62,C52,E23
+L0419,Le dragon de l'Atlas apprend à lire : repères,1978,fr,75,C53,E15
+L0420,Maîtriser le NLP : carnets,1972,en,712,C27,E18
+L0421,Les probabilités pour l'ingénieur : nouvelle édition,1970,fr,205,C13,E09
+L0422,Réussir le commerce international,1995,fr,432,C45,E14
+L0423,Essai sur la Renaissance : études de cas,2017,ar,225,C33,E14
+L0424,Linux par la pratique : carnets,1995,en,530,C21,E02
+L0425,Retour vers la frontière : carnets,2020,fr,437,C05,E06
+L0426,Histoire de la liberté : nouvelle édition,2005,ar,524,C32,E26
+L0427,Une saison pour la nuit : nouvelle édition,2007,fr,329,C06,E20
+L0428,Une saison pour Essaouira,2000,en,715,C04,E16
+L0429,Apprendre le cloud en 30 jours,1961,en,172,C26,E06
+L0430,Les clés de la comptabilité,1998,fr,175,C45,E02
+L0431,Spark : le guide complet — nouvelle édition,2012,en,389,C26,E03
+L0432,Retour vers l'oubli : perspectives,1987,fr,420,C04,E05
+L0433,Le silence de la mer,2017,fr,779,C07,E09
+L0434,Comprendre la ville,1966,fr,140,C31,E19
+L0435,L'art et le cinéma marocain : perspectives,2016,ar,496,C62,E03
+L0436,L'apprentissage automatique : niveau avancé — nouvelle édition,2015,fr,534,C22,E03
+L0437,Regards sur le zellige : nouvelle édition,1972,fr,502,C63,E26
+L0438,Le silence de la pluie : édition de poche,1966,ar,320,C03,E04
+L0439,Introduction à l'apprentissage automatique,2014,fr,645,C24,E09
+L0440,Les chemins de l'Atlas : carnets,2009,fr,663,C05,E20
+L0441,Manuel de l'économie circulaire : carnets,1990,fr,821,C45,E23
+L0442,Une saison pour la médina : édition de poche,2002,ar,269,C06,E04
+L0443,Maîtriser la cybersécurité,2021,fr,241,C25,E02
+L0444,Les chemins d'Essaouira,1995,fr,269,C07,E24
+L0445,Lettres de l'exil,1993,ar,234,C05,E10
+L0446,L'entrepreneuriat : théorie et pratique — carnets,2020,fr,157,C41,E20
+L0447,Introduction au cloud : regards croisés,2026,fr,601,C25,E19
+L0448,Essaouira en héritage,1975,fr,274,C05,E21
+L0449,Le silence de la caravane,2020,fr,553,C07,E14
+L0450,L'algèbre linéaire pour l'ingénieur,2025,ar,241,C11,E12
+L0451,Le NLP : le guide complet,2007,en,485,C22,E09
+L0452,La mémoire collective : une enquête — approche critique,2025,ar,566,C31,E21
+L0453,Introduction aux statistiques : études de cas,2003,fr,659,C14,E08
+L0454,Apprendre Kubernetes en 30 jours : enjeux et débats,1990,fr,271,C21,E12
+L0455,Les chemins d'Essaouira : le récit,2011,fr,844,C03,E22
+L0456,Lettres de la caravane,2006,fr,617,C03,E23
+L0457,Précis de la génétique : enjeux et débats,2001,fr,130,C14,E07
+L0458,Le droit des affaires : théorie et pratique — regards croisés,1981,ar,130,C45,E05
+L0459,Kubernetes par la pratique : approche critique,1999,en,250,C26,E18
+L0460,Manuel de la stratégie : notions essentielles,2014,fr,120,C45,E02
+L0461,Précis de la mécanique quantique : approche critique,1987,ar,279,C13,E22
+L0462,L'aube en héritage,1987,ar,338,C07,E01
+L0463,Lettres de la frontière : le récit,2018,fr,609,C06,E07
+L0464,Spark par la pratique : notions essentielles,1972,fr,243,C22,E16
+L0465,Les chemins de Mogador : approche critique,1983,fr,384,C04,E12
+L0466,Retour vers l'hiver,1965,ar,516,C03,E13
+L0467,Comprendre l'Andalousie,1982,fr,446,C31,E23
+L0468,L'art et le cinéma marocain : études de cas,2011,fr,696,C61,E10
+L0469,Essai sur la Méditerranée : notions essentielles,2017,en,592,C32,E12
+L0470,La nuit en héritage,2025,fr,244,C05,E15
+L0471,La lune et le grand voyage : nouvelle édition,1981,ar,112,C53,E02
+L0472,Essai sur l'Andalousie,2000,fr,377,C31,E22
+L0473,Les chemins de la mémoire,1963,en,804,C03,E21
+L0474,La mécanique quantique pour l'ingénieur,1973,fr,320,C12,E04
+L0475,Après l'hiver,2016,fr,340,C03,E18
+L0476,Manuel de l'entrepreneuriat : notions essentielles,1961,fr,523,C42,E04
+L0477,L'art et la photographie,2018,fr,287,C63,E24
+L0478,Sami et Lina apprend à lire : édition de poche,2013,ar,101,C53,E15
+L0479,Lettres de l'hiver : notions essentielles,2007,ar,177,C07,E20
+L0480,Les clés du marketing digital,2006,fr,250,C44,E02
+L0481,Les chemins de la nuit : études de cas,2004,fr,165,C05,E20
+L0482,La thermodynamique pour l'ingénieur,2011,fr,331,C12,E22
+L0483,L'identité : une enquête,1970,fr,363,C33,E17
+L0484,Une saison pour l'oubli : enjeux et débats,2001,ar,526,C04,E12
+L0485,Penser l'identité : repères,2008,ar,102,C31,E25
+L0486,Petit Lion et le grand voyage : notions essentielles,2016,ar,103,C51,E05
+L0487,Lettres de l'aube : nouvelle édition,2013,fr,491,C05,E09
+L0488,Retour vers l'enfance,1977,ar,253,C07,E02
+L0489,L'algèbre linéaire pour l'ingénieur : perspectives,1983,fr,459,C12,E23
+L0490,Comprendre l'Andalousie : regards croisés,2010,fr,177,C33,E17
+L0491,Le cloud : le guide complet — approche critique,2012,fr,412,C25,E21
+L0492,Nour et le grand voyage,1994,fr,106,C51,E20
+L0493,Le commerce international au Maroc,2003,fr,555,C45,E12
+L0494,Comprendre la modernité,2008,fr,279,C31,E07
+L0495,La mémoire en héritage : enjeux et débats,2004,fr,612,C04,E22
+L0496,Les aventures de Mimi la chatte : le récit,2023,fr,49,C53,E11
+L0497,Réussir la fiscalité,2020,fr,319,C45,E09
+L0498,Histoire de la mémoire collective : nouvelle édition,1988,fr,586,C34,E22
+L0499,Tanger en héritage : perspectives,2003,en,137,C05,E10
+L0500,Manuel de la gouvernance : perspectives,2019,fr,694,C44,E22
+L0501,La topologie pour l'ingénieur : le récit,2026,ar,565,C12,E26
+L0502,Maîtriser le NLP : enjeux et débats,1994,en,224,C24,E02
+L0503,Précis de la mécanique quantique : carnets,1977,fr,673,C12,E03
+L0504,Maîtriser le NLP : études de cas,2001,en,357,C26,E08
+L0505,Le secret de la lune,2001,fr,82,C53,E15
+L0506,Les chemins de Mogador : enjeux et débats,2020,fr,195,C07,E24
+L0507,Réussir la gouvernance : approche critique,1979,ar,371,C43,E15
+L0508,Fondements de la biochimie : nouvelle édition,1975,fr,610,C11,E16
+L0509,Les clés de la fiscalité : carnets,2013,ar,522,C45,E10
+L0510,Après l'exil : édition de poche,2025,fr,201,C07,E23
+L0511,Une saison pour l'oubli : nouvelle édition,1977,fr,509,C06,E04
+L0512,Le secret du dragon de l'Atlas : nouvelle édition,2000,en,103,C51,E20
+L0513,Lettres de la caravane : approche critique,2017,ar,451,C05,E20
+L0514,L'art et le jazz,1972,ar,602,C62,E09
+L0515,Fondements de la chimie organique : perspectives,1974,fr,328,C13,E14
+L0516,Essai sur la liberté : études de cas,2010,en,454,C34,E23
+L0517,Fondements de l'algèbre linéaire,1992,fr,226,C13,E07
+L0518,Une saison pour la pluie,1988,fr,451,C05,E12
+L0519,Les graphes : le guide complet,2006,fr,169,C27,E05
+L0520,La frontière en héritage,1994,fr,246,C04,E03
+L0521,Introduction à la thermodynamique,2009,ar,330,C12,E15
+L0522,Essai sur l'Empire almohade : nouvelle édition,1964,fr,791,C34,E19
+L0523,La mécanique quantique : cours et exercices — carnets,1970,fr,106,C13,E05
+L0524,Kubernetes : le guide complet — édition augmentée,2006,en,718,C22,E20
+L0525,Python par la pratique : nouvelle édition,2010,fr,435,C25,E25
+L0526,Essai sur la liberté : enjeux et débats,2012,fr,469,C32,E02
+L0527,Les aventures de Mimi la chatte : perspectives,2021,ar,75,C51,E17
+L0528,Après l'hiver : enjeux et débats,2005,fr,150,C04,E24
+L0529,Lettres de la médina,2023,fr,157,C07,E24
+L0530,Essai sur l'identité,1997,ar,531,C34,E03
+L0531,Le cinéma marocain : une histoire — édition augmentée,2001,fr,548,C61,E26
+L0532,La cybersécurité : le guide complet — édition de poche,2026,fr,442,C25,E17
+L0533,La Renaissance : une enquête — nouvelle édition,2005,ar,148,C31,E20
+L0534,Les chemins de la mémoire : notions essentielles,2019,fr,345,C04,E16
+L0535,La finance islamique : théorie et pratique — le récit,2009,fr,343,C44,E13
+L0536,Après la mémoire : repères,2025,fr,195,C04,E08
+L0537,Retour vers l'exil : perspectives,1990,fr,262,C04,E18
+L0538,Lettres de la mer : enjeux et débats,2001,fr,211,C04,E20
+L0539,Manuel du commerce international,2002,fr,717,C44,E21
+L0540,Maîtriser Python,2024,en,850,C21,E14
+L0541,Les clés de la stratégie : études de cas,2000,ar,412,C42,E04
+L0542,Le chameau bleu et le grand voyage,2013,fr,108,C53,E25
+L0543,Le droit des affaires : théorie et pratique — nouvelle édition,2025,fr,813,C41,E16
+L0544,Maîtriser Neo4j,1983,fr,628,C24,E12
+L0545,L'oubli en héritage,2007,fr,337,C06,E21
+L0546,La poussière en héritage,2023,fr,246,C06,E02
+L0547,La génétique : cours et exercices — édition de poche,2026,ar,786,C12,E12
+L0548,Après Essaouira : repères,2011,en,489,C04,E15
+L0549,Histoire des migrations : nouvelle édition,1975,ar,721,C33,E15
+L0550,Apprendre le NLP en 30 jours,2012,fr,133,C24,E18
+L0551,La gouvernance au Maroc,2006,en,780,C45,E02
+L0552,Le silence de l'exil : repères,2026,fr,644,C03,E26
+L0553,Découvrir le jazz,2020,en,626,C61,E17
+L0554,Lettres de la médina : carnets,2005,fr,439,C04,E16
+L0555,Retour vers l'aube,2011,ar,825,C05,E20
+L0556,Kubernetes : niveau avancé — approche critique,2026,fr,841,C25,E04
+L0557,La stratégie : théorie et pratique,2016,fr,655,C43,E04
+L0558,Fondements de la chimie organique : le récit,1960,ar,416,C12,E19
+L0559,Maîtriser Kafka : repères,1964,en,749,C22,E23
+L0560,Après l'hiver : notions essentielles,2006,fr,721,C03,E02
+L0561,La topologie pour l'ingénieur : édition de poche,2024,fr,163,C12,E22
+L0562,Essai sur les migrations,2008,fr,549,C34,E11
+L0563,Les chemins de la médina : carnets,2023,ar,555,C07,E08
+L0564,L'économie circulaire : théorie et pratique — approche critique,2017,fr,291,C45,E20
+L0565,Le silence de la poussière,1993,ar,620,C04,E25
+L0566,Comprendre l'Andalousie : approche critique,2004,en,113,C31,E08
+L0567,Les chemins de la pluie : notions essentielles,1982,fr,612,C06,E18
+L0568,Retour vers Mogador : carnets,2011,fr,556,C05,E14
+L0569,Apprendre l'apprentissage automatique en 30 jours : enjeux et débats,2009,fr,517,C24,E20
+L0570,La gestion de projet au Maroc,2012,fr,730,C45,E26
+L0571,Une saison pour la mer : notions essentielles,2014,fr,118,C05,E24
+L0572,Découvrir l'impressionnisme,2022,fr,546,C63,E14
+L0573,Maîtriser l'apprentissage automatique,2022,en,90,C25,E09
+L0574,Après la nuit : enjeux et débats,2010,fr,265,C04,E22
+L0575,La poussière en héritage : études de cas,2008,ar,330,C05,E13
+L0576,Les aventures de la lune,2005,en,73,C53,E13
+L0577,Une saison pour l'aube : notions essentielles,2010,ar,587,C07,E09
+L0578,Apprendre les microservices en 30 jours,1976,fr,698,C22,E09
+L0579,Introduction à l'analyse,1962,fr,239,C14,E05
+L0580,Maîtriser Python : études de cas,1987,en,172,C25,E09
+L0581,Après Fès : études de cas,2001,ar,216,C04,E07
+L0582,Les microservices : le guide complet,2023,en,317,C25,E07
+L0583,Réussir le droit des affaires,1976,fr,660,C45,E09
+L0584,Les chemins de la caravane : études de cas,2006,en,521,C05,E09
+L0585,Manuel du commerce international : approche critique,2021,fr,734,C44,E17
+L0586,Fondements de l'optique,2022,fr,302,C13,E24
+L0587,Regards sur la musique gnaoua,2015,fr,506,C62,E02
+L0588,Les chemins de la caravane : regards croisés,2004,fr,711,C06,E23
+L0589,Le commerce international au Maroc : édition de poche,2003,fr,772,C42,E24
+L0590,La cybersécurité : niveau avancé — le récit,2008,fr,180,C24,E25
+L0591,Neo4j par la pratique,2020,fr,283,C21,E01
+L0592,Introduction à la chimie organique : notions essentielles,2026,fr,786,C13,E01
+L0593,Apprendre TCP/IP en 30 jours : nouvelle édition,2002,en,669,C25,E10
+L0594,Le silence de l'hiver,2001,fr,582,C07,E24
+L0595,Précis de la biochimie : notions essentielles,2024,fr,580,C11,E16
+L0596,Les chemins de l'Atlas : édition augmentée,2015,fr,642,C04,E07
+L0597,Les chemins de l'enfance : enjeux et débats,2020,ar,561,C05,E05
+L0598,Après Tanger : édition augmentée,2019,fr,480,C05,E04
+L0599,Le silence de l'enfance : repères,2001,ar,526,C07,E25
+L0600,Les clés de la gestion de projet : édition augmentée,1993,en,611,C44,E02
+L0601,Maîtriser Kafka : le récit,1965,fr,463,C22,E03
+L0602,La gestion de projet au Maroc : édition augmentée,2022,ar,419,C42,E03
+L0603,Histoire de la Méditerranée : notions essentielles,2021,fr,241,C33,E23
+L0604,Retour vers la frontière : enjeux et débats,1980,en,311,C04,E11
+L0605,Le silence de la pluie : notions essentielles,2001,ar,402,C03,E14
+L0606,Réussir l'économie circulaire,2009,en,730,C43,E01
+L0607,Le silence de l'oubli : regards croisés,1964,ar,415,C07,E05
+L0608,Les clés du marketing digital : nouvelle édition,2005,fr,751,C42,E09
+L0609,Histoire de la Méditerranée : le récit,2005,fr,697,C34,E12
+L0610,Le dragon de l'Atlas et le grand voyage : carnets,2004,fr,57,C52,E09
+L0611,Après Tanger : nouvelle édition,1975,ar,470,C07,E19
+L0612,Histoire de la mémoire collective : perspectives,1996,fr,841,C34,E21
+L0613,Apprendre TCP/IP en 30 jours : études de cas,1998,fr,134,C24,E22
+L0614,Apprendre les graphes en 30 jours,2017,fr,385,C27,E21
+L0615,Introduction à la biochimie,2009,fr,270,C13,E11
+L0616,Les chemins de l'Atlas : études de cas,2018,fr,438,C06,E03
+L0617,Lettres de la caravane : enjeux et débats,2010,fr,450,C06,E16
+L0618,La cybersécurité par la pratique : édition de poche,2013,en,610,C25,E14
+L0619,La mémoire collective : une enquête — notions essentielles,2020,ar,418,C33,E11
+L0620,La mécanique quantique pour l'ingénieur : repères,2019,fr,603,C14,E06
+L0621,L'analyse pour l'ingénieur,2011,fr,346,C13,E03
+L0622,Une saison pour la médina : nouvelle édition,1965,fr,489,C03,E09
+L0623,Une saison pour Mogador,2015,en,423,C03,E22
+L0624,Essai sur la mémoire collective,1981,en,749,C33,E05
+L0625,Le commerce international : théorie et pratique — nouvelle édition,1999,ar,742,C43,E19
+L0626,Penser la ville : carnets,1993,fr,149,C31,E02
+L0627,Apprendre Kafka en 30 jours,1999,fr,671,C24,E01
+L0628,Après la nuit : approche critique,1965,ar,449,C03,E21
+L0629,Lettres de l'exil : notions essentielles,2012,fr,286,C05,E10
+L0630,Le silence de Mogador : perspectives,2022,fr,547,C07,E02
+L0631,Les clés de la fiscalité : perspectives,2013,fr,227,C41,E19
+L0632,Après la nuit : études de cas,2007,fr,361,C06,E11
+L0633,Les microservices : le guide complet — repères,1976,fr,381,C24,E19
+L0634,Les clés de l'entrepreneuriat : regards croisés,2020,ar,367,C44,E03
+L0635,Les algorithmes par la pratique : carnets,1991,en,118,C22,E07
+L0636,Le silence de la mémoire : perspectives,2001,fr,194,C06,E20
+L0637,Fondements des probabilités,2021,fr,434,C11,E24
+L0638,Apprendre les réseaux de neurones en 30 jours,2025,en,326,C27,E21
+L0639,Manuel du commerce international : regards croisés,2019,fr,436,C43,E17
+L0640,Apprendre les réseaux de neurones en 30 jours : carnets,2002,en,842,C22,E22
+L0641,Les microservices par la pratique,2022,en,689,C25,E05
+L0642,TCP/IP par la pratique,2021,fr,290,C21,E10
+L0643,Les clés du commerce international,2011,fr,404,C41,E04
+L0644,Apprendre Kafka en 30 jours : édition de poche,2018,en,519,C21,E22
+L0645,Fondements de la biochimie : notions essentielles,1993,fr,588,C11,E02
+L0646,Les chemins de Fès : repères,2021,fr,454,C04,E06
+L0647,Fès en héritage,2017,en,452,C03,E23
+L0648,Réussir la gestion de projet,1979,ar,773,C42,E10
+L0649,Le cloud : le guide complet — le récit,2012,fr,521,C25,E06
+L0650,Précis des statistiques : nouvelle édition,2003,fr,359,C12,E19
+L0651,Hadoop : niveau avancé — édition de poche,1980,fr,144,C22,E11
+L0652,La musique gnaoua : une histoire — repères,2018,ar,264,C63,E16
+L0653,Les probabilités pour l'ingénieur : notions essentielles,1970,fr,524,C11,E22
+L0654,Maîtriser la cybersécurité : perspectives,2000,en,362,C26,E24
+L0655,Les clés du marketing digital : notions essentielles,1983,en,559,C45,E24
+L0656,La modernité : une enquête — enjeux et débats,1994,en,350,C34,E03
+L0657,Précis de l'algèbre linéaire,2003,fr,803,C14,E18
+L0658,Les chemins de Tanger : enjeux et débats,2018,ar,168,C05,E02
+L0659,Retour vers la pluie : édition de poche,1990,fr,354,C05,E06
+L0660,Apprendre Cassandra en 30 jours,1971,fr,446,C21,E20
+L0661,Introduction à l'optique : enjeux et débats,1963,en,402,C11,E15
+L0662,L'apprentissage automatique : niveau avancé — édition augmentée,1997,fr,257,C22,E07
+L0663,Essai sur la Méditerranée : le récit,2020,en,404,C32,E16
+L0664,Kubernetes : niveau avancé — carnets,2004,fr,103,C27,E25
+L0665,Manuel du droit des affaires,2010,ar,343,C42,E05
+L0666,Penser les migrations,2003,fr,551,C32,E22
+L0667,Les réseaux de neurones par la pratique,1972,en,394,C22,E05
+L0668,Une saison pour la pluie : enjeux et débats,1988,ar,485,C05,E04
+L0669,Comprendre l'Andalousie : nouvelle édition,2022,fr,715,C34,E21
+L0670,Penser la modernité : études de cas,2004,fr,836,C32,E20
+L0671,Le silence de l'oubli : nouvelle édition,2008,fr,770,C06,E25
+L0672,Le silence de Fès : études de cas,2011,fr,667,C05,E05
+L0673,Nour apprend à lire : perspectives,2020,fr,42,C52,E13
+L0674,Introduction à Hadoop : repères,2006,en,538,C25,E24
+L0675,Mimi la chatte et le grand voyage,2004,fr,91,C51,E14
+L0676,Lettres de l'aube : édition de poche,1998,ar,339,C03,E02
+L0677,Les chemins de l'exil,2019,fr,594,C04,E10
+L0678,L'analyse : cours et exercices,2011,ar,615,C13,E11
+L0679,Les aventures de Mimi la chatte : édition de poche,2004,fr,110,C51,E23
+L0680,Lettres de Tanger : édition de poche,1965,fr,770,C03,E26
+L0681,Lettres de la poussière : nouvelle édition,2002,fr,810,C06,E14
+L0682,Introduction à la thermodynamique : le récit,1969,ar,655,C11,E17
+L0683,Cassandra : le guide complet — regards croisés,2001,fr,414,C25,E03
+L0684,Fondements de la topologie : notions essentielles,1982,en,191,C14,E11
+L0685,Introduction à SQL : carnets,2012,fr,513,C21,E23
+L0686,Maîtriser Kafka : édition de poche,2002,en,463,C21,E06
+L0687,Regards sur Majorelle,1985,fr,502,C63,E14
+L0688,Lettres de la poussière : enjeux et débats,2006,en,336,C06,E02
+L0689,Maîtriser Hadoop : repères,2026,en,266,C21,E02
+L0690,Le NLP : le guide complet — regards croisés,2019,en,714,C24,E11
+L0691,Après l'hiver : approche critique,2006,ar,747,C03,E07
+L0692,Histoire de la mémoire collective : édition augmentée,2013,fr,435,C32,E15
+L0693,La stratégie : théorie et pratique — édition augmentée,1989,fr,709,C42,E13
+L0694,Une saison pour l'aube : le récit,2013,fr,292,C05,E24
+L0695,Les algorithmes : le guide complet — perspectives,2018,fr,749,C25,E09
+L0696,Une saison pour la frontière : études de cas,2017,ar,655,C04,E24
+L0697,Histoire du Maghreb : enjeux et débats,1985,fr,401,C31,E18
+L0698,Retour vers la médina,2005,fr,475,C07,E15
+L0699,Lettres de l'Atlas : le récit,1963,en,248,C03,E19
+L0700,Lettres de Mogador : approche critique,1971,ar,516,C07,E06
+L0701,Histoire du Maghreb : nouvelle édition,1995,fr,259,C34,E12
+L0702,Comprendre les migrations,2017,en,804,C34,E05
+L0703,Découvrir le cinéma marocain,2005,fr,765,C63,E01
+L0704,Histoire de l'identité,1992,fr,463,C31,E16
+L0705,Réussir la gestion de projet : édition augmentée,2014,ar,130,C44,E22
+L0706,Découvrir le cinéma marocain : regards croisés,2013,fr,99,C63,E21
+L0707,Une saison pour la nuit : édition de poche,2010,ar,432,C07,E09
+L0708,Précis de l'algèbre linéaire : études de cas,1994,fr,796,C11,E16
+L0709,Le NLP : niveau avancé,2024,en,144,C26,E18
+L0710,Les chemins de Mogador : édition de poche,2020,fr,771,C04,E07
+L0711,L'optique pour l'ingénieur : le récit,1997,fr,620,C11,E08
+L0712,Les microservices : le guide complet — approche critique,1966,en,204,C24,E23
+L0713,La cybersécurité : le guide complet — perspectives,2020,en,713,C22,E18
+L0714,Petit Lion et le grand voyage : carnets,2006,fr,94,C53,E26
+L0715,Les chemins de la nuit : perspectives,1975,ar,362,C04,E03
+L0716,Introduction à la thermodynamique : approche critique,2011,fr,247,C14,E12
+L0717,Retour vers l'enfance : études de cas,2014,ar,591,C03,E02
+L0718,Les chemins de l'exil : édition augmentée,2015,ar,341,C04,E22
+L0719,TCP/IP : niveau avancé — études de cas,2010,fr,609,C22,E02
+L0720,Les aventures de la lune : approche critique,1981,fr,89,C53,E19
+L0721,Le secret de la tortue : regards croisés,1969,fr,80,C52,E14
+L0722,La cybersécurité : le guide complet — notions essentielles,2012,fr,794,C25,E08
+L0723,Fondements de l'écologie : perspectives,1970,fr,719,C14,E22
+L0724,La pluie en héritage : le récit,2004,ar,737,C06,E23
+L0725,Hadoop par la pratique : enjeux et débats,2026,fr,129,C22,E02
+L0726,Les microservices par la pratique : enjeux et débats,2012,fr,797,C25,E14
+L0727,Une saison pour la pluie : approche critique,2010,ar,669,C04,E21
+L0728,Introduction aux graphes : édition augmentée,1969,fr,751,C24,E16
+L0729,SQL : niveau avancé — enjeux et débats,2023,fr,717,C21,E19
+L0730,Neo4j : le guide complet,2020,en,433,C22,E24
+L0731,La stratégie au Maroc : repères,2003,fr,147,C42,E26
+L0732,Découvrir Majorelle,2001,fr,753,C62,E22
+L0733,Linux par la pratique : études de cas,1979,fr,550,C26,E08
+L0734,Introduction aux graphes : études de cas,1963,fr,625,C27,E01
+L0735,Maîtriser Hadoop : nouvelle édition,1965,en,334,C25,E10
+L0736,Comprendre la ville : perspectives,1972,fr,473,C34,E26
+L0737,La gouvernance au Maroc : édition de poche,1988,fr,599,C41,E18
+L0738,Le silence de Mogador : repères,2004,en,94,C03,E20
+L0739,Réussir le droit des affaires : édition augmentée,1968,fr,308,C41,E06
+L0740,Essai sur les migrations : carnets,1963,fr,154,C33,E01
+L0741,Penser la Méditerranée : nouvelle édition,1972,fr,670,C31,E20
+L0742,Hadoop : niveau avancé — perspectives,2007,en,207,C24,E03
+L0743,Penser l'Empire almohade,2001,en,693,C32,E20
+L0744,Une saison pour l'enfance : carnets,2016,ar,637,C06,E06
+L0745,Une saison pour la pluie : repères,2019,fr,194,C07,E10
+L0746,Le cinéma marocain : une histoire — le récit,2022,fr,485,C61,E25
+L0747,Les clés de la stratégie : édition augmentée,2004,fr,101,C44,E21
+L0748,Introduction à Spark : repères,2021,fr,506,C24,E26
+L0749,Hadoop : le guide complet,2013,en,822,C22,E20
+L0750,Le silence de l'Atlas : édition augmentée,1970,fr,388,C05,E14
+L0751,Les chemins de l'aube : édition de poche,2008,fr,623,C06,E16
+L0752,Retour vers l'hiver : approche critique,2015,fr,384,C03,E24
+L0753,Le chameau bleu et le grand voyage : regards croisés,1967,fr,119,C51,E04
+L0754,Lettres de la caravane : études de cas,2014,ar,771,C03,E21
+L0755,Maîtriser le cloud : approche critique,1999,fr,567,C21,E15
+L0756,Fondements de la topologie : édition de poche,1962,fr,753,C14,E10
+L0757,Le NLP : niveau avancé — notions essentielles,2003,en,785,C22,E11
+L0758,Après l'aube,2011,ar,210,C05,E04
+L0759,L'art et le zellige,2021,ar,135,C62,E05
+L0760,Maîtriser Neo4j : notions essentielles,2011,fr,686,C25,E05
+L0761,Maîtriser le cloud : regards croisés,2019,en,265,C26,E10
+L0762,Histoire de l'Empire almohade,2015,fr,574,C32,E01
+L0763,Manuel du marketing digital : carnets,1986,fr,138,C45,E25
+L0764,Le silence de l'aube,2002,fr,287,C07,E05
+L0765,Regards sur Majorelle : édition de poche,2023,fr,574,C61,E01
+L0766,Réussir la finance islamique : enjeux et débats,2004,fr,329,C45,E16
+L0767,Comprendre la modernité : notions essentielles,2012,fr,330,C31,E02
+L0768,Le NLP : le guide complet — édition de poche,1966,fr,408,C25,E07
+L0769,Introduction à Spark : édition augmentée,2013,fr,712,C25,E23
+L0770,Retour vers Essaouira : notions essentielles,1960,ar,175,C06,E09
+L0771,Essai sur l'identité : approche critique,2022,fr,817,C32,E14
+L0772,Mimi la chatte apprend à lire,2004,fr,93,C51,E21
+L0773,Apprendre Kubernetes en 30 jours : études de cas,1974,fr,814,C21,E03
+L0774,Introduction à SQL : enjeux et débats,1996,fr,622,C26,E06
+L0775,Histoire de l'Andalousie : enjeux et débats,2007,en,382,C34,E09
+L0776,Histoire du Maghreb : approche critique,1992,ar,288,C34,E23
+L0777,Maîtriser les réseaux de neurones,2013,fr,316,C25,E06
+L0778,Maîtriser Kubernetes : études de cas,1966,fr,299,C21,E15
+L0779,Retour vers l'exil : nouvelle édition,2024,fr,93,C07,E11
+L0780,Regards sur la musique gnaoua : carnets,1968,ar,534,C63,E04
+L0781,Les clés de la gestion de projet : approche critique,2003,ar,140,C44,E25
+L0782,Apprendre Spark en 30 jours : nouvelle édition,2023,fr,636,C27,E08
+L0783,Python par la pratique : enjeux et débats,1980,en,265,C27,E04
+L0784,L'Atlas en héritage,2021,fr,208,C03,E11
+L0785,Introduction à Linux,2016,en,471,C27,E08
+L0786,Kubernetes : niveau avancé — repères,2022,en,322,C24,E06
+L0787,Maîtriser le NLP : notions essentielles,2009,fr,188,C22,E16
+L0788,Une saison pour la pluie : édition augmentée,1976,ar,521,C07,E25
+L0789,Après Fès : nouvelle édition,2002,fr,234,C05,E13
+L0790,Les chemins de la mémoire : édition de poche,2004,ar,562,C04,E25
+L0791,SQL par la pratique,2006,fr,266,C24,E10
+L0792,Après Essaouira : regards croisés,2017,ar,586,C04,E07
+L0793,Manuel du droit des affaires : enjeux et débats,1993,fr,435,C41,E08
+L0794,Lettres de l'aube : notions essentielles,2022,fr,511,C05,E09
+L0795,Le silence de l'hiver : perspectives,1968,fr,713,C06,E09
+L0796,Le silence de la caravane : études de cas,1982,fr,416,C05,E17
+L0797,Penser la liberté : études de cas,2003,en,446,C32,E04
+L0798,Python par la pratique : édition augmentée,2021,fr,815,C26,E18
+L0799,Maîtriser MongoDB,2003,en,252,C26,E03
+L0800,Essai sur le Maghreb,2010,fr,557,C33,E07
+L0801,Manuel de la gestion de projet : carnets,2012,en,382,C44,E05
+L0802,Retour vers la médina : enjeux et débats,2010,fr,292,C05,E22
+L0803,Les graphes : le guide complet — études de cas,2019,en,286,C25,E23
+L0804,Lettres de Mogador : édition augmentée,1977,fr,736,C07,E09
+L0805,Regards sur le zellige : le récit,1989,en,518,C63,E06
+L0806,Une saison pour la mer : édition de poche,1983,fr,126,C05,E14
+L0807,La caravane en héritage : édition augmentée,2006,fr,520,C03,E17
+L0808,Retour vers l'oubli : approche critique,1972,fr,111,C03,E09
+L0809,Manuel du marketing digital : perspectives,2014,fr,531,C42,E15
+L0810,Maîtriser SQL,2010,fr,478,C21,E22
+L0811,Les chemins de la mémoire : enjeux et débats,2012,ar,811,C03,E23
+L0812,Retour vers l'aube : regards croisés,2009,fr,645,C07,E03
+L0813,Comprendre la mémoire collective,2004,fr,240,C32,E15
+L0814,Neo4j : niveau avancé,1964,fr,138,C21,E04
+L0815,Le jazz : une histoire,2014,fr,537,C61,E22
+L0816,Le jazz : une histoire — enjeux et débats,2014,fr,806,C63,E06
+L0817,Introduction à la génétique,1965,fr,426,C14,E03
+L0818,Java : le guide complet — édition de poche,1984,fr,357,C22,E26
+L0819,Après l'Atlas : édition augmentée,1961,ar,145,C06,E02
+L0820,TCP/IP par la pratique : études de cas,1961,fr,222,C24,E24
+L0821,Le NLP : niveau avancé — approche critique,2003,fr,811,C24,E22
+L0822,Le silence de l'hiver : notions essentielles,2024,fr,315,C07,E18
+L0823,Histoire de la mémoire collective : carnets,2004,fr,278,C34,E06
+L0824,Mimi la chatte apprend à lire : perspectives,2015,en,88,C53,E05
+L0825,Précis de l'algèbre linéaire : édition augmentée,2016,fr,440,C14,E14
+L0826,Les chemins d'Essaouira : approche critique,1999,fr,249,C04,E08
+L0827,Une saison pour l'exil : le récit,2020,fr,376,C05,E18
+L0828,Manuel du droit des affaires : repères,2015,fr,712,C42,E22
+L0829,Les aventures du chameau bleu,2003,fr,75,C51,E24
+L0830,Après Fès : regards croisés,2018,fr,544,C06,E06
+L0831,Manuel de la finance islamique,2021,ar,153,C41,E19
+L0832,Essai sur la liberté : édition augmentée,2026,fr,459,C31,E18
+L0833,Retour vers Mogador : nouvelle édition,2021,fr,401,C03,E15
+L0834,Les algorithmes : le guide complet — études de cas,2013,fr,373,C22,E12
+L0835,Introduction à Kubernetes : repères,1996,en,639,C24,E08
+L0836,Comprendre la liberté,2005,fr,728,C31,E13
+L0837,Lettres de l'exil : enjeux et débats,2025,en,529,C04,E26
+L0838,L'écologie : cours et exercices,2019,ar,352,C11,E23
+L0839,Fondements des statistiques : études de cas,2004,en,778,C11,E09
+L0840,La conscience : une enquête,1989,fr,229,C33,E09
+L0841,Apprendre SQL en 30 jours : le récit,2009,en,569,C21,E18
+L0842,Penser le Maghreb,2005,fr,193,C33,E10
+L0843,Retour vers la médina : regards croisés,2012,fr,372,C06,E05
+L0844,Réussir le droit des affaires : le récit,1971,ar,372,C43,E25
+L0845,Histoire du Maghreb : notions essentielles,2001,fr,789,C32,E02
+L0846,Apprendre Python en 30 jours,2003,fr,170,C24,E04
+L0847,Kafka : le guide complet,2003,fr,281,C22,E21
+L0848,Retour vers la mer,2024,fr,795,C04,E21
+L0849,L'art et Majorelle : carnets,1963,fr,421,C61,E08
+L0850,Essai sur les migrations : notions essentielles,2008,ar,516,C33,E03
+L0851,La tortue apprend à lire,2007,fr,65,C51,E05
+L0852,Réussir la gouvernance : le récit,2008,en,189,C43,E15
+L0853,TCP/IP : le guide complet — le récit,2017,fr,796,C21,E04
+L0854,Le Maghreb : une enquête — repères,1966,fr,374,C31,E26
+L0855,Les clés de la gestion de projet : notions essentielles,1970,en,828,C41,E17
+L0856,Kafka : le guide complet — regards croisés,2003,en,108,C25,E16
+L0857,Majorelle : une histoire — édition de poche,1970,fr,233,C62,E07
+L0858,Fondements de la thermodynamique : édition augmentée,2005,fr,231,C11,E01
+L0859,Comprendre l'identité : perspectives,2010,fr,628,C31,E09
+L0860,Lettres de la frontière : repères,1974,fr,279,C05,E16
+L0861,L'impressionnisme : une histoire,1999,fr,743,C61,E06
+L0862,Introduction à Spark : enjeux et débats,1977,fr,394,C27,E19
+L0863,Une saison pour Mogador : études de cas,2018,fr,330,C04,E16
+L0864,Le cloud par la pratique,2020,en,660,C27,E06
+L0865,L'Andalousie : une enquête,2006,fr,450,C34,E12
+L0866,La biochimie : cours et exercices,2009,en,223,C13,E09
+L0867,Réussir la gouvernance : études de cas,1984,fr,148,C45,E11
+L0868,Une saison pour l'hiver : édition de poche,2010,fr,585,C05,E09
+L0869,Apprendre l'apprentissage automatique en 30 jours : approche critique,2003,fr,502,C26,E14
+L0870,Neo4j : le guide complet — nouvelle édition,2013,en,214,C26,E07
+L0871,Les chemins de la nuit : nouvelle édition,2000,en,267,C07,E03
+L0872,Les microservices : niveau avancé — repères,1978,fr,764,C22,E18
+L0873,Cassandra : niveau avancé,2015,fr,158,C25,E20
+L0874,MongoDB : niveau avancé — enjeux et débats,2020,fr,727,C24,E04
+L0875,L'analyse : cours et exercices — enjeux et débats,2007,ar,159,C11,E06
+L0876,La frontière en héritage : regards croisés,2012,fr,385,C05,E22
+L0877,Introduction à la thermodynamique : nouvelle édition,2000,en,601,C12,E02
+L0878,Retour vers la pluie : enjeux et débats,2024,ar,147,C05,E04
+L0879,Maîtriser l'apprentissage automatique : nouvelle édition,2008,en,684,C24,E12
+L0880,Lettres de l'hiver : perspectives,2007,fr,771,C05,E08
+L0881,Lettres de la frontière : regards croisés,2002,ar,282,C05,E14
+L0882,Après Essaouira : études de cas,2007,fr,735,C03,E18
+L0883,Apprendre Spark en 30 jours : édition augmentée,2010,fr,328,C21,E11
+L0884,Une saison pour Mogador : repères,2008,ar,612,C04,E08
+L0885,Histoire de la ville,2011,en,490,C33,E05
+L0886,Les migrations : une enquête,2024,fr,588,C33,E06
+L0887,Tanger en héritage : carnets,2024,en,349,C07,E24
+L0888,Précis de la mécanique quantique : nouvelle édition,1960,fr,362,C14,E08
+L0889,Manuel de la stratégie : approche critique,1978,en,410,C41,E25
+L0890,Le silence de la caravane : approche critique,2023,fr,630,C04,E02
+L0891,L'hiver en héritage,2022,fr,202,C06,E16
+L0892,Les clés de la gestion de projet : le récit,2016,fr,307,C45,E26
+L0893,Le silence de Fès : nouvelle édition,2025,fr,740,C06,E05
+L0894,L'Empire almohade : une enquête — regards croisés,1963,ar,453,C31,E25
+L0895,Les migrations : une enquête — enjeux et débats,1970,fr,630,C32,E12
+L0896,Tanger en héritage : édition augmentée,2000,ar,547,C06,E05
+L0897,Introduction aux graphes : regards croisés,1975,en,174,C21,E19
+L0898,Mogador en héritage : carnets,1999,fr,682,C04,E16
+L0899,Après l'hiver : nouvelle édition,2001,fr,841,C06,E01
+L0900,Les graphes : niveau avancé — regards croisés,2006,en,342,C21,E07
+L0901,Introduction à la mécanique quantique,2005,en,451,C14,E25
+L0902,Introduction à Kubernetes : le récit,1964,fr,827,C22,E08
+L0903,Comprendre la Renaissance,2001,en,641,C33,E09
+L0904,Cassandra : le guide complet — le récit,2021,en,103,C21,E01
+L0905,Manuel de la stratégie : édition augmentée,1969,fr,842,C42,E20
+L0906,Java : le guide complet — approche critique,1966,fr,501,C21,E02
+L0907,Le silence de la mémoire : regards croisés,2011,fr,500,C03,E04
+L0908,L'optique : cours et exercices — le récit,2024,fr,399,C13,E01
+L0909,Petit Lion et le grand voyage : enjeux et débats,2021,fr,119,C51,E07
+L0910,Introduction aux réseaux de neurones : études de cas,2024,fr,593,C26,E14
+L0911,Découvrir le malhoun,1974,fr,127,C63,E12
+L0912,La chimie organique : cours et exercices,2004,ar,721,C14,E20
+L0913,Le silence de Tanger,2025,en,224,C04,E17
+L0914,Une saison pour Fès : édition augmentée,1970,ar,621,C07,E09
+L0915,Java : le guide complet — enjeux et débats,1974,fr,550,C26,E21
+L0916,Les microservices : niveau avancé — nouvelle édition,2022,fr,482,C24,E22
+L0917,Lettres de la médina : le récit,2003,ar,843,C05,E04
+L0918,Les statistiques pour l'ingénieur,2004,en,558,C13,E11
+L0919,Après l'Atlas : repères,2004,fr,836,C03,E24
+L0920,Les chemins de Mogador : nouvelle édition,2001,fr,193,C04,E12
+L0921,L'apprentissage automatique par la pratique : édition de poche,2003,fr,500,C21,E20
+L0922,Les chemins de la mémoire : perspectives,2001,ar,732,C07,E09
+L0923,Mimi la chatte et le grand voyage : nouvelle édition,2003,fr,109,C51,E19
+L0924,Penser l'Andalousie : édition de poche,2000,ar,585,C31,E17
+L0925,La nuit en héritage : approche critique,1977,fr,270,C03,E19
+L0926,La fiscalité : théorie et pratique — enjeux et débats,1976,en,520,C45,E26
+L0927,Le silence de l'enfance : édition de poche,2018,fr,688,C05,E21
+L0928,Manuel de la gouvernance : regards croisés,2012,fr,239,C41,E12
+L0929,Le silence de Tanger : édition augmentée,1974,ar,270,C05,E22
+L0930,Maîtriser les algorithmes,1990,en,231,C21,E01
+L0931,Tanger en héritage : études de cas,1961,fr,850,C07,E12
+L0932,Le malhoun : une histoire,1995,fr,116,C61,E18
+L0933,Retour vers la mer : repères,1972,fr,241,C06,E16
+L0934,L'apprentissage automatique par la pratique : notions essentielles,2020,en,365,C22,E15
+L0935,TCP/IP : niveau avancé — approche critique,2002,en,605,C22,E04
+L0936,Petit Lion apprend à lire,2017,ar,73,C53,E14
+L0937,L'art et le malhoun : édition augmentée,2026,en,842,C63,E13
+L0938,Fondements de la thermodynamique : approche critique,2008,fr,640,C13,E26
+L0939,Comprendre la mémoire collective : approche critique,2003,en,250,C32,E06
+L0940,Retour vers la poussière : perspectives,2001,fr,271,C03,E08
+L0941,Mimi la chatte apprend à lire : notions essentielles,2016,fr,113,C52,E01
+L0942,Précis de l'optique,1970,fr,175,C11,E19
+L0943,Les chemins de la pluie : carnets,2024,fr,441,C03,E15
+L0944,L'Andalousie : une enquête — carnets,2004,en,689,C32,E02
+L0945,Manuel de la finance islamique : nouvelle édition,1998,en,275,C44,E02
+L0946,Lettres de l'exil : carnets,2026,fr,630,C04,E03
+L0947,Découvrir le cinéma marocain : notions essentielles,2023,en,323,C61,E10
+L0948,Le silence de la médina : le récit,2022,fr,258,C05,E11
+L0949,La mécanique quantique : cours et exercices — notions essentielles,1994,fr,95,C12,E17
+L0950,La Renaissance : une enquête — perspectives,2015,en,792,C34,E05
+L0951,Manuel de la finance islamique : perspectives,1962,en,273,C41,E04
+L0952,Apprendre Linux en 30 jours,2006,en,370,C22,E25
+L0953,L'art et la musique gnaoua,2020,fr,224,C61,E14
+L0954,Les chemins de l'oubli : édition augmentée,1970,ar,612,C04,E02
+L0955,Python : le guide complet,2002,en,445,C21,E03
+L0956,Majorelle : une histoire — études de cas,2006,en,194,C61,E06
+L0957,Réussir la stratégie : études de cas,1983,ar,563,C44,E17
+L0958,La tortue apprend à lire : enjeux et débats,2002,en,50,C52,E24
+L0959,L'Empire almohade : une enquête — enjeux et débats,2017,en,743,C33,E01
+L0960,Réussir la gestion de projet : édition de poche,2016,fr,573,C42,E13
+L0961,La lune apprend à lire : nouvelle édition,2025,fr,91,C51,E25
+L0962,Le silence de Tanger : notions essentielles,1970,fr,347,C07,E19
+L0963,La fiscalité au Maroc,1995,fr,508,C45,E10
+L0964,Les chemins de l'aube : regards croisés,1981,fr,312,C06,E11
+L0965,Les clés de l'économie circulaire : édition de poche,2017,en,708,C43,E04
+L0966,Les aventures de Mimi la chatte : regards croisés,1999,en,113,C52,E02
+L0967,Le silence de Tanger : nouvelle édition,1968,fr,689,C07,E11
+L0968,Maîtriser TCP/IP : édition augmentée,1998,en,266,C26,E19
+L0969,L'Andalousie : une enquête — perspectives,2007,fr,204,C33,E16
+L0970,Les chemins de Fès : perspectives,2005,fr,453,C07,E22
+L0971,Manuel de la stratégie : perspectives,2011,en,239,C45,E17
+L0972,Cassandra par la pratique : notions essentielles,2020,en,324,C25,E23
+L0973,Apprendre Linux en 30 jours : le récit,1992,fr,195,C22,E01
+L0974,Une saison pour l'Atlas : regards croisés,1999,fr,414,C07,E10
+L0975,Retour vers la pluie : édition augmentée,2026,fr,273,C03,E18
+L0976,Une saison pour l'oubli : perspectives,2008,fr,758,C07,E24
+L0977,Une saison pour Essaouira : études de cas,2016,fr,688,C06,E15
+L0978,Une saison pour l'oubli : regards croisés,2021,ar,454,C07,E08
+L0979,Les étoiles et le grand voyage,2002,fr,50,C52,E25
+L0980,Apprendre Kubernetes en 30 jours : repères,2020,fr,132,C25,E17
+L0981,Comprendre les migrations : approche critique,1962,fr,403,C33,E09
+L0982,Retour vers la nuit : approche critique,2003,fr,660,C07,E19
+L0983,Les chemins de la frontière : notions essentielles,1967,fr,529,C04,E13
+L0984,Une saison pour l'exil : repères,2017,en,823,C05,E20
+L0985,Lettres de l'enfance,2020,fr,572,C05,E17
+L0986,L'art et l'impressionnisme,2022,fr,689,C61,E16
+L0987,Essai sur la modernité : perspectives,1979,fr,310,C33,E25
+L0988,Fondements de la thermodynamique : repères,1993,ar,463,C11,E15
+L0989,Les chemins de l'oubli : le récit,2002,ar,561,C04,E15
+L0990,Les réseaux de neurones : le guide complet — regards croisés,2011,en,452,C21,E03
+L0991,Lettres de Tanger : études de cas,2014,fr,837,C04,E12
+L0992,Histoire de l'Andalousie : nouvelle édition,2021,fr,700,C31,E23
+L0993,MongoDB : niveau avancé — nouvelle édition,2006,en,744,C25,E11
+L0994,Après la caravane : nouvelle édition,1968,ar,733,C04,E06
+L0995,Les chemins de l'exil : édition de poche,2013,fr,633,C07,E19
+L0996,Python : niveau avancé,2015,fr,332,C24,E15
+L0997,Regards sur le zellige : édition de poche,2018,ar,570,C62,E15
+L0998,Le silence de la nuit,2002,fr,280,C03,E10
+L0999,Manuel de l'économie circulaire : approche critique,2014,en,373,C45,E26
+L1000,La gestion de projet au Maroc : repères,1999,fr,139,C41,E16
+L1001,Précis de l'analyse : le récit,1972,en,177,C13,E24
+L1002,Maîtriser l'apprentissage automatique : le récit,1991,fr,159,C24,E06
+L1003,La finance islamique : théorie et pratique — regards croisés,1987,fr,430,C42,E06
+L1004,Lettres de la frontière : perspectives,2003,ar,529,C06,E01
+L1005,Retour vers la caravane : perspectives,2010,ar,554,C04,E14
+L1006,Histoire de la mémoire collective : repères,2001,fr,355,C34,E09
+L1007,L'apprentissage automatique : le guide complet,1979,en,524,C26,E26
+L1008,Introduction aux algorithmes : regards croisés,1970,en,329,C22,E23
+L1009,Le silence de l'aube : approche critique,2023,fr,180,C03,E08
+L1010,L'analyse : cours et exercices — perspectives,2000,en,653,C11,E14
+L1011,La pluie en héritage : édition de poche,2024,fr,93,C04,E02
+L1012,Kubernetes : niveau avancé — regards croisés,2003,fr,95,C21,E18
+L1013,Réussir la fiscalité : édition augmentée,2013,fr,541,C44,E07
+L1014,Histoire de la mémoire collective : regards croisés,2004,fr,824,C32,E26
+L1015,Lettres de l'oubli : carnets,1960,fr,262,C07,E02
+L1016,Le commerce international au Maroc : perspectives,2015,fr,213,C45,E18
+L1017,Fondements de la génétique : repères,2026,ar,253,C11,E19
+L1018,Apprendre Linux en 30 jours : repères,2019,fr,453,C22,E02
+L1019,Lettres d'Essaouira : nouvelle édition,2001,ar,290,C04,E09
+L1020,La finance islamique : théorie et pratique — perspectives,2016,fr,663,C42,E11
+L1021,Apprendre le cloud en 30 jours : regards croisés,2011,fr,811,C27,E13
+L1022,Lettres d'Essaouira : études de cas,1987,ar,540,C05,E08
+L1023,Retour vers l'enfance : notions essentielles,1963,fr,517,C06,E25
+L1024,Les chemins de la pluie : enjeux et débats,2026,ar,703,C03,E23
+L1025,Le silence de la pluie : regards croisés,2018,fr,736,C03,E12
+L1026,Lettres de la poussière : approche critique,2010,fr,750,C06,E20
+L1027,Java : niveau avancé — nouvelle édition,1973,en,160,C24,E23
+L1028,Après l'hiver : repères,2024,fr,151,C03,E14
+L1029,La comptabilité : théorie et pratique — perspectives,2020,fr,137,C41,E24
+L1030,Après la médina,1964,fr,661,C06,E07
+L1031,Penser la mémoire collective : enjeux et débats,2014,fr,537,C34,E01
+L1032,Linux par la pratique : notions essentielles,1966,fr,588,C27,E18
+L1033,Le silence de l'aube : repères,2024,ar,518,C04,E13
+L1034,La thermodynamique : cours et exercices — nouvelle édition,1967,ar,452,C12,E14
+L1035,Maîtriser Java : enjeux et débats,2012,fr,848,C24,E17
+L1036,Après la mémoire : carnets,2017,fr,637,C06,E20
+L1037,Apprendre TCP/IP en 30 jours : édition de poche,1998,en,264,C21,E08
+L1038,L'analyse pour l'ingénieur : études de cas,2009,fr,146,C13,E26
+L1039,Introduction aux graphes : approche critique,2020,en,505,C22,E10
+L1040,Le secret de Mimi la chatte : études de cas,1996,fr,111,C51,E14
+L1041,Comprendre la liberté : études de cas,2021,en,676,C31,E19
+L1042,L'algèbre linéaire : cours et exercices — regards croisés,1965,fr,808,C11,E01
+L1043,Apprendre les algorithmes en 30 jours : le récit,2026,fr,836,C24,E14
+L1044,Les algorithmes par la pratique : études de cas,1965,en,208,C27,E20
+L1045,L'écologie : cours et exercices — notions essentielles,2020,ar,406,C13,E21
+L1046,Les clés de la fiscalité : études de cas,2016,ar,287,C42,E07
+L1047,Essai sur l'Andalousie : notions essentielles,2018,fr,356,C33,E10
+L1048,L'enfance en héritage,2008,fr,666,C06,E22
+L1049,Le silence de l'oubli : édition de poche,2003,fr,687,C07,E23
+L1050,Sami et Lina et le grand voyage,2011,ar,69,C52,E09
+L1051,Le silence de la poussière : approche critique,2012,fr,721,C05,E14
+L1052,Après Essaouira : édition de poche,1995,ar,322,C07,E17
+L1053,Les chemins de la frontière : études de cas,1963,fr,231,C07,E02
+L1054,Le Maghreb : une enquête — regards croisés,1965,fr,252,C32,E20
+L1055,Précis de la topologie,2003,fr,321,C11,E16
+L1056,La fiscalité : théorie et pratique — édition de poche,1992,fr,331,C45,E23
+L1057,Lettres de Fès,2004,ar,300,C03,E25
+L1058,Les probabilités pour l'ingénieur : repères,2004,fr,760,C12,E24
+L1059,Une saison pour Tanger : perspectives,2018,fr,230,C07,E14
+L1060,Les chemins de l'enfance : carnets,1966,fr,178,C06,E20
+L1061,Comprendre la modernité : études de cas,1993,fr,807,C32,E13
+L1062,Les réseaux de neurones par la pratique : le récit,2008,en,630,C24,E26
+L1063,Le silence de Fès : carnets,2010,ar,394,C06,E14
+L1064,Le silence de la poussière : édition de poche,1980,fr,107,C04,E01
+L1065,TCP/IP : le guide complet — perspectives,2013,en,696,C22,E26
+L1066,L'optique : cours et exercices — approche critique,2003,fr,215,C14,E14
+L1067,Spark : le guide complet — enjeux et débats,2026,en,148,C25,E15
+L1068,Retour vers la frontière : le récit,2016,fr,467,C06,E15
+L1069,Le silence de la mémoire : repères,2004,fr,424,C03,E11
+L1070,Lettres de Mogador : carnets,1963,ar,792,C05,E07
+L1071,Le cinéma marocain : une histoire — édition de poche,1961,fr,183,C63,E07
+L1072,Introduction aux réseaux de neurones : regards croisés,2024,fr,507,C22,E21
+L1073,Comprendre la mémoire collective : édition augmentée,1967,fr,284,C34,E11
+L1074,Apprendre TCP/IP en 30 jours : édition augmentée,1984,fr,235,C24,E18
+L1075,Une saison pour l'aube : perspectives,2022,ar,573,C03,E11
+L1076,Maîtriser Java : édition augmentée,2008,en,318,C27,E09
+L1077,La Méditerranée : une enquête,2009,fr,751,C31,E26
+L1078,Fondements de la mécanique quantique,2022,fr,491,C14,E19
+L1079,Introduction à Cassandra : regards croisés,2020,fr,210,C26,E25
+L1080,Introduction à l'écologie : regards croisés,2020,fr,265,C12,E15
+L1081,Retour vers la nuit : repères,1970,fr,181,C04,E14
+L1082,Neo4j : le guide complet — repères,2005,fr,273,C21,E09
+L1083,Une saison pour l'Atlas : études de cas,2009,fr,441,C06,E03
+L1084,Manuel du droit des affaires : études de cas,2011,fr,423,C44,E14
+L1085,Découvrir le zellige : études de cas,2004,ar,746,C61,E23
+L1086,Penser les migrations : nouvelle édition,1991,fr,622,C33,E10
+L1087,Petit Lion et le grand voyage : études de cas,2017,fr,80,C53,E20
+L1088,Une saison pour Fès : édition de poche,1966,fr,613,C05,E05
+L1089,L'économie circulaire : théorie et pratique — carnets,2001,ar,324,C44,E23
+L1090,Les aventures de la lune : notions essentielles,2024,fr,69,C51,E21
+L1091,TCP/IP : niveau avancé — carnets,2009,en,173,C22,E10
+L1092,Apprendre les réseaux de neurones en 30 jours : regards croisés,2020,en,457,C27,E25
+L1093,Histoire des migrations : édition de poche,1985,en,458,C34,E08
+L1094,Le droit des affaires au Maroc : nouvelle édition,1989,en,124,C43,E20
+L1095,L'écologie : cours et exercices — perspectives,2008,fr,632,C11,E10
+L1096,Une saison pour la poussière,1971,ar,678,C05,E01
+L1097,La fiscalité au Maroc : regards croisés,2019,fr,354,C41,E20
+L1098,Le silence d'Essaouira,2012,ar,784,C03,E11
+L1099,Fondements de l'optique : notions essentielles,2017,en,434,C13,E21
+L1100,Manuel de la comptabilité : édition de poche,2018,en,675,C41,E17
+L1101,Fondements de l'analyse : enjeux et débats,2004,fr,347,C14,E06
+L1102,Le silence de l'aube : le récit,2007,fr,622,C04,E04
+L1103,Les clés de la stratégie : regards croisés,2023,en,423,C44,E16
+L1104,Fondements de l'optique : nouvelle édition,2024,en,280,C11,E11
+L1105,Introduction à TCP/IP : enjeux et débats,2016,en,762,C25,E15
+L1106,La caravane en héritage : le récit,1965,fr,666,C04,E22
+L1107,La mer en héritage : édition augmentée,2004,fr,634,C04,E12
+L1108,La cybersécurité par la pratique : approche critique,1993,fr,121,C21,E13
+L1109,Maîtriser MongoDB : enjeux et débats,2007,en,824,C22,E13
+L1110,Introduction à l'écologie : le récit,2016,fr,198,C11,E07
+L1111,Découvrir la photographie,2026,ar,606,C61,E06
+L1112,TCP/IP par la pratique : enjeux et débats,2026,en,504,C24,E20
+L1113,Retour vers l'exil : regards croisés,2025,ar,581,C03,E04
+L1114,Neo4j : le guide complet — édition de poche,2016,fr,194,C21,E05
+L1115,Le chameau bleu apprend à lire : édition de poche,2008,fr,95,C52,E13
+L1116,Lettres de Fès : le récit,2023,fr,363,C04,E12
+L1117,La cybersécurité : niveau avancé — nouvelle édition,2020,fr,745,C24,E23
+L1118,TCP/IP : le guide complet — approche critique,1984,fr,710,C21,E19
+L1119,Essai sur la modernité : carnets,2013,en,440,C34,E24
+L1120,Comprendre la liberté : repères,2003,fr,537,C34,E02
+L1121,Fondements de la chimie organique : études de cas,2016,en,714,C13,E03
+L1122,La gestion de projet au Maroc : perspectives,2006,fr,393,C41,E09
+L1123,La nuit en héritage : notions essentielles,1978,fr,425,C03,E22
+L1124,Manuel de la comptabilité : enjeux et débats,1965,en,830,C43,E05
+L1125,Le silence de Mogador : le récit,2026,ar,756,C03,E09
+L1126,Les clés de la gestion de projet : édition de poche,2013,en,478,C45,E14
+L1127,TCP/IP par la pratique : édition augmentée,2014,fr,315,C27,E20
+L1128,Hadoop par la pratique : regards croisés,2007,en,291,C27,E06
+L1129,Le silence de la poussière : notions essentielles,2019,fr,210,C07,E19
+L1130,Les chemins de Mogador : perspectives,2024,fr,652,C04,E04
+L1131,Fondements de la génétique : études de cas,2021,fr,342,C12,E09
+L1132,Les chemins de l'Atlas : approche critique,2005,fr,462,C03,E06
+L1133,La modernité : une enquête — perspectives,2025,en,676,C32,E25
+L1134,MongoDB : niveau avancé — approche critique,2024,en,376,C24,E01
+L1135,La cybersécurité par la pratique : carnets,2022,fr,793,C26,E15
+L1136,Une saison pour Essaouira : édition augmentée,2019,fr,642,C03,E07
+L1137,Réussir la stratégie : regards croisés,2000,ar,591,C42,E11
+L1138,Les graphes : le guide complet — regards croisés,2009,en,469,C24,E11
+L1139,La pluie en héritage : perspectives,1974,ar,263,C06,E11
+L1140,Une saison pour Mogador : carnets,2023,fr,344,C04,E25
+L1141,Les probabilités : cours et exercices — le récit,2021,fr,824,C11,E18
+L1142,Fondements des statistiques : regards croisés,2020,fr,699,C12,E08
+L1143,Précis de la thermodynamique : études de cas,2000,fr,828,C14,E16
+L1144,Précis de la génétique : nouvelle édition,2021,en,251,C12,E06
+L1145,Maîtriser l'apprentissage automatique : études de cas,2020,fr,553,C27,E15
+L1146,Découvrir le malhoun : repères,2013,fr,107,C62,E20
+L1147,Introduction aux statistiques : édition de poche,2008,ar,294,C11,E03
+L1148,Le silence d'Essaouira : repères,2018,fr,350,C03,E25
+L1149,Le cloud : niveau avancé,1968,en,772,C27,E03
+L1150,Après la pluie,2023,fr,390,C05,E07
+L1151,Retour vers la mer : études de cas,2011,fr,270,C07,E26
+L1152,SQL par la pratique : repères,2004,en,216,C26,E18
+L1153,Le secret de Nour : nouvelle édition,1965,fr,94,C53,E09
+L1154,Introduction au NLP : nouvelle édition,2017,fr,387,C27,E10
+L1155,L'oubli en héritage : édition augmentée,2022,fr,383,C04,E16
+L1156,Précis de l'analyse : approche critique,1965,fr,514,C12,E23
+L1157,Maîtriser l'apprentissage automatique : perspectives,1967,fr,93,C21,E01
+L1158,Après la nuit : repères,1986,fr,220,C06,E08
+L1159,Nour et le grand voyage : notions essentielles,1968,fr,94,C53,E12
+L1160,Tanger en héritage : repères,2011,en,368,C07,E16
+L1161,Apprendre Hadoop en 30 jours : perspectives,2016,en,587,C27,E13
+L1162,Réussir la stratégie : le récit,2000,fr,743,C45,E01
+L1163,Les clés de l'économie circulaire : regards croisés,2004,fr,209,C44,E24
+L1164,Une saison pour Mogador : approche critique,2018,fr,217,C03,E15
+L1165,Regards sur Majorelle : nouvelle édition,2011,fr,669,C63,E26
+L1166,La mémoire en héritage : édition de poche,2017,en,195,C03,E07
+L1167,Maîtriser les microservices,2001,en,189,C27,E09
+L1168,Python : le guide complet — notions essentielles,2011,fr,290,C27,E18
+L1169,Maîtriser Cassandra,1960,fr,244,C26,E15
+L1170,Précis de l'algèbre linéaire : enjeux et débats,2019,en,664,C12,E22
+L1171,L'art et le jazz : édition augmentée,1996,fr,439,C62,E10
+L1172,Lettres de la caravane : édition de poche,2012,fr,143,C04,E26
+L1173,Les réseaux de neurones par la pratique : regards croisés,1968,en,314,C25,E15
+L1174,Comprendre la Méditerranée : regards croisés,1978,fr,469,C34,E08
+L1175,Une saison pour la médina : regards croisés,1972,ar,497,C07,E21
+L1176,Une saison pour la pluie : carnets,1973,ar,256,C05,E01
+L1177,Une saison pour Fès : approche critique,1986,fr,801,C03,E06
+L1178,Lettres de la nuit,2022,ar,287,C04,E11
+L1179,Maîtriser les microservices : le récit,1988,fr,593,C21,E15
+L1180,Kafka : le guide complet — nouvelle édition,2023,fr,105,C27,E05
+L1181,L'art et Majorelle : notions essentielles,2009,en,697,C62,E02
+L1182,L'analyse : cours et exercices — carnets,2016,fr,689,C13,E06
+L1183,Manuel de l'économie circulaire : perspectives,1994,en,671,C45,E03
+L1184,Comprendre l'identité : nouvelle édition,2024,fr,771,C31,E21
+L1185,Lettres de l'hiver : enjeux et débats,1990,ar,560,C06,E08
+L1186,Maîtriser Cassandra : enjeux et débats,2006,en,139,C24,E19
+L1187,La gouvernance : théorie et pratique,1984,fr,778,C45,E08
+L1188,Comprendre la Méditerranée : nouvelle édition,2022,fr,736,C34,E03
+L1189,Introduction à la génétique : carnets,2000,ar,445,C11,E05
+L1190,Linux : niveau avancé,2017,fr,284,C26,E06
+L1191,La stratégie : théorie et pratique — édition de poche,2018,fr,315,C42,E17
+L1192,Après la mémoire : regards croisés,1961,fr,399,C05,E18
+L1193,Précis de l'écologie : enjeux et débats,2007,fr,102,C11,E12
+L1194,Essai sur la liberté : regards croisés,1999,ar,763,C33,E11
+L1195,Mimi la chatte et le grand voyage : repères,1965,ar,76,C52,E07
+L1196,Lettres de l'exil : études de cas,2021,ar,184,C07,E23
+L1197,L'écologie pour l'ingénieur : édition de poche,2013,en,589,C11,E04
+L1198,La mer en héritage : le récit,2017,ar,190,C04,E16
+L1199,Histoire de l'Empire almohade : nouvelle édition,1960,fr,668,C34,E11
+L1200,Maîtriser Kafka : études de cas,2015,en,165,C27,E26
+L1201,Fondements de l'algèbre linéaire : repères,1994,fr,234,C12,E16
+L1202,Les clés de l'économie circulaire : approche critique,1986,ar,141,C43,E14
+L1203,Maîtriser TCP/IP : approche critique,1973,en,287,C27,E25
+L1204,Apprendre Neo4j en 30 jours : regards croisés,2003,en,486,C22,E06
+L1205,SQL par la pratique : enjeux et débats,2025,fr,162,C24,E08
+L1206,Fondements de la génétique : édition augmentée,2015,fr,251,C12,E17
+L1207,Maîtriser les algorithmes : approche critique,2025,en,684,C21,E23
+L1208,Retour vers l'Atlas,1996,ar,806,C04,E23
+L1209,Manuel du droit des affaires : perspectives,2025,fr,454,C45,E16
+L1210,La tortue et le grand voyage,2007,ar,102,C53,E04
+L1211,L'art et le cinéma marocain : regards croisés,2008,en,575,C63,E04
+L1212,Manuel de la comptabilité : perspectives,2023,en,275,C44,E14
+L1213,Histoire de la Méditerranée : repères,2004,fr,770,C32,E19
+L1214,Retour vers la mémoire,2019,fr,596,C03,E09
+L1215,La mécanique quantique : cours et exercices — nouvelle édition,1963,ar,498,C13,E21
+L1216,Cassandra : niveau avancé — édition de poche,2013,en,481,C25,E13
+L1217,La biochimie pour l'ingénieur,2000,fr,682,C12,E19
+L1218,Découvrir la photographie : le récit,2016,fr,820,C61,E18
+L1219,Précis de l'algèbre linéaire : approche critique,2007,fr,314,C14,E20
+L1220,Maîtriser Cassandra : regards croisés,2013,fr,749,C26,E10
+L1221,Une saison pour la médina : repères,2016,ar,239,C06,E10
+L1222,Lettres de l'exil : le récit,2026,fr,593,C04,E10
+L1223,Après l'oubli : regards croisés,1968,fr,655,C06,E15
+L1224,Le secret du dragon de l'Atlas : édition augmentée,1961,ar,40,C51,E08
+L1225,Introduction aux algorithmes : enjeux et débats,1967,fr,254,C27,E25
+L1226,L'algèbre linéaire pour l'ingénieur : édition augmentée,1985,en,601,C14,E16
+L1227,SQL : le guide complet,2015,en,393,C24,E04
+L1228,Retour vers l'aube : carnets,2010,fr,542,C05,E24
+L1229,Maîtriser MongoDB : études de cas,2018,en,183,C26,E11
+L1230,L'enfance en héritage : regards croisés,2002,fr,297,C06,E24
+L1231,Après la caravane : regards croisés,2024,fr,98,C05,E02
+L1232,Lettres de l'hiver : approche critique,2010,fr,793,C04,E13
+L1233,Fondements de la biochimie : carnets,2022,fr,349,C13,E10
+L1234,Fondements de l'écologie : édition augmentée,2007,ar,390,C14,E13
+L1235,Les migrations : une enquête — notions essentielles,2024,en,327,C33,E24
+L1236,Sami et Lina apprend à lire : le récit,2026,fr,104,C53,E02
+L1237,Apprendre MongoDB en 30 jours,2006,en,794,C25,E08
+L1238,Réussir l'économie circulaire : notions essentielles,2013,en,454,C41,E13
+L1239,Après la caravane : perspectives,1995,fr,204,C07,E14
+L1240,Linux : le guide complet,1971,fr,260,C27,E22
+L1241,Le secret de Petit Lion : édition de poche,1989,fr,99,C53,E01
+L1242,Le secret de Petit Lion : approche critique,2012,fr,94,C53,E25
+L1243,Manuel de l'économie circulaire : nouvelle édition,2014,ar,813,C44,E24
+L1244,L'exil en héritage,2011,fr,822,C04,E21
+L1245,Lettres de la médina : édition de poche,2003,ar,406,C03,E11
+L1246,Les graphes : niveau avancé — perspectives,1977,en,535,C24,E11
+L1247,Les chemins de la poussière : repères,1970,en,351,C03,E16
+L1248,Les aventures de Nour,1963,fr,110,C51,E20
+L1249,Le marketing digital : théorie et pratique,2020,fr,583,C44,E07
+L1250,Introduction à Cassandra : études de cas,1985,fr,701,C21,E17
+L1251,Maîtriser Spark : carnets,2021,fr,581,C21,E15
+L1252,Les probabilités : cours et exercices — perspectives,2003,ar,824,C13,E04
+L1253,Précis des statistiques : notions essentielles,2025,fr,438,C13,E26
+L1254,Apprendre TCP/IP en 30 jours : enjeux et débats,2015,en,450,C21,E13
+L1255,Apprendre la cybersécurité en 30 jours,2002,en,600,C25,E23
+L1256,Histoire de l'identité : regards croisés,1965,ar,667,C31,E19
+L1257,Fondements de la génétique : carnets,2013,en,512,C12,E09
+L1258,Les chemins de Fès : études de cas,2019,fr,685,C03,E18
+L1259,La finance islamique : théorie et pratique — carnets,2002,fr,546,C42,E07
+L1260,Fondements des probabilités : édition augmentée,2016,fr,809,C11,E24
+L1261,Lettres de l'aube : repères,2021,ar,158,C07,E23
+L1262,Penser l'Empire almohade : édition de poche,2016,fr,639,C31,E09
+L1263,Fondements de la biochimie : regards croisés,1977,fr,331,C11,E01
+L1264,Retour vers l'hiver : perspectives,2024,en,581,C06,E04
+L1265,Une saison pour la caravane : repères,2022,ar,268,C03,E16
+L1266,Penser l'Empire almohade : nouvelle édition,1976,fr,417,C31,E04
+L1267,Neo4j : le guide complet — édition augmentée,2016,fr,772,C22,E22
+L1268,Les chemins de la médina : notions essentielles,2003,fr,268,C05,E07
+L1269,Apprendre Python en 30 jours : repères,2016,en,602,C22,E06
+L1270,La mer en héritage : édition de poche,2011,en,439,C03,E16
+L1271,Après l'Atlas : regards croisés,2010,ar,530,C07,E09
+L1272,Après l'aube : le récit,2020,fr,208,C03,E07
+L1273,Kubernetes : niveau avancé — édition de poche,2014,fr,657,C24,E10
+L1274,Les chemins de l'hiver : études de cas,2021,fr,748,C03,E03
+L1275,Les chemins de la nuit : enjeux et débats,2004,fr,351,C06,E01
+L1276,Lettres de la poussière : repères,2011,fr,672,C03,E08
+L1277,Maîtriser la cybersécurité : notions essentielles,1962,fr,172,C27,E18
+L1278,Lettres de Tanger : le récit,2019,fr,335,C05,E07
+L1279,Manuel du commerce international : notions essentielles,2004,en,98,C42,E24
+L1280,Introduction aux réseaux de neurones : édition de poche,2014,fr,229,C25,E02
+L1281,Maîtriser la cybersécurité : enjeux et débats,2014,fr,734,C24,E21
+L1282,La finance islamique : théorie et pratique — édition de poche,2012,ar,212,C44,E17
+L1283,Le cloud par la pratique : repères,2017,fr,787,C24,E06
+L1284,Regards sur le zellige : perspectives,1980,fr,280,C63,E06
+L1285,Maîtriser les microservices : regards croisés,2025,en,186,C21,E08
+L1286,Fès en héritage : perspectives,2003,fr,605,C05,E15
+L1287,Kafka : niveau avancé — édition augmentée,2025,en,134,C22,E08
+L1288,MongoDB : le guide complet — nouvelle édition,2019,en,373,C22,E10
+L1289,Les chemins de la nuit : carnets,1991,ar,104,C05,E07
+L1290,Tanger en héritage : notions essentielles,2018,ar,606,C07,E23
+L1291,Maîtriser Spark : enjeux et débats,1981,fr,315,C27,E05
+L1292,Une saison pour la poussière : nouvelle édition,1988,ar,805,C06,E13
+L1293,Maîtriser Kubernetes : repères,1987,fr,421,C21,E12
+L1294,Mimi la chatte et le grand voyage : enjeux et débats,1997,ar,82,C52,E18
+L1295,Les clés de la comptabilité : approche critique,2026,ar,267,C41,E02
+L1296,Les clés du marketing digital : approche critique,2005,fr,680,C41,E22
+L1297,Manuel de la gouvernance : repères,2015,fr,238,C42,E15
+L1298,Le secret des étoiles,2015,fr,45,C52,E08
+L1299,Retour vers l'exil : carnets,1982,fr,630,C03,E14
+L1300,Introduction aux probabilités : le récit,1982,en,804,C12,E09
+L1301,Maîtriser Java : notions essentielles,2022,fr,770,C22,E07
+L1302,Le marketing digital : théorie et pratique — édition augmentée,2010,en,190,C42,E14
+L1303,Après la frontière : édition de poche,2002,fr,710,C05,E23
+L1304,Penser le Maghreb : enjeux et débats,2024,en,623,C34,E21
+L1305,L'entrepreneuriat au Maroc,2011,fr,847,C45,E13
+L1306,Retour vers l'enfance : édition de poche,2024,fr,807,C04,E21
+L1307,SQL : le guide complet — perspectives,2002,en,246,C27,E07
+L1308,L'art et le zellige : édition augmentée,2025,fr,668,C63,E05
+L1309,Penser l'Empire almohade : notions essentielles,2009,fr,134,C33,E07
+L1310,Maîtriser SQL : perspectives,2018,fr,276,C27,E22
+L1311,Les graphes par la pratique : regards croisés,2021,fr,642,C21,E23
+L1312,Les chemins de l'Atlas : édition de poche,1972,fr,579,C06,E19
+L1313,Les aventures du dragon de l'Atlas : carnets,2021,fr,43,C52,E10
+L1314,Histoire de la liberté : perspectives,2006,fr,631,C33,E17
+L1315,L'analyse : cours et exercices — édition augmentée,2026,en,532,C12,E16
+L1316,Le zellige : une histoire — perspectives,1966,ar,502,C61,E23
+L1317,La caravane en héritage : notions essentielles,1989,fr,840,C04,E18
+L1318,Réussir la finance islamique : carnets,1961,fr,308,C44,E14
+L1319,Apprendre le NLP en 30 jours : carnets,2015,fr,562,C27,E12
+L1320,La cybersécurité par la pratique : édition augmentée,2016,fr,755,C22,E20
+L1321,Fondements de la mécanique quantique : études de cas,2008,en,823,C13,E06
+L1322,Une saison pour l'hiver : notions essentielles,2010,fr,465,C03,E04
+L1323,Le silence de la médina : perspectives,2007,fr,778,C05,E19
+L1324,Le silence de l'oubli : carnets,2026,en,334,C05,E13
+L1325,SQL par la pratique : le récit,2009,fr,395,C22,E20
+L1326,Fondements des statistiques : repères,1975,en,391,C11,E03
+L1327,Apprendre la cybersécurité en 30 jours : regards croisés,2013,en,361,C25,E16
+L1328,Les clés du commerce international : édition de poche,2025,ar,90,C42,E21
+L1329,La comptabilité : théorie et pratique — études de cas,1995,en,745,C42,E25
+L1330,Après l'exil : nouvelle édition,2009,fr,144,C03,E23
+L1331,Introduction à SQL : édition augmentée,2012,fr,426,C22,E12
+L1332,Neo4j : le guide complet — approche critique,2007,fr,823,C24,E21
+L1333,La biochimie : cours et exercices — regards croisés,2024,fr,603,C12,E20
+L1334,La poussière en héritage : regards croisés,2016,fr,379,C05,E17
+L1335,Fondements des probabilités : enjeux et débats,2003,fr,262,C13,E20
+L1336,Après la frontière : le récit,2005,en,359,C03,E05
+L1337,Manuel de la stratégie : regards croisés,2013,ar,319,C43,E17
+L1338,Retour vers la médina : repères,2026,fr,464,C06,E03
+L1339,L'art et Majorelle : approche critique,2022,fr,553,C62,E25
+L1340,Essai sur la liberté : repères,1963,fr,253,C33,E22
+L1341,Les chemins de Tanger : carnets,2004,ar,322,C07,E21
+L1342,Histoire de l'Andalousie : études de cas,2000,fr,126,C34,E06
+L1343,La musique gnaoua : une histoire — carnets,2011,fr,709,C63,E14
+L1344,L'art et le zellige : études de cas,2005,fr,303,C61,E08
+L1345,Les clés du marketing digital : repères,1975,fr,502,C45,E11
+L1346,Manuel du commerce international : nouvelle édition,1996,fr,197,C41,E03
+L1347,SQL : le guide complet — regards croisés,2022,fr,374,C26,E13
+L1348,Le dragon de l'Atlas apprend à lire : enjeux et débats,1982,fr,76,C51,E03
+L1349,Penser l'identité : perspectives,1971,en,352,C34,E06
+L1350,La lune apprend à lire : le récit,1979,fr,67,C51,E02
+L1351,Précis de la biochimie : nouvelle édition,2014,ar,827,C11,E10
+L1352,Les clés de la fiscalité : enjeux et débats,1971,fr,730,C43,E08
+L1353,L'algèbre linéaire : cours et exercices — études de cas,2008,en,633,C14,E14
+L1354,La mémoire collective : une enquête — repères,2006,fr,729,C32,E10
+L1355,Réussir la comptabilité : nouvelle édition,2003,fr,745,C41,E17
+L1356,Le silence de Tanger : carnets,2009,fr,163,C07,E23
+L1357,Comprendre la Méditerranée : le récit,1998,en,294,C32,E02
+L1358,Le secret de Nour : regards croisés,1995,fr,103,C53,E08
+L1359,Le silence de l'exil : regards croisés,2009,ar,360,C04,E17
+L1360,Après l'aube : enjeux et débats,2005,fr,262,C05,E12
+L1361,Après la frontière : notions essentielles,1986,fr,255,C03,E14
+L1362,Comprendre la Renaissance : études de cas,2001,fr,622,C31,E09
+L1363,Précis des probabilités,2024,en,367,C14,E24
+L1364,Penser la ville : repères,2012,fr,369,C31,E14
+L1365,L'oubli en héritage : approche critique,2022,fr,565,C05,E26
+L1366,Essai sur l'Andalousie : nouvelle édition,2020,ar,628,C31,E16
+L1367,L'exil en héritage : nouvelle édition,2026,fr,709,C04,E11
+L1368,Une saison pour la pluie : nouvelle édition,2003,fr,735,C05,E03
+L1369,Les aventures du chameau bleu : carnets,2020,fr,52,C53,E15
+L1370,Les graphes : le guide complet — approche critique,2004,fr,469,C27,E15
+L1371,Les chemins de l'hiver : repères,2002,fr,597,C07,E05
+L1372,Après la médina : approche critique,1999,fr,108,C06,E09
+L1373,Fondements de la thermodynamique : notions essentielles,2010,fr,375,C13,E15
+L1374,Maîtriser les algorithmes : études de cas,2019,fr,569,C24,E12
+L1375,Apprendre Neo4j en 30 jours : repères,2008,en,729,C22,E11
+L1376,Les chemins de Fès : approche critique,2003,fr,767,C07,E06
+L1377,Une saison pour la mémoire : repères,2023,fr,234,C05,E19
+L1378,La stratégie : théorie et pratique — enjeux et débats,2008,ar,705,C43,E12
+L1379,Les chemins de l'hiver : enjeux et débats,2009,fr,601,C07,E02
+L1380,L'enfance en héritage : édition augmentée,1991,fr,236,C05,E18
+L1381,Le silence de Mogador : regards croisés,2000,ar,603,C03,E16
+L1382,Essaouira en héritage : nouvelle édition,1985,ar,659,C07,E24
+L1383,Petit Lion et le grand voyage : repères,1999,ar,83,C53,E22
+L1384,Comprendre la mémoire collective : repères,1991,ar,800,C34,E12
+L1385,Réussir la finance islamique : regards croisés,2004,ar,522,C43,E22
+L1386,Comprendre la conscience,2001,fr,424,C31,E03
+L1387,L'art et le jazz : repères,2019,en,804,C61,E21
+L1388,Fondements des probabilités : carnets,2007,fr,586,C12,E19
+L1389,Linux par la pratique : regards croisés,2026,en,130,C21,E10
+L1390,Regards sur l'impressionnisme : nouvelle édition,1991,fr,652,C63,E11
+L1391,Une saison pour la mémoire : édition de poche,2004,fr,806,C03,E10
+L1392,Une saison pour la frontière : le récit,1997,en,802,C05,E18
+L1393,Les clés de la finance islamique,2016,fr,835,C42,E15
+L1394,Retour vers la poussière : regards croisés,1989,fr,548,C06,E16
+L1395,Apprendre Kubernetes en 30 jours : notions essentielles,2020,en,523,C27,E10
+L1396,Les clés de l'économie circulaire : notions essentielles,2006,en,327,C41,E19
+L1397,Les graphes par la pratique : enjeux et débats,2005,fr,560,C21,E17
+L1398,Les chemins de Mogador : notions essentielles,2015,ar,131,C03,E17
+L1399,TCP/IP : niveau avancé — édition augmentée,2023,en,264,C27,E13
+L1400,La conscience : une enquête — édition de poche,2003,en,222,C32,E23
+L1401,Réussir la stratégie : repères,2018,ar,172,C42,E11
+L1402,Lettres de la pluie : le récit,2026,ar,711,C04,E03
+L1403,Le chameau bleu et le grand voyage : nouvelle édition,2026,fr,83,C51,E21
+L1404,Retour vers Essaouira : approche critique,1978,fr,237,C03,E24
+L1405,Neo4j : le guide complet — le récit,2013,fr,724,C26,E14
+L1406,Lettres de la médina : regards croisés,2005,fr,212,C03,E21
+L1407,Manuel de la finance islamique : le récit,2021,fr,723,C43,E11
+L1408,Le silence de la pluie : études de cas,1988,fr,723,C07,E06
+L1409,Le silence de la mémoire : carnets,2002,fr,828,C07,E12
+L1410,Petit Lion et le grand voyage : approche critique,2006,fr,93,C51,E21
+L1411,Le cloud : le guide complet — notions essentielles,2024,en,142,C25,E24
+L1412,Après la mémoire : édition de poche,2023,ar,486,C03,E15
+L1413,Lettres de la caravane : notions essentielles,2007,ar,210,C06,E10
+L1414,Apprendre Linux en 30 jours : approche critique,1974,fr,661,C27,E12
+L1415,Lettres de Fès : édition augmentée,2010,ar,272,C04,E11
+L1416,Regards sur le malhoun,2012,fr,474,C61,E11
+L1417,MongoDB : niveau avancé — édition augmentée,1960,en,240,C27,E19
+L1418,Une saison pour Mogador : le récit,2002,fr,257,C06,E26
+L1419,Le zellige : une histoire — édition augmentée,2023,ar,710,C63,E14
+L1420,La caravane en héritage : édition de poche,2014,en,448,C06,E03
+L1421,Lettres de la mer : perspectives,1991,fr,688,C07,E20
+L1422,Précis de la chimie organique : le récit,2004,fr,333,C14,E16
+L1423,Réussir la finance islamique : nouvelle édition,2006,fr,764,C43,E12
+L1424,Retour vers l'exil : notions essentielles,2010,fr,203,C07,E23
+L1425,Fondements de la génétique : enjeux et débats,2024,fr,678,C13,E01
+L1426,Lettres de la caravane : repères,2026,fr,375,C04,E01
+L1427,Penser la Méditerranée : perspectives,2005,en,645,C31,E15
+L1428,Lettres de l'Atlas : perspectives,2019,ar,841,C03,E06
+L1429,Penser la mémoire collective : nouvelle édition,2016,ar,819,C33,E07
+L1430,Essai sur l'Andalousie : carnets,2014,fr,134,C31,E21
+L1431,Introduction aux microservices : approche critique,2007,fr,247,C26,E14
+L1432,Précis de l'analyse : regards croisés,1963,fr,759,C13,E12
+L1433,Python : niveau avancé — édition de poche,1964,fr,99,C25,E23
+L1434,Linux par la pratique : édition de poche,2016,en,507,C22,E26
+L1435,Après l'oubli : carnets,2002,fr,524,C05,E16
+L1436,Les probabilités : cours et exercices — regards croisés,2026,ar,699,C13,E14
+L1437,Retour vers Essaouira : édition augmentée,2020,ar,120,C06,E02
+L1438,MongoDB : le guide complet — enjeux et débats,1983,fr,189,C26,E25
+L1439,SQL : le guide complet — études de cas,2012,fr,143,C21,E06
+L1440,Le silence de Mogador : enjeux et débats,2005,ar,277,C04,E19
+L1441,Les chemins de l'exil : notions essentielles,1987,fr,710,C07,E23
+L1442,Histoire de la conscience : repères,2000,fr,186,C33,E15
+L1443,Les clés de la finance islamique : approche critique,2017,fr,204,C44,E17
+L1444,Maîtriser le NLP : approche critique,2021,en,299,C27,E08
+L1445,Maîtriser Kubernetes : approche critique,1985,en,176,C27,E07
+L1446,Une saison pour la mémoire : notions essentielles,1981,fr,121,C07,E26
+L1447,Le cloud par la pratique : notions essentielles,1990,fr,667,C25,E15
+L1448,La mécanique quantique : cours et exercices — enjeux et débats,2010,fr,91,C12,E11
+L1449,La fiscalité au Maroc : approche critique,2009,ar,728,C43,E15
+L1450,SQL par la pratique : études de cas,2001,fr,841,C27,E02
+L1451,Regards sur le cinéma marocain,2010,fr,313,C62,E04
+L1452,L'art et le zellige : enjeux et débats,2018,en,205,C62,E19
+L1453,Le marketing digital : théorie et pratique — le récit,1966,ar,506,C44,E18
+L1454,Une saison pour l'exil : nouvelle édition,2000,fr,612,C07,E21
+L1455,Une saison pour la pluie : regards croisés,2015,en,521,C06,E26
+L1456,Lettres de la poussière : édition augmentée,2012,fr,219,C03,E16
+L1457,Comprendre l'Empire almohade,2018,en,650,C34,E12
+L1458,Introduction à Neo4j,1986,en,611,C21,E13
+L1459,MongoDB : le guide complet — repères,2014,en,742,C22,E07
+L1460,Le silence de la mer : repères,2014,fr,757,C07,E13
+L1461,Apprendre Kafka en 30 jours : repères,2021,en,530,C21,E18
+L1462,Les chemins de la médina : perspectives,2011,en,250,C06,E23
+L1463,Penser la Méditerranée : notions essentielles,1975,en,663,C32,E21
+L1464,Les probabilités : cours et exercices — notions essentielles,2016,en,247,C12,E24
+L1465,Une saison pour la mémoire : édition augmentée,2005,fr,608,C03,E09
+L1466,Le silence de l'aube : édition augmentée,2011,fr,494,C07,E09
+L1467,Après l'Atlas : notions essentielles,2005,en,550,C07,E04
+L1468,Réussir la finance islamique : perspectives,1977,fr,733,C41,E26
+L1469,SQL par la pratique : notions essentielles,1960,fr,657,C26,E06
+L1470,La mécanique quantique : cours et exercices — le récit,2023,ar,409,C11,E13
+L1471,Après l'exil : carnets,2024,fr,835,C03,E19
+L1472,Découvrir le zellige : notions essentielles,2018,ar,138,C62,E11
+L1473,Penser la Renaissance,2004,fr,391,C33,E25
+L1474,Les chemins de l'oubli : études de cas,1988,fr,361,C06,E01
+L1475,Réussir la stratégie : perspectives,1973,fr,356,C41,E15
+L1476,Fondements des statistiques : édition de poche,2009,fr,356,C11,E09
+L1477,Après la médina : regards croisés,2023,fr,368,C03,E06
+L1478,La finance islamique : théorie et pratique — enjeux et débats,1984,fr,316,C44,E19
+L1479,La tortue apprend à lire : repères,1984,ar,119,C51,E04
+L1480,Neo4j : niveau avancé — notions essentielles,1974,fr,714,C27,E12
+L1481,Une saison pour la poussière : études de cas,2009,fr,475,C03,E19
+L1482,L'enfance en héritage : approche critique,1997,fr,325,C03,E14
+L1483,La chimie organique pour l'ingénieur,1995,fr,252,C12,E03
+L1484,Les aventures du chameau bleu : études de cas,2017,en,69,C51,E22
+L1485,Fondements de la génétique : édition de poche,1984,fr,530,C14,E15
+L1486,Les chemins de la pluie : études de cas,2022,ar,697,C05,E07
+L1487,Les chemins de l'aube : notions essentielles,1980,fr,449,C06,E25
+L1488,Hadoop : le guide complet — perspectives,2005,fr,351,C26,E04
+L1489,Les probabilités pour l'ingénieur : études de cas,2017,en,134,C12,E25
+L1490,Après la poussière : édition de poche,1997,fr,298,C03,E23
+L1491,Le silence de la poussière : enjeux et débats,2003,fr,481,C07,E14
+L1492,Maîtriser les réseaux de neurones : repères,2015,en,635,C22,E14
+L1493,TCP/IP par la pratique : perspectives,2018,en,129,C26,E15
+L1494,Les probabilités pour l'ingénieur : enjeux et débats,2019,fr,242,C11,E07
+L1495,Maîtriser Kubernetes : édition augmentée,1979,fr,197,C21,E24
+L1496,La lune apprend à lire : notions essentielles,2004,fr,63,C52,E24
+L1497,Introduction à Linux : le récit,1970,en,133,C22,E19
+L1498,Les clés de la gouvernance,2021,fr,628,C42,E01
+L1499,La tortue et le grand voyage : approche critique,2022,fr,63,C53,E14
+L1500,Introduction à Hadoop : édition de poche,2004,fr,808,C26,E14
+L1501,Après Essaouira : nouvelle édition,2003,fr,538,C05,E18
+L1502,Précis des statistiques : carnets,2007,fr,801,C13,E12
+L1503,Neo4j : niveau avancé — études de cas,1982,fr,366,C22,E06
+L1504,Comprendre la conscience : repères,2013,fr,684,C31,E09
+L1505,Après l'hiver : carnets,2003,fr,220,C04,E23
+L1506,Fès en héritage : édition de poche,1994,ar,766,C04,E08
+L1507,Regards sur l'impressionnisme : perspectives,2012,fr,229,C62,E11
+L1508,Comprendre la conscience : nouvelle édition,2011,fr,529,C31,E13
+L1509,Réussir la gestion de projet : nouvelle édition,2017,fr,509,C41,E10
+L1510,La thermodynamique : cours et exercices — édition de poche,2001,ar,192,C12,E24
+L1511,Réussir la comptabilité : le récit,2017,fr,610,C45,E02
+L1512,La nuit en héritage : édition augmentée,1992,ar,146,C05,E19
+L1513,Introduction aux statistiques : repères,2011,ar,114,C11,E14
+L1514,Découvrir la musique gnaoua : études de cas,2009,fr,333,C63,E14
+L1515,Introduction au NLP : repères,2001,en,691,C25,E13
+L1516,La stratégie : théorie et pratique — carnets,1989,ar,108,C44,E04
+L1517,Le silence de l'aube : enjeux et débats,2005,fr,422,C06,E18
+L1518,La modernité : une enquête — édition de poche,1979,fr,462,C34,E22
+L1519,Le silence d'Essaouira : approche critique,2008,fr,154,C04,E12
+L1520,La comptabilité au Maroc,2021,fr,106,C41,E25
+L1521,La mécanique quantique : cours et exercices — regards croisés,2001,fr,834,C13,E12
+L1522,Cassandra : le guide complet — notions essentielles,2001,en,380,C21,E03
+L1523,Le silence de la frontière : approche critique,2003,ar,268,C03,E13
+L1524,Maîtriser Kafka : notions essentielles,2008,en,459,C21,E25
+L1525,Tanger en héritage : nouvelle édition,2009,ar,766,C03,E02
+L1526,Maîtriser Kubernetes : notions essentielles,1983,fr,364,C25,E26
+L1527,Introduction à la génétique : édition de poche,2023,en,554,C12,E16
+L1528,Histoire de la Renaissance,1995,fr,302,C34,E03
+L1529,Essai sur les migrations : nouvelle édition,1969,en,797,C31,E12
+L1530,Le commerce international au Maroc : notions essentielles,2017,fr,281,C43,E10
+L1531,Introduction à MongoDB : perspectives,1971,fr,196,C25,E18
+L1532,Le silence de la nuit : repères,2024,en,476,C04,E13
+L1533,Une saison pour l'oubli : édition de poche,1972,ar,167,C04,E17
+L1534,La poussière en héritage : approche critique,2014,en,114,C04,E24
+L1535,L'apprentissage automatique : le guide complet — notions essentielles,2000,en,405,C24,E26
+L1536,Histoire de la liberté : édition augmentée,2001,fr,757,C32,E10
+L1537,Précis de la thermodynamique : approche critique,2003,fr,669,C11,E19
+L1538,MongoDB par la pratique,2000,en,760,C22,E15
+L1539,Réussir l'économie circulaire : le récit,2026,fr,328,C42,E06
+L1540,Fondements de la topologie : perspectives,2014,fr,246,C12,E26
+L1541,Introduction aux statistiques : enjeux et débats,1972,fr,314,C14,E04
+L1542,Les chemins de la nuit : notions essentielles,2000,ar,243,C03,E26
+L1543,Kubernetes : le guide complet — notions essentielles,2008,en,638,C25,E10
+L1544,Après la nuit : perspectives,2012,fr,208,C04,E02
+L1545,Les chemins de la frontière : regards croisés,1965,fr,160,C05,E21
+L1546,Manuel de la stratégie : enjeux et débats,2026,en,248,C44,E01
+L1547,L'Andalousie : une enquête — approche critique,2013,fr,638,C31,E17
+L1548,La tortue apprend à lire : édition de poche,2020,fr,83,C51,E04
+L1549,Les clés de la stratégie : carnets,2021,fr,92,C43,E07
+L1550,Penser la Renaissance : nouvelle édition,1964,fr,245,C32,E02
+L1551,Le dragon de l'Atlas et le grand voyage : regards croisés,2008,fr,83,C52,E20
+L1552,La stratégie au Maroc : études de cas,2018,fr,565,C44,E06
+L1553,Penser la mémoire collective : le récit,1987,ar,369,C32,E02
+L1554,Retour vers Essaouira : repères,1991,en,432,C06,E25
+L1555,Neo4j par la pratique : nouvelle édition,2004,en,458,C21,E03
+L1556,Réussir le commerce international : regards croisés,2012,fr,723,C45,E17
+L1557,La biochimie : cours et exercices — édition de poche,2007,fr,761,C11,E09
+L1558,Introduction aux algorithmes : édition augmentée,1974,en,228,C24,E18
+L1559,Introduction à la biochimie : le récit,2005,ar,237,C13,E03
+L1560,Après Mogador,1965,ar,713,C06,E03
+L1561,Le NLP : le guide complet — notions essentielles,2002,en,319,C25,E05
+L1562,Après la poussière : carnets,2012,ar,101,C04,E24
+L1563,Apprendre TCP/IP en 30 jours : approche critique,2018,en,469,C26,E09
+L1564,Le chameau bleu et le grand voyage : carnets,2022,fr,71,C52,E01
+L1565,Retour vers Essaouira : le récit,1998,fr,110,C03,E16
+L1566,Le silence de la poussière : perspectives,1962,en,540,C04,E17
+L1567,La nuit en héritage : enjeux et débats,1993,fr,222,C07,E08
+L1568,Maîtriser le cloud : études de cas,1970,en,430,C25,E07
+L1569,Maîtriser MongoDB : perspectives,2007,en,282,C21,E08
+L1570,Linux : niveau avancé — regards croisés,2022,en,352,C25,E14
+L1571,La chimie organique pour l'ingénieur : perspectives,1979,ar,673,C12,E06
+L1572,La pluie en héritage : carnets,1965,fr,801,C05,E20
+L1573,Retour vers la frontière : édition de poche,2015,ar,658,C06,E10
+L1574,Comprendre les migrations : le récit,1966,ar,671,C34,E02
+L1575,Lettres de la poussière : édition de poche,2006,fr,620,C04,E23
+L1576,Lettres de l'oubli : le récit,1988,ar,400,C06,E19
+L1577,Essai sur l'Andalousie : édition de poche,2026,fr,720,C34,E25
+L1578,Le droit des affaires : théorie et pratique — notions essentielles,1960,fr,473,C45,E17
+L1579,Le silence de Fès : repères,2008,ar,393,C04,E07
+L1580,Après la pluie : regards croisés,1995,fr,266,C04,E19
+L1581,Une saison pour l'hiver : études de cas,2002,fr,309,C06,E25
+L1582,Les chemins de Mogador : le récit,2025,en,838,C06,E23
+L1583,Après l'enfance,2009,ar,681,C05,E10
+L1584,Lettres de la médina : perspectives,2015,fr,536,C03,E19
+L1585,Les chemins de l'exil : le récit,2009,ar,485,C06,E08
+L1586,La chimie organique : cours et exercices — études de cas,2015,ar,127,C14,E22
+L1587,Après l'enfance : carnets,1964,fr,252,C06,E06
+L1588,Maîtriser Hadoop : notions essentielles,2001,fr,493,C22,E17
+L1589,Retour vers l'aube : perspectives,2014,fr,448,C07,E22
+L1590,Maîtriser SQL : nouvelle édition,2002,fr,591,C24,E23
+L1591,Penser la modernité : regards croisés,2021,fr,643,C31,E09
+L1592,Comprendre l'Empire almohade : enjeux et débats,2001,fr,291,C32,E13
+L1593,Les aventures de Sami et Lina : le récit,2006,fr,72,C52,E13
+L1594,Manuel de la stratégie : édition de poche,2007,fr,560,C44,E25
+L1595,Le secret de la lune : édition augmentée,2020,ar,120,C53,E11
+L1596,Une saison pour Fès : regards croisés,1974,fr,374,C06,E22
+L1597,Retour vers la pluie : repères,2016,en,793,C06,E17
+L1598,Le silence de la poussière : nouvelle édition,2010,fr,497,C07,E12
+L1599,L'hiver en héritage : repères,2003,fr,666,C06,E17
+L1600,Apprendre les microservices en 30 jours : regards croisés,1991,en,481,C26,E11
+L1601,L'identité : une enquête — édition de poche,2002,fr,388,C31,E21
+L1602,Fondements de la thermodynamique : enjeux et débats,2000,fr,714,C13,E02
+L1603,L'art et le cinéma marocain : nouvelle édition,2020,ar,711,C62,E02
+L1604,Comprendre la modernité : perspectives,2006,fr,122,C34,E20
+L1605,Nour et le grand voyage : le récit,2017,fr,82,C52,E13
+L1606,Les clés de la gestion de projet : enjeux et débats,1996,fr,753,C44,E04
+L1607,Découvrir la musique gnaoua : édition augmentée,1965,ar,545,C63,E11
+L1608,Hadoop : niveau avancé — repères,1993,en,683,C27,E21
+L1609,Les microservices : le guide complet — le récit,2008,en,645,C25,E08
+L1610,Apprendre Python en 30 jours : carnets,2016,en,350,C24,E10
+L1611,Retour vers la nuit : le récit,2001,ar,746,C06,E01
+L1612,Maîtriser la cybersécurité : études de cas,2023,en,606,C25,E11
+L1613,Une saison pour l'exil : approche critique,1970,fr,449,C06,E08
+L1614,Fondements de la mécanique quantique : perspectives,2021,fr,572,C11,E14
+L1615,Manuel de la gouvernance : approche critique,2021,fr,296,C41,E18
+L1616,Essai sur la liberté : approche critique,2002,fr,240,C31,E26
+L1617,Introduction aux algorithmes : notions essentielles,2002,fr,274,C27,E09
+L1618,Manuel de la comptabilité : nouvelle édition,1974,fr,165,C45,E13
+L1619,Introduction à SQL : notions essentielles,2001,fr,297,C25,E08
+L1620,Essai sur l'identité : nouvelle édition,2017,en,591,C32,E17
+L1621,Apprendre Spark en 30 jours : le récit,1961,fr,99,C27,E01
+L1622,Manuel de l'économie circulaire : édition augmentée,2017,fr,767,C45,E22
+L1623,L'aube en héritage : repères,2019,ar,604,C04,E16
+L1624,Introduction à Spark : notions essentielles,2026,en,394,C24,E06
+L1625,Lettres de l'oubli : études de cas,1980,fr,246,C06,E24
+L1626,Retour vers Mogador : perspectives,2025,ar,745,C03,E01
+L1627,Réussir la fiscalité : carnets,2015,fr,567,C42,E22
+L1628,L'économie circulaire : théorie et pratique — édition augmentée,2010,en,830,C43,E03
+L1629,Les probabilités : cours et exercices — repères,2013,fr,449,C14,E19
+L1630,Essai sur la Renaissance : édition de poche,2021,fr,750,C34,E20
+L1631,Tanger en héritage : approche critique,2013,fr,720,C05,E04
+L1632,Le secret de la lune : perspectives,1975,ar,71,C52,E04
+L1633,Lettres de l'hiver : édition augmentée,1962,fr,608,C03,E01
+L1634,Les clés de la finance islamique : regards croisés,1968,fr,594,C44,E11
+L1635,Le secret de la lune : études de cas,2015,ar,119,C52,E16
+L1636,Les chemins de la médina : enjeux et débats,1970,fr,732,C05,E12
+L1637,Les clés de la stratégie : le récit,2018,ar,388,C43,E14
+L1638,L'écologie : cours et exercices — édition augmentée,2015,fr,204,C12,E16
+L1639,Une saison pour l'oubli : approche critique,2010,fr,545,C07,E14
+L1640,Retour vers l'aube : édition de poche,2025,fr,458,C07,E20
+L1641,Les chemins de l'hiver : notions essentielles,2011,ar,493,C06,E20
+L1642,Une saison pour l'enfance : notions essentielles,2016,ar,412,C07,E21
+L1643,Retour vers l'oubli : nouvelle édition,2026,fr,825,C04,E24
+L1644,Le zellige : une histoire — carnets,2006,fr,281,C62,E25
+L1645,Lettres de la poussière : perspectives,2020,fr,384,C07,E08
+L1646,Le marketing digital au Maroc,2023,en,480,C45,E15
+L1647,Précis de l'écologie : regards croisés,2018,fr,390,C14,E08
+L1648,L'identité : une enquête — carnets,2001,en,213,C34,E06
+L1649,La chimie organique : cours et exercices — édition augmentée,2014,fr,546,C12,E03
+L1650,Apprendre le cloud en 30 jours : approche critique,2024,fr,799,C27,E23
+L1651,Apprendre SQL en 30 jours : repères,2005,fr,448,C22,E09
+L1652,Après la caravane : le récit,2016,ar,578,C07,E06
+L1653,Apprendre TCP/IP en 30 jours : perspectives,2006,fr,203,C26,E17
+L1654,Le secret de Mimi la chatte : regards croisés,2014,fr,89,C51,E08
+L1655,Les algorithmes par la pratique : approche critique,2025,en,94,C26,E17
+L1656,L'écologie : cours et exercices — repères,1975,fr,473,C14,E10
+L1657,Réussir la finance islamique : études de cas,2013,fr,600,C44,E14
+L1658,Fondements de la génétique : approche critique,2025,fr,286,C11,E08
+L1659,Manuel de la gestion de projet : édition de poche,2002,en,254,C41,E25
+L1660,Apprendre les microservices en 30 jours : enjeux et débats,1978,en,226,C27,E21
+L1661,Les chemins de Fès : édition de poche,1992,en,795,C05,E13
+L1662,Les clés de l'entrepreneuriat : nouvelle édition,2011,ar,388,C42,E05
+L1663,Les aventures de Nour : le récit,2019,fr,84,C53,E19
+L1664,La tortue apprend à lire : le récit,2012,fr,95,C52,E21
+L1665,Une saison pour la pluie : études de cas,2021,ar,212,C05,E12
+L1666,Maîtriser SQL : enjeux et débats,2025,en,147,C27,E19
+L1667,La poussière en héritage : le récit,2025,fr,137,C04,E22
+L1668,Manuel du droit des affaires : approche critique,1993,ar,108,C45,E17
+L1669,Réussir le marketing digital,1971,fr,380,C45,E01
+L1670,L'impressionnisme : une histoire — carnets,2021,fr,829,C62,E23
+L1671,Précis de la biochimie : regards croisés,2020,ar,443,C11,E25
+L1672,Fondements de l'analyse : repères,1989,fr,577,C14,E22
+L1673,Introduction à la chimie organique : le récit,2012,fr,317,C11,E13
+L1674,Lettres d'Essaouira : enjeux et débats,2008,fr,716,C04,E18
+L1675,Apprendre TCP/IP en 30 jours : carnets,2012,en,98,C27,E25
+L1676,Manuel du commerce international : édition de poche,2014,fr,366,C44,E25
+L1677,Mogador en héritage : perspectives,1997,fr,254,C04,E06
+L1678,La comptabilité au Maroc : carnets,2009,fr,794,C41,E15
+L1679,L'hiver en héritage : notions essentielles,1982,fr,440,C07,E01
+L1680,Fondements de l'analyse : édition de poche,1966,fr,450,C11,E09
+L1681,Lettres de la mémoire : enjeux et débats,2008,ar,221,C06,E09
+L1682,Introduction à SQL : nouvelle édition,2011,en,455,C26,E06
+L1683,Le silence de la médina : regards croisés,2018,fr,728,C04,E23
+L1684,Les migrations : une enquête — édition de poche,2011,fr,438,C34,E26
+L1685,L'écologie : cours et exercices — édition de poche,1968,ar,741,C14,E19
+L1686,La thermodynamique pour l'ingénieur : approche critique,1993,fr,795,C14,E07
+L1687,La biochimie : cours et exercices — le récit,2023,fr,495,C12,E09
+L1688,Retour vers l'oubli : repères,2005,fr,823,C07,E07
+L1689,Maîtriser Neo4j : carnets,2013,fr,166,C26,E09
+L1690,Lettres de l'hiver : regards croisés,1980,fr,819,C06,E03
+L1691,Apprendre Kubernetes en 30 jours : édition augmentée,2014,fr,334,C24,E21
+L1692,SQL par la pratique : édition de poche,1979,fr,370,C21,E05
+L1693,Précis de la topologie : repères,1975,fr,112,C14,E17
+L1694,Maîtriser les algorithmes : notions essentielles,1969,fr,114,C21,E08
+L1695,La mécanique quantique : cours et exercices — perspectives,1979,fr,418,C12,E08
+L1696,Essai sur l'identité : édition de poche,2001,fr,762,C31,E01
+L1697,Précis de la chimie organique : approche critique,2001,fr,269,C11,E05
+L1698,Histoire de l'Empire almohade : regards croisés,1985,fr,445,C31,E04
+L1699,Manuel de l'entrepreneuriat : perspectives,2018,fr,170,C45,E12
+L1700,Lettres de la médina : enjeux et débats,2017,ar,528,C04,E25
+L1701,Introduction à la topologie : repères,1970,fr,450,C12,E01
+L1702,Retour vers l'Atlas : repères,1985,fr,140,C05,E19
+L1703,Retour vers l'aube : études de cas,1969,fr,477,C05,E08
+L1704,Le silence d'Essaouira : perspectives,1978,en,366,C06,E04
+L1705,Introduction aux algorithmes : édition de poche,2000,en,432,C24,E25
+L1706,La ville : une enquête — études de cas,1973,fr,219,C31,E03
+L1707,Le commerce international au Maroc : regards croisés,2007,fr,670,C45,E25
+L1708,Apprendre Neo4j en 30 jours : nouvelle édition,2014,fr,298,C22,E02
+L1709,Kubernetes par la pratique : perspectives,1983,en,635,C26,E12
+L1710,Mimi la chatte apprend à lire : édition augmentée,2006,fr,63,C52,E02
+L1711,Précis de la génétique : regards croisés,2010,en,685,C13,E07
+L1712,Après la frontière : regards croisés,2024,en,190,C04,E12
+L1713,MongoDB : niveau avancé — regards croisés,2005,en,833,C27,E06
+L1714,Après la caravane : études de cas,2001,ar,311,C06,E01
+L1715,Lettres de Mogador : notions essentielles,2007,en,449,C06,E21
+L1716,Les aventures de Mimi la chatte : études de cas,2005,fr,50,C51,E09
+L1717,Lettres de l'aube : perspectives,2024,fr,572,C05,E05
+L1718,L'algèbre linéaire pour l'ingénieur : carnets,1970,ar,117,C11,E17
+L1719,Apprendre Python en 30 jours : édition de poche,2010,en,812,C24,E06
+L1720,Réussir la finance islamique : le récit,1984,en,119,C43,E24
+L1721,Une saison pour la poussière : notions essentielles,2008,fr,292,C05,E03
+L1722,Découvrir l'impressionnisme : édition augmentée,2009,fr,462,C61,E25
+L1723,Réussir le marketing digital : enjeux et débats,1987,fr,273,C41,E18
+L1724,Les migrations : une enquête — carnets,2014,fr,743,C33,E13
+L1725,Apprendre les microservices en 30 jours : carnets,1974,fr,113,C27,E16
+L1726,Le commerce international : théorie et pratique — édition augmentée,2007,fr,806,C44,E08
+L1727,L'économie circulaire : théorie et pratique — regards croisés,2014,ar,833,C43,E19
+L1728,Maîtriser SQL : notions essentielles,2002,en,573,C27,E19
+L1729,La nuit en héritage : nouvelle édition,2014,ar,686,C06,E12
+L1730,Essai sur la liberté : notions essentielles,2011,fr,331,C33,E02
+L1731,La cybersécurité : le guide complet — études de cas,1992,fr,571,C25,E12
+L1732,Les clés de la fiscalité : repères,1978,fr,721,C44,E07
+L1733,Penser la Méditerranée : repères,2016,fr,703,C31,E15
+L1734,Neo4j : niveau avancé — édition de poche,2011,fr,572,C26,E21
+L1735,Apprendre l'apprentissage automatique en 30 jours : études de cas,2010,en,642,C21,E19
+L1736,Les microservices par la pratique : études de cas,2001,en,172,C25,E04
+L1737,Linux : le guide complet — perspectives,1967,fr,754,C24,E17
+L1738,Une saison pour la frontière : notions essentielles,1984,ar,148,C07,E05
+L1739,Après la pluie : approche critique,2020,fr,291,C04,E03
+L1740,La médina en héritage : nouvelle édition,1969,fr,705,C06,E18
+L1741,L'écologie pour l'ingénieur : carnets,2020,ar,745,C12,E19
+L1742,La tortue et le grand voyage : le récit,2013,ar,49,C51,E19
+L1743,SQL : niveau avancé — notions essentielles,2018,en,304,C26,E10
+L1744,Après la mer : édition augmentée,2013,ar,197,C04,E15
+L1745,Les aventures des étoiles : édition de poche,2020,ar,68,C52,E08
+L1746,Comprendre la ville : nouvelle édition,2008,fr,820,C34,E16
+L1747,Le droit des affaires au Maroc : carnets,2016,fr,678,C44,E19
+L1748,Une saison pour la frontière : enjeux et débats,1967,fr,535,C05,E22
+L1749,Maîtriser TCP/IP : études de cas,1998,en,608,C24,E03
+L1750,Fondements de la mécanique quantique : carnets,2020,fr,733,C12,E21
+L1751,Java : le guide complet — nouvelle édition,2005,fr,416,C24,E08
+L1752,Les microservices par la pratique : édition augmentée,2010,fr,460,C22,E17
+L1753,Retour vers la nuit : notions essentielles,2001,fr,809,C04,E19
+L1754,Les clés de la stratégie : enjeux et débats,2006,fr,610,C43,E05
+L1755,Penser l'Empire almohade : repères,1993,fr,91,C32,E14
+L1756,Le silence de la pluie : enjeux et débats,2008,fr,122,C07,E05
+L1757,Apprendre Python en 30 jours : perspectives,2000,en,413,C25,E04
+L1758,Introduction à Hadoop : le récit,2002,en,178,C21,E20
+L1759,Fondements de la topologie : approche critique,2016,fr,166,C14,E04
+L1760,Fondements de la génétique : nouvelle édition,1999,fr,673,C14,E15
+L1761,Manuel du marketing digital : enjeux et débats,1978,fr,327,C41,E21
+L1762,Manuel de la finance islamique : édition augmentée,2005,fr,102,C42,E04
+L1763,La chimie organique pour l'ingénieur : le récit,2026,fr,122,C12,E12
+L1764,Réussir la fiscalité : approche critique,2005,ar,780,C42,E10
+L1765,Lettres de la poussière : le récit,2026,ar,590,C06,E21
+L1766,Le silence de l'enfance : perspectives,2009,fr,775,C07,E26
+L1767,Le chameau bleu apprend à lire : notions essentielles,2006,en,91,C53,E11
+L1768,La poussière en héritage : édition de poche,1989,ar,831,C04,E11
+L1769,Les chemins de la poussière : nouvelle édition,2023,ar,496,C06,E14
+L1770,Maîtriser MongoDB : nouvelle édition,1997,en,422,C22,E02
+L1771,Spark : niveau avancé,1989,en,764,C22,E18
+L1772,Apprendre Spark en 30 jours : notions essentielles,2009,en,693,C21,E15
+L1773,Petit Lion apprend à lire : approche critique,2005,en,99,C52,E06
+L1774,Manuel de la fiscalité,2010,ar,178,C43,E19
+L1775,Lettres de la mémoire : édition de poche,2014,fr,592,C04,E19
+L1776,Fondements de l'analyse : approche critique,2023,fr,346,C12,E22
+L1777,Essai sur l'Empire almohade : études de cas,2026,fr,145,C31,E07
+L1778,La médina en héritage : études de cas,2015,fr,304,C03,E16
+L1779,Essaouira en héritage : enjeux et débats,2011,fr,656,C03,E15
+L1780,La pluie en héritage : approche critique,1965,en,678,C07,E21
+L1781,Le secret du dragon de l'Atlas : perspectives,2024,fr,95,C51,E04
+L1782,Hadoop par la pratique : repères,2004,fr,484,C25,E04
+L1783,L'entrepreneuriat : théorie et pratique — approche critique,1984,ar,410,C41,E23
+L1784,Fondements de la thermodynamique : regards croisés,2011,fr,825,C13,E15
+L1785,Lettres de Tanger : perspectives,2025,fr,110,C07,E10
+L1786,TCP/IP : le guide complet — repères,1987,en,383,C25,E07
+L1787,Manuel de la stratégie : études de cas,2023,ar,264,C43,E04
+L1788,Le silence de l'hiver : regards croisés,2011,fr,836,C05,E23
+L1789,Comprendre la conscience : carnets,2022,en,296,C32,E21
+L1790,Essai sur la conscience,2019,fr,487,C31,E24
+L1791,Comprendre l'identité : édition de poche,2012,en,794,C34,E05
+L1792,Réussir le commerce international : notions essentielles,2017,fr,754,C44,E12
+L1793,Java : le guide complet — notions essentielles,1961,fr,706,C25,E07
+L1794,Introduction à Linux : regards croisés,1973,fr,450,C27,E21
+L1795,Le jazz : une histoire — carnets,2014,en,658,C62,E15
+L1796,Une saison pour la mer : repères,2001,fr,168,C04,E16
+L1797,Histoire de la ville : carnets,2021,fr,790,C34,E13
+L1798,Précis de l'optique : approche critique,2000,fr,654,C14,E25
+L1799,La médina en héritage : notions essentielles,2025,fr,356,C04,E20
+L1800,Retour vers la poussière : édition de poche,2019,fr,292,C06,E26
+L1801,Maîtriser Cassandra : carnets,2020,en,526,C22,E25
+L1802,L'enfance en héritage : le récit,2012,fr,108,C05,E22
+L1803,Lettres de la mer : édition augmentée,2018,ar,828,C04,E14
+L1804,Apprendre les graphes en 30 jours : enjeux et débats,2005,fr,605,C25,E25
+L1805,Les aventures de la tortue : repères,2019,fr,99,C52,E10
+L1806,TCP/IP par la pratique : carnets,2022,en,377,C27,E04
+L1807,Après la poussière : le récit,1967,en,797,C03,E14
+L1808,Introduction à Neo4j : regards croisés,1966,fr,412,C21,E08
+L1809,Essai sur les migrations : repères,1980,fr,105,C33,E22
+L1810,Introduction à l'écologie : carnets,1972,fr,168,C11,E16
+L1811,Manuel du marketing digital : regards croisés,2002,fr,306,C44,E24
+L1812,Apprendre Kafka en 30 jours : nouvelle édition,2022,fr,506,C22,E08
+L1813,L'économie circulaire au Maroc,2003,en,795,C41,E15
+L1814,Manuel du droit des affaires : édition de poche,2024,en,180,C45,E18
+L1815,Les aventures de Petit Lion : approche critique,2020,fr,85,C52,E09
+L1816,L'analyse : cours et exercices — édition de poche,1980,ar,292,C14,E07
+L1817,Le cloud : niveau avancé — le récit,2001,en,687,C21,E04
+L1818,Fondements de la biochimie : le récit,2025,fr,816,C14,E20
+L1819,Les chemins de la poussière : approche critique,2020,ar,132,C04,E10
+L1820,Les aventures de Nour : repères,2013,en,68,C53,E22
+L1821,Lettres de la caravane : carnets,2005,ar,253,C05,E22
+L1822,Les aventures de la lune : perspectives,1997,fr,88,C53,E05
+L1823,Comprendre l'Empire almohade : carnets,2013,ar,141,C32,E15
+L1824,Les réseaux de neurones : niveau avancé,2020,fr,140,C27,E16
+L1825,Introduction à Kubernetes : perspectives,2000,en,515,C24,E15
+L1826,Après l'oubli : approche critique,2006,fr,104,C04,E15
+L1827,Lettres de l'aube : enjeux et débats,2020,fr,447,C07,E16
+L1828,Retour vers la nuit : regards croisés,2024,en,709,C06,E02
+L1829,Découvrir la musique gnaoua : carnets,2021,ar,478,C61,E14
+L1830,La finance islamique : théorie et pratique — études de cas,2018,fr,179,C43,E11
+L1831,Lettres de la poussière : carnets,2004,fr,717,C03,E13
+L1832,La tortue apprend à lire : approche critique,1965,fr,115,C52,E17
+L1833,La frontière en héritage : le récit,2006,ar,245,C07,E16
+L1834,TCP/IP : le guide complet — regards croisés,2014,fr,738,C22,E25
+L1835,L'exil en héritage : édition de poche,2006,fr,476,C06,E10
+L1836,La lune et le grand voyage : le récit,2021,fr,40,C52,E24
+L1837,Apprendre TCP/IP en 30 jours : notions essentielles,2014,fr,722,C27,E25
+L1838,Maîtriser le cloud : carnets,2022,en,810,C21,E14
+L1839,Apprendre le cloud en 30 jours : perspectives,1998,fr,443,C26,E19
+L1840,Maîtriser Java : nouvelle édition,2021,en,453,C25,E06
+L1841,Une saison pour l'oubli : édition augmentée,2003,fr,590,C07,E03
+L1842,Les chemins de la mer,2023,fr,514,C07,E26
+L1843,L'impressionnisme : une histoire — notions essentielles,2021,en,736,C62,E06
+L1844,Comprendre l'Empire almohade : regards croisés,2012,fr,761,C31,E02
+L1845,Lettres de la mer : repères,2022,fr,536,C04,E14
+L1846,Retour vers la pluie : carnets,2019,fr,386,C04,E24
+L1847,Une saison pour la médina : approche critique,1999,ar,225,C06,E16
+L1848,Apprendre Linux en 30 jours : notions essentielles,2016,fr,184,C25,E11
+L1849,Introduction à Cassandra : notions essentielles,2002,fr,484,C24,E15
+L1850,Les réseaux de neurones : le guide complet — le récit,2013,fr,275,C26,E24
+L1851,La mémoire collective : une enquête — édition augmentée,1989,fr,421,C32,E07
+L1852,Les chemins de l'oubli : nouvelle édition,2011,fr,371,C03,E12
+L1853,Le commerce international au Maroc : carnets,2007,en,428,C45,E19
+L1854,Réussir l'entrepreneuriat : nouvelle édition,2000,en,460,C44,E24
+L1855,Précis de la biochimie : édition augmentée,1996,fr,605,C11,E26
+L1856,Tanger en héritage : le récit,2021,en,818,C03,E24
+L1857,Lettres de la mémoire : approche critique,2025,ar,565,C03,E18
+L1858,Les chemins de la caravane : le récit,1998,ar,636,C05,E06
+L1859,Retour vers la mer : enjeux et débats,2002,en,221,C03,E06
+L1860,Penser l'Empire almohade : édition augmentée,2000,fr,387,C32,E17
+L1861,Retour vers l'enfance : regards croisés,2014,fr,760,C05,E26
+L1862,Retour vers l'Atlas : notions essentielles,1982,fr,382,C04,E12
+L1863,Précis de la thermodynamique : le récit,1989,ar,721,C12,E26
+L1864,Lettres de la frontière : carnets,2017,fr,459,C07,E25
+L1865,Maîtriser la cybersécurité : nouvelle édition,1985,en,692,C26,E11
+L1866,Après la médina : carnets,1988,fr,600,C03,E18
+L1867,Apprendre Cassandra en 30 jours : édition de poche,2012,fr,794,C26,E15
+L1868,Fondements de l'analyse : nouvelle édition,2008,fr,208,C13,E04
+L1869,La cybersécurité : niveau avancé — perspectives,2012,en,414,C26,E21
+L1870,Introduction à Python,1986,en,839,C22,E16
+L1871,Une saison pour Essaouira : nouvelle édition,2015,ar,608,C04,E23
+L1872,Les probabilités pour l'ingénieur : approche critique,1990,fr,488,C13,E13
+L1873,Les chemins de Mogador : édition augmentée,2016,fr,243,C04,E01
+L1874,Après la mer : repères,2020,fr,395,C04,E21
+L1875,L'art et la photographie : enjeux et débats,2011,ar,490,C63,E08
+L1876,Les chemins de la poussière : études de cas,2012,fr,133,C06,E16
+L1877,Réussir le marketing digital : carnets,1974,en,429,C45,E26
+L1878,L'analyse : cours et exercices — notions essentielles,2021,en,781,C14,E10
+L1879,Les microservices : niveau avancé — notions essentielles,2026,fr,362,C26,E01
+L1880,Précis de la biochimie : enjeux et débats,2011,fr,586,C12,E23
+L1881,Comprendre la Méditerranée : enjeux et débats,2021,en,773,C34,E26
+L1882,Comprendre la liberté : enjeux et débats,2005,ar,671,C34,E20
+L1883,Histoire de l'Empire almohade : carnets,2007,fr,236,C31,E20
+L1884,La liberté : une enquête — édition de poche,2020,ar,491,C32,E10
+L1885,Après Tanger : le récit,2017,ar,110,C07,E06
+L1886,Lettres de Fès : approche critique,2012,fr,247,C04,E12
+L1887,Après l'aube : édition de poche,1972,ar,257,C05,E14
+L1888,Les chemins de la poussière : édition de poche,1994,en,689,C04,E26
+L1889,Une saison pour la pluie : édition de poche,2017,en,434,C05,E07
+L1890,Neo4j : le guide complet — perspectives,2003,en,675,C25,E04
+L1891,SQL : niveau avancé — études de cas,2015,en,793,C26,E22
+L1892,Lettres de la nuit : repères,2003,ar,812,C05,E22
+L1893,Le silence de Fès : perspectives,1989,ar,599,C04,E14
+L1894,SQL : le guide complet — enjeux et débats,2003,fr,315,C21,E12
+L1895,Une saison pour la pluie : notions essentielles,2019,fr,294,C05,E07
+L1896,Les clés du marketing digital : regards croisés,2012,fr,841,C42,E14
+L1897,Les chemins de Fès : le récit,1996,ar,671,C03,E13
+L1898,Neo4j : le guide complet — carnets,2002,en,326,C26,E12
+L1899,Les étoiles et le grand voyage : nouvelle édition,1988,en,98,C52,E12
+L1900,Les clés de la gouvernance : édition de poche,1963,en,532,C41,E14
+L1901,Le silence de la médina : nouvelle édition,2022,ar,342,C04,E18
+L1902,Fondements de l'écologie : études de cas,2014,fr,584,C14,E01
+L1903,Après Fès : enjeux et débats,1997,fr,674,C04,E11
+L1904,Manuel de l'économie circulaire : notions essentielles,2006,fr,620,C42,E20
+L1905,La Renaissance : une enquête — enjeux et débats,1999,fr,153,C32,E21
+L1906,Python : niveau avancé — notions essentielles,2021,fr,529,C24,E01
+L1907,Les clés du commerce international : études de cas,2015,fr,732,C42,E01
+L1908,La biochimie pour l'ingénieur : approche critique,2023,fr,207,C13,E25
+L1909,La génétique pour l'ingénieur : études de cas,2005,en,757,C12,E07
+L1910,Une saison pour la poussière : enjeux et débats,2023,fr,266,C06,E01
+L1911,Lettres de la caravane : le récit,2014,ar,706,C07,E18
+L1912,Le silence de la caravane : perspectives,2012,ar,560,C07,E03
+L1913,Apprendre SQL en 30 jours : perspectives,1987,fr,672,C27,E21
+L1914,Regards sur la photographie : édition augmentée,2008,fr,804,C63,E18
+L1915,La stratégie : théorie et pratique — études de cas,2014,ar,554,C42,E08
+L1916,Spark par la pratique : carnets,2000,en,650,C22,E25
+L1917,Maîtriser Java : repères,2014,fr,95,C25,E17
+L1918,Une saison pour la frontière : carnets,2008,ar,826,C06,E05
+L1919,Le secret de la lune : approche critique,1992,fr,60,C52,E19
+L1920,Les aventures de la lune : édition de poche,1968,fr,61,C53,E17
+L1921,Apprendre Python en 30 jours : regards croisés,2026,en,370,C22,E06
+L1922,Une saison pour la pluie : le récit,2002,fr,837,C07,E25
+L1923,Petit Lion apprend à lire : nouvelle édition,1996,fr,71,C53,E22
+L1924,Apprendre Cassandra en 30 jours : notions essentielles,1961,en,257,C27,E18
+L1925,Après la mer : études de cas,2008,ar,632,C04,E01
+L1926,Une saison pour la mémoire : regards croisés,1998,ar,591,C06,E01
+L1927,Les chemins de la nuit : approche critique,1989,ar,472,C06,E12
+L1928,Essai sur la liberté : carnets,2001,fr,255,C34,E14
+L1929,La finance islamique : théorie et pratique — édition augmentée,1989,fr,820,C44,E01
+L1930,L'exil en héritage : repères,2018,fr,353,C03,E08
+L1931,Le silence de Tanger : regards croisés,2008,en,477,C07,E19
+L1932,Python : niveau avancé — édition augmentée,2023,fr,662,C27,E18
+L1933,Essai sur la liberté : le récit,1981,ar,224,C31,E12
+L1934,Introduction à la thermodynamique : repères,2013,fr,93,C12,E03
+L1935,Regards sur Majorelle : le récit,2019,fr,301,C61,E04
+L1936,Les microservices : le guide complet — édition augmentée,2017,en,374,C21,E25
+L1937,Retour vers la pluie : regards croisés,1982,fr,180,C03,E23
+L1938,Une saison pour Tanger : repères,2005,fr,809,C05,E07
+L1939,Introduction à l'analyse : approche critique,2000,fr,782,C14,E04
+L1940,Introduction à l'algèbre linéaire,2023,fr,798,C13,E12
+L1941,Le secret de Nour : notions essentielles,2014,en,54,C52,E10
+L1942,Précis des probabilités : le récit,2006,fr,268,C13,E06
+L1943,L'économie circulaire au Maroc : nouvelle édition,1963,ar,813,C43,E17
+L1944,L'algèbre linéaire pour l'ingénieur : études de cas,1967,fr,850,C12,E18
+L1945,Une saison pour Tanger : carnets,2022,fr,740,C07,E09
+L1946,Introduction aux microservices : notions essentielles,2024,en,522,C27,E06
+L1947,Les chemins de l'oubli : enjeux et débats,2022,fr,839,C05,E04
+L1948,Histoire de la mémoire collective : enjeux et débats,2003,fr,209,C32,E26
+L1949,Introduction aux graphes : nouvelle édition,2020,fr,787,C24,E15
+L1950,Une saison pour la mémoire : études de cas,2013,ar,805,C03,E12
+L1951,La ville : une enquête — le récit,1982,fr,116,C34,E02
+L1952,La tortue et le grand voyage : enjeux et débats,2006,fr,119,C51,E23
+L1953,Réussir la finance islamique : notions essentielles,1966,fr,778,C42,E09
+L1954,Les statistiques pour l'ingénieur : carnets,2018,fr,477,C11,E02
+L1955,Les statistiques pour l'ingénieur : nouvelle édition,1990,ar,113,C13,E06
+L1956,Après l'exil : le récit,2008,fr,713,C07,E04
+L1957,Lettres de l'oubli : notions essentielles,2012,fr,286,C07,E13
+L1958,Introduction à l'apprentissage automatique : édition augmentée,2012,en,410,C26,E22
+L1959,Introduction à Linux : perspectives,1967,en,752,C25,E07
+L1960,Les chemins de l'hiver : édition augmentée,2000,fr,130,C03,E20
+L1961,Histoire de l'Andalousie : le récit,2018,fr,528,C34,E21
+L1962,La thermodynamique pour l'ingénieur : carnets,2002,fr,653,C13,E09
+L1963,Petit Lion et le grand voyage : édition augmentée,2020,en,91,C52,E17
+L1964,Les probabilités : cours et exercices — édition de poche,2011,en,403,C12,E01
+L1965,Kafka par la pratique : études de cas,2004,en,186,C21,E03
+L1966,Une saison pour Mogador : édition de poche,2019,fr,594,C03,E02
+L1967,Réussir la finance islamique : édition augmentée,2014,fr,493,C42,E19
+L1968,Le droit des affaires au Maroc : édition augmentée,1963,ar,413,C43,E02
+L1969,La liberté : une enquête — études de cas,1976,fr,839,C31,E03
+L1970,Histoire de l'identité : perspectives,2003,fr,746,C32,E03
+L1971,La cybersécurité : le guide complet — repères,2020,en,749,C25,E11
+L1972,Manuel de l'économie circulaire : repères,2004,ar,735,C44,E06
+L1973,Les clés du marketing digital : perspectives,2004,fr,99,C42,E22
+L1974,La pluie en héritage : édition augmentée,2020,fr,99,C05,E24
+L1975,La chimie organique : cours et exercices — édition de poche,2013,en,777,C14,E22
+L1976,Fondements de la mécanique quantique : enjeux et débats,1968,fr,796,C14,E25
+L1977,Réussir l'économie circulaire : édition de poche,2023,fr,332,C45,E23
+L1978,La comptabilité au Maroc : enjeux et débats,2026,ar,268,C44,E08
+L1979,L'écologie pour l'ingénieur : nouvelle édition,2006,fr,744,C13,E13
+L1980,Les clés de l'économie circulaire : nouvelle édition,1996,fr,238,C43,E15
+L1981,Manuel du commerce international : enjeux et débats,2001,fr,457,C41,E12
+L1982,Les chemins de l'oubli : carnets,2016,fr,333,C05,E20
+L1983,Retour vers l'hiver : notions essentielles,2003,fr,328,C05,E13
+L1984,La stratégie : théorie et pratique — notions essentielles,2018,ar,792,C45,E20
+L1985,Réussir le droit des affaires : notions essentielles,2003,en,349,C45,E08
+L1986,Essaouira en héritage : édition augmentée,2008,fr,533,C06,E13
+L1987,Le silence de la caravane : le récit,1989,fr,196,C05,E25
+L1988,Le cloud : le guide complet — nouvelle édition,2012,en,732,C27,E04
+L1989,Retour vers la caravane : études de cas,2026,en,122,C05,E06
+L1990,L'analyse : cours et exercices — regards croisés,2023,ar,358,C11,E13
+L1991,Fondements de l'optique : perspectives,2004,en,453,C12,E07
+L1992,Histoire du Maghreb : perspectives,2019,fr,761,C33,E22
+L1993,La gestion de projet au Maroc : carnets,2011,fr,342,C43,E11
+L1994,Retour vers l'enfance : carnets,2026,ar,225,C05,E03
+L1995,Retour vers l'enfance : le récit,2014,en,219,C06,E11
+L1996,La topologie : cours et exercices — carnets,2018,fr,159,C11,E12
+L1997,Le dragon de l'Atlas et le grand voyage : notions essentielles,1993,ar,78,C53,E24
+L1998,Comprendre la mémoire collective : regards croisés,2018,fr,537,C31,E19
+L1999,Les chemins de Tanger : perspectives,1974,fr,529,C05,E12
+L2000,MongoDB par la pratique : approche critique,2000,fr,672,C25,E18
+L2001,Le cloud par la pratique : le récit,2003,fr,325,C26,E07
+L2002,L'aube en héritage : perspectives,2003,fr,765,C06,E22
+L2003,La pluie en héritage : notions essentielles,2020,fr,695,C06,E05
+L2004,Les clés de la fiscalité : notions essentielles,2004,en,451,C42,E20
+L2005,Une saison pour la mer : nouvelle édition,2005,fr,631,C07,E14
+L2006,Sami et Lina apprend à lire : nouvelle édition,2017,fr,115,C53,E21
+L2007,Une saison pour l'exil : édition de poche,1964,fr,287,C05,E01
+L2008,Précis des statistiques : approche critique,2025,ar,745,C11,E20
+L2009,Essai sur l'identité : notions essentielles,1988,fr,459,C31,E21
+L2010,Après l'Atlas : le récit,2016,ar,236,C05,E13
+L2011,Histoire des migrations : regards croisés,2014,fr,778,C31,E20
+L2012,Retour vers l'exil : approche critique,1984,ar,391,C03,E06
+L2013,L'exil en héritage : carnets,2017,fr,724,C03,E19
+L2014,Mimi la chatte apprend à lire : nouvelle édition,2021,en,57,C52,E05
+L2015,Comprendre l'Andalousie : le récit,2012,fr,240,C34,E06
+L2016,Lettres de l'enfance : perspectives,1997,fr,310,C07,E22
+L2017,La mémoire en héritage : carnets,2002,fr,401,C06,E11
+L2018,Lettres de l'enfance : édition de poche,2008,ar,668,C07,E04
+L2019,La modernité : une enquête — édition augmentée,2005,fr,741,C32,E10
+L2020,L'économie circulaire : théorie et pratique — repères,1989,fr,663,C42,E05
+L2021,Le droit des affaires au Maroc : études de cas,1987,fr,141,C41,E03
+L2022,La mer en héritage : regards croisés,2022,fr,479,C04,E22
+L2023,Retour vers l'exil : édition de poche,2008,fr,279,C04,E13
+L2024,Le secret de Sami et Lina : regards croisés,1985,fr,93,C51,E18
+L2025,Manuel du droit des affaires : édition augmentée,2019,en,774,C45,E05
+L2026,L'analyse pour l'ingénieur : notions essentielles,2010,fr,576,C14,E07
+L2027,Découvrir la photographie : perspectives,2013,fr,733,C61,E17
+L2028,Retour vers la nuit : enjeux et débats,1999,fr,613,C04,E23
+L2029,Les chemins de l'hiver : nouvelle édition,2013,ar,449,C05,E07
+L2030,Comprendre la Renaissance : édition augmentée,2004,ar,835,C34,E22
+L2031,La stratégie au Maroc : notions essentielles,2001,fr,496,C43,E19
+L2032,Python : niveau avancé — études de cas,2007,en,696,C26,E21
+L2033,Précis de l'écologie : le récit,2008,fr,571,C11,E01
+L2034,Manuel de l'entrepreneuriat : repères,2008,fr,781,C45,E22
+L2035,SQL : niveau avancé — approche critique,2023,en,178,C27,E01
+L2036,La ville : une enquête — enjeux et débats,2022,fr,820,C31,E05
+L2037,Les clés du commerce international : approche critique,1962,ar,174,C41,E23
+L2038,Histoire du Maghreb : carnets,2007,ar,310,C32,E03
+L2039,Une saison pour la médina : édition augmentée,2013,fr,511,C03,E20
+L2040,Après la poussière : approche critique,1970,fr,710,C04,E22
+L2041,Lettres de la poussière : regards croisés,1969,fr,325,C03,E16
+L2042,L'entrepreneuriat : théorie et pratique — édition de poche,2016,fr,643,C41,E20
+L2043,Nour et le grand voyage : repères,2024,en,119,C53,E12
+L2044,TCP/IP par la pratique : repères,1980,en,321,C26,E04
+L2045,Les étoiles apprend à lire : approche critique,2021,fr,82,C51,E13
+L2046,L'optique pour l'ingénieur : perspectives,1998,en,445,C11,E13
+L2047,Introduction à Python : approche critique,2016,fr,223,C27,E26
+L2048,Les probabilités pour l'ingénieur : regards croisés,2013,fr,154,C12,E10
+L2049,Les clés du droit des affaires : nouvelle édition,1991,en,650,C45,E13
+L2050,Petit Lion et le grand voyage : perspectives,2025,en,40,C53,E12
+L2051,Regards sur la photographie : études de cas,1960,fr,674,C61,E14
+L2052,Réussir la comptabilité : repères,1999,fr,177,C45,E20
+L2053,Après l'Atlas : nouvelle édition,2010,fr,283,C07,E25
+L2054,Essai sur la modernité : regards croisés,2014,fr,242,C32,E22
+L2055,Une saison pour l'aube : approche critique,2001,ar,475,C03,E25
+L2056,Apprendre l'apprentissage automatique en 30 jours : le récit,2016,fr,594,C26,E26
+L2057,Les chemins de Tanger : édition de poche,2013,ar,780,C03,E24
+L2058,Une saison pour l'aube : études de cas,2003,fr,140,C06,E10
+L2059,La conscience : une enquête — notions essentielles,2013,fr,723,C34,E12
+L2060,Fondements de la topologie : enjeux et débats,2020,ar,210,C11,E12
+L2061,L'Atlas en héritage : édition augmentée,2022,fr,317,C03,E21
+L2062,Maîtriser la cybersécurité : approche critique,2001,en,591,C27,E26
+L2063,Apprendre la cybersécurité en 30 jours : le récit,2009,fr,289,C25,E19
+L2064,Les clés de la gestion de projet : repères,2003,fr,457,C45,E02
+L2065,Retour vers la caravane : édition de poche,2010,ar,555,C03,E20
+L2066,La topologie pour l'ingénieur : approche critique,2008,fr,452,C14,E13
+L2067,Découvrir le zellige : regards croisés,2001,en,787,C62,E12
+L2068,Kubernetes : le guide complet — approche critique,2001,fr,585,C27,E05
+L2069,Les microservices : le guide complet — regards croisés,2006,fr,335,C25,E09
+L2070,La thermodynamique : cours et exercices — enjeux et débats,1990,fr,496,C12,E13
+L2071,Le silence de la mer : perspectives,2009,en,386,C05,E12
+L2072,Fondements des statistiques : édition augmentée,2006,en,282,C12,E13
+L2073,Réussir la gestion de projet : carnets,1994,fr,92,C45,E03
+L2074,Kubernetes : le guide complet — le récit,2021,en,804,C22,E14
+L2075,Une saison pour la mémoire : enjeux et débats,1999,ar,615,C05,E07
+L2076,Penser les migrations : carnets,2007,en,760,C31,E19
+L2077,Précis de l'écologie : édition augmentée,2022,en,527,C11,E15
+L2078,Lettres de la mémoire : perspectives,1974,fr,287,C06,E03
+L2079,Les clés de la comptabilité : le récit,2020,ar,572,C44,E04
+L2080,Le silence de l'enfance : approche critique,1981,ar,795,C07,E03
+L2081,Introduction à Kafka : nouvelle édition,2009,en,771,C27,E12
+L2082,Histoire de la mémoire collective : approche critique,2014,fr,542,C34,E09
+L2083,Le silence de la caravane : édition augmentée,1983,ar,457,C07,E26
+L2084,Les chemins de Fès : édition augmentée,1967,ar,344,C06,E15
+L2085,Après la frontière : nouvelle édition,2010,ar,711,C07,E12
+L2086,Apprendre Hadoop en 30 jours : approche critique,2020,en,148,C22,E20
+L2087,Une saison pour Essaouira : carnets,2001,fr,520,C06,E11
+L2088,Le commerce international : théorie et pratique — le récit,1978,ar,475,C41,E11
+L2089,Introduction au cloud : enjeux et débats,2007,fr,262,C27,E25
+L2090,Les graphes : le guide complet — repères,1986,en,373,C26,E04
+L2091,Retour vers la médina : nouvelle édition,2014,ar,199,C03,E05
+L2092,Précis de la topologie : nouvelle édition,2002,fr,205,C12,E13
+L2093,La comptabilité au Maroc : édition augmentée,2024,fr,730,C43,E05
+L2094,Lettres de l'aube : édition augmentée,2024,fr,584,C03,E23
+L2095,Essaouira en héritage : perspectives,2023,fr,207,C04,E07
+L2096,Java : le guide complet — édition augmentée,1961,fr,501,C26,E07
+L2097,Fès en héritage : carnets,2012,fr,326,C07,E20
+L2098,Lettres de la poussière : notions essentielles,1961,fr,785,C07,E22
+L2099,Histoire des migrations : le récit,2011,fr,662,C32,E21
+L2100,Comprendre l'Andalousie : repères,2014,ar,260,C31,E23
+L2101,Le secret de la tortue : édition de poche,2013,fr,59,C51,E10
+L2102,L'apprentissage automatique par la pratique : enjeux et débats,2009,en,169,C22,E06
+L2103,Petit Lion apprend à lire : enjeux et débats,1983,ar,45,C51,E07
+L2104,La mémoire collective : une enquête — perspectives,1973,en,571,C31,E25
+L2105,Comprendre la liberté : perspectives,1972,fr,579,C31,E05
+L2106,Lettres de la mémoire : études de cas,1988,ar,675,C05,E02
+L2107,Lettres de l'enfance : études de cas,2001,fr,260,C03,E03
+L2108,Le NLP : le guide complet — le récit,1979,fr,485,C27,E06
+L2109,Retour vers la pluie : le récit,2006,fr,584,C06,E18
+L2110,Les migrations : une enquête — regards croisés,2017,en,803,C32,E18
+L2111,La médina en héritage : approche critique,1976,ar,646,C05,E18
+L2112,Histoire de la ville : repères,2019,fr,688,C33,E26
+L2113,Apprendre les graphes en 30 jours : le récit,2005,fr,524,C25,E18
+L2114,La cybersécurité par la pratique : perspectives,1971,en,293,C21,E08
+L2115,Penser les migrations : études de cas,1978,en,753,C32,E16
+L2116,Le secret de Petit Lion : études de cas,2013,en,91,C52,E10
+L2117,Après la caravane : enjeux et débats,2018,fr,140,C06,E23
+L2118,Le silence de la caravane : repères,2017,fr,716,C07,E19
+L2119,Introduction à l'apprentissage automatique : approche critique,1998,en,370,C21,E08
+L2120,Kubernetes : niveau avancé — enjeux et débats,2016,fr,704,C25,E04
+L2121,Essai sur l'identité : édition augmentée,2016,fr,596,C32,E21
+L2122,Les chemins de l'Atlas : le récit,2015,ar,566,C07,E10
+L2123,Comprendre la mémoire collective : enjeux et débats,2006,fr,255,C34,E12
+L2124,Réussir l'entrepreneuriat : notions essentielles,2019,ar,622,C42,E25
+L2125,Maîtriser TCP/IP : édition de poche,2003,en,420,C22,E06
+L2126,MongoDB par la pratique : édition augmentée,2000,fr,512,C27,E23
+L2127,Introduction à MongoDB : regards croisés,2002,fr,328,C26,E20
+L2128,Retour vers la poussière : repères,1995,fr,775,C03,E04
+L2129,Apprendre Python en 30 jours : enjeux et débats,2016,en,563,C26,E03
+L2130,Les probabilités pour l'ingénieur : perspectives,2025,en,325,C11,E22
+L2131,Maîtriser Neo4j : perspectives,2014,fr,409,C26,E21
+L2132,Une saison pour l'aube : édition de poche,2024,en,459,C06,E24
+L2133,Introduction à la génétique : perspectives,1977,ar,177,C13,E05
+L2134,Les chemins de Fès : notions essentielles,2006,fr,477,C04,E22
+L2135,Majorelle : une histoire — repères,2007,ar,318,C61,E21
+L2136,Tanger en héritage : regards croisés,2017,fr,677,C05,E14
+L2137,L'impressionnisme : une histoire — enjeux et débats,2012,fr,747,C61,E05
+L2138,Comprendre la Renaissance : repères,1967,fr,446,C33,E15
+L2139,Réussir la finance islamique : repères,2021,fr,491,C43,E19
+L2140,Sami et Lina apprend à lire : études de cas,1978,ar,40,C52,E21
+L2141,SQL par la pratique : nouvelle édition,2013,fr,847,C24,E08
+L2142,L'art et la musique gnaoua : regards croisés,1961,fr,809,C61,E01
+L2143,Cassandra : le guide complet — édition de poche,2006,fr,812,C27,E11
+L2144,Le silence de la caravane : nouvelle édition,2015,ar,545,C07,E07
+L2145,Retour vers la frontière : repères,2026,fr,580,C03,E18
+L2146,Retour vers la poussière : notions essentielles,2009,fr,682,C03,E01
+L2147,Une saison pour la frontière : édition augmentée,2020,ar,611,C05,E19
+L2148,Introduction à Java,1980,fr,744,C25,E16
+L2149,Le silence de l'exil : édition augmentée,1995,fr,494,C07,E16
+L2150,Après la mémoire : le récit,2002,fr,347,C05,E04
+L2151,Le NLP : niveau avancé — études de cas,2003,fr,613,C21,E21
+L2152,Cassandra par la pratique : le récit,1982,fr,753,C25,E18
+L2153,Comprendre la Renaissance : regards croisés,2010,fr,742,C33,E23
+L2154,Apprendre Linux en 30 jours : édition augmentée,2025,fr,523,C24,E24
+L2155,Lettres de l'hiver : études de cas,2022,ar,116,C03,E12
+L2156,Retour vers Fès,2017,en,262,C03,E03
+L2157,Introduction à Kafka : notions essentielles,1962,en,529,C24,E11
+L2158,Apprendre Kubernetes en 30 jours : le récit,2020,fr,445,C22,E23
+L2159,Maîtriser Cassandra : perspectives,1990,en,110,C21,E02
+L2160,Apprendre Spark en 30 jours : édition de poche,2013,fr,734,C25,E08
+L2161,Nour et le grand voyage : enjeux et débats,1991,en,113,C52,E18
+L2162,Lettres de l'oubli : édition augmentée,2023,ar,127,C03,E04
+L2163,Lettres de la caravane : regards croisés,2021,ar,401,C06,E13
+L2164,Une saison pour l'hiver : repères,1999,fr,788,C07,E04
+L2165,Essai sur l'Empire almohade : perspectives,2017,en,813,C33,E06
+L2166,Introduction à la mécanique quantique : approche critique,2001,fr,471,C14,E26
+L2167,Lettres de la nuit : édition augmentée,2005,ar,376,C04,E21
+L2168,L'identité : une enquête — édition augmentée,2025,fr,599,C34,E18
+L2169,Le droit des affaires : théorie et pratique — perspectives,2015,ar,387,C41,E12
+L2170,Maîtriser Kafka : édition augmentée,2009,en,214,C22,E17
+L2171,La musique gnaoua : une histoire — enjeux et débats,2008,en,380,C62,E14
+L2172,Les clés de la gouvernance : études de cas,2000,ar,771,C45,E21
+L2173,Le silence de la nuit : nouvelle édition,1966,ar,342,C07,E15
+L2174,Les chemins de l'aube : perspectives,2007,en,198,C07,E16
+L2175,Introduction à l'algèbre linéaire : édition augmentée,1975,fr,667,C14,E26
+L2176,Précis de la topologie : regards croisés,2012,ar,758,C13,E12
+L2177,Réussir le marketing digital : édition de poche,1962,en,682,C41,E07
+L2178,Fondements de l'écologie : regards croisés,2014,fr,249,C13,E18
+L2179,La lune et le grand voyage : perspectives,1963,ar,115,C53,E01
+L2180,Essai sur l'Empire almohade : édition augmentée,1973,fr,95,C31,E23
+L2181,L'art et le zellige : édition de poche,2020,fr,142,C63,E03
+L2182,La nuit en héritage : études de cas,2003,en,126,C05,E14
+L2183,Apprendre les réseaux de neurones en 30 jours : édition augmentée,1971,en,479,C25,E06
+L2184,Les aventures de la tortue : enjeux et débats,2012,en,109,C52,E12
+L2185,Fondements de l'écologie : repères,1961,ar,177,C14,E14
+L2186,Retour vers l'oubli : études de cas,1971,fr,474,C07,E19
+L2187,Lettres de la frontière : approche critique,2002,fr,306,C07,E19
+L2188,Le cloud par la pratique : regards croisés,2022,en,776,C24,E21
+L2189,Introduction à SQL : approche critique,1998,en,481,C25,E05
+L2190,SQL par la pratique : approche critique,2011,fr,544,C26,E12
+L2191,Les aventures du dragon de l'Atlas : enjeux et débats,2021,fr,105,C51,E23
+L2192,Une saison pour la caravane : carnets,2015,en,455,C06,E21
+L2193,Petit Lion apprend à lire : études de cas,1965,fr,40,C53,E04
+L2194,Les aventures de la tortue : nouvelle édition,2014,fr,71,C52,E19
+L2195,Lettres de l'aube : carnets,2005,fr,359,C07,E15
+L2196,Maîtriser le cloud : perspectives,1990,fr,252,C21,E03
+L2197,Les clés de la comptabilité : édition augmentée,2007,en,842,C43,E06
+L2198,Les chemins de la poussière : enjeux et débats,1974,fr,293,C06,E08
+L2199,Histoire de l'Andalousie : repères,2005,fr,834,C32,E18
+L2200,La mer en héritage : approche critique,1998,ar,458,C05,E01
+L2201,Introduction à Kafka : édition augmentée,2018,en,116,C27,E10
+L2202,Les clés de l'économie circulaire : carnets,1965,fr,810,C43,E24
+L2203,Lettres de la frontière : enjeux et débats,2007,fr,191,C05,E07
+L2204,Après la frontière : études de cas,2012,en,643,C04,E09
+L2205,Les réseaux de neurones : niveau avancé — enjeux et débats,1960,fr,166,C26,E24
+L2206,Manuel de la finance islamique : approche critique,2025,fr,135,C45,E01
+L2207,La biochimie : cours et exercices — approche critique,2006,ar,264,C14,E20
+L2208,Mimi la chatte et le grand voyage : le récit,2010,fr,85,C52,E21
+L2209,Retour vers Essaouira : nouvelle édition,2012,fr,806,C07,E08
+L2210,Les chemins d'Essaouira : notions essentielles,2009,ar,702,C07,E22
+L2211,Maîtriser le cloud : édition de poche,1965,fr,737,C21,E23
+L2212,Après Fès : notions essentielles,2024,fr,540,C06,E03
+L2213,Maîtriser les algorithmes : nouvelle édition,2021,en,642,C22,E14
+L2214,La biochimie : cours et exercices — enjeux et débats,1976,fr,583,C12,E17
+L2215,La génétique pour l'ingénieur : approche critique,2001,fr,297,C12,E17
+L2216,Le secret des étoiles : le récit,2012,ar,86,C53,E09
+L2217,Essaouira en héritage : repères,2025,fr,183,C07,E12
+L2218,Introduction à MongoDB : repères,1980,en,461,C22,E12
+L2219,Lettres de l'aube : regards croisés,2007,ar,181,C05,E07
+L2220,L'enfance en héritage : enjeux et débats,2005,fr,361,C06,E14
+L2221,Réussir la stratégie : édition de poche,2002,fr,359,C43,E04
+L2222,Lettres de l'hiver : repères,2004,fr,664,C04,E17
+L2223,La cybersécurité par la pratique : enjeux et débats,2015,fr,145,C27,E19
+L2224,MongoDB : niveau avancé — perspectives,2024,fr,126,C24,E19
+L2225,Introduction au NLP : le récit,2015,en,471,C25,E06
+L2226,Retour vers l'aube : nouvelle édition,2013,en,609,C07,E07
+L2227,Après l'oubli : études de cas,2007,fr,830,C07,E16
+L2228,Introduction au NLP : enjeux et débats,1976,fr,693,C21,E08
+L2229,Histoire de l'Andalousie : édition augmentée,2024,en,773,C31,E18
+L2230,Les clés de la comptabilité : regards croisés,2021,fr,253,C41,E04
+L2231,Une saison pour l'aube : carnets,1997,fr,185,C06,E07
+L2232,Retour vers Essaouira : regards croisés,1968,fr,256,C04,E21
+L2233,Apprendre les réseaux de neurones en 30 jours : enjeux et débats,2013,en,566,C26,E11
+L2234,Les aventures de Petit Lion : édition de poche,2009,fr,74,C51,E07
+L2235,Hadoop par la pratique : le récit,1963,en,564,C21,E23
+L2236,L'art et la photographie : nouvelle édition,1977,en,212,C63,E24
+L2237,Sami et Lina apprend à lire : repères,1995,fr,70,C51,E25
+L2238,Sami et Lina et le grand voyage : regards croisés,2014,fr,117,C52,E12
+L2239,Le silence de Fès : le récit,2024,fr,349,C06,E11
+L2240,Après la mémoire : nouvelle édition,2002,fr,426,C03,E14
+L2241,L'optique pour l'ingénieur : regards croisés,1996,fr,552,C14,E14
+L2242,Regards sur le zellige : carnets,1979,fr,830,C63,E24
+L2243,La génétique : cours et exercices — approche critique,2007,fr,307,C12,E13
+L2244,Les réseaux de neurones : niveau avancé — édition augmentée,1997,fr,276,C27,E05
+L2245,Comprendre la conscience : regards croisés,2024,fr,122,C33,E07
+L2246,Penser la conscience : approche critique,1966,fr,247,C32,E05
+L2247,Le chameau bleu et le grand voyage : repères,2019,ar,64,C52,E05
+L2248,La génétique pour l'ingénieur : notions essentielles,1996,fr,782,C13,E19
+L2249,Apprendre Kafka en 30 jours : perspectives,2008,en,216,C26,E05
+L2250,MongoDB par la pratique : regards croisés,1979,fr,636,C27,E09
+L2251,Une saison pour Tanger : édition de poche,2016,fr,352,C03,E26
+L2252,Maîtriser les algorithmes : regards croisés,2010,en,500,C21,E17
+L2253,L'identité : une enquête — notions essentielles,2015,ar,407,C33,E20
+L2254,Introduction au cloud : carnets,2019,en,712,C26,E20
+L2255,Introduction à la thermodynamique : carnets,2019,ar,477,C13,E20
+L2256,Le silence de l'Atlas : perspectives,2012,fr,440,C07,E20
+L2257,La nuit en héritage : repères,1986,en,162,C06,E09
+L2258,Le droit des affaires : théorie et pratique — édition de poche,1979,ar,111,C42,E11
+L2259,Apprendre Spark en 30 jours : regards croisés,2010,en,574,C21,E21
+L2260,Retour vers l'Atlas : enjeux et débats,2003,ar,849,C03,E25
+L2261,Les statistiques pour l'ingénieur : approche critique,2001,fr,668,C13,E21
+L2262,TCP/IP : le guide complet — notions essentielles,2026,en,303,C21,E21
+L2263,Comprendre l'Andalousie : études de cas,2015,fr,283,C33,E07
+L2264,Les chemins de la mémoire : édition augmentée,1970,ar,536,C04,E10
+L2265,Cassandra : le guide complet — repères,2008,fr,181,C27,E26
+L2266,La stratégie au Maroc : le récit,2007,fr,101,C43,E03
+L2267,Découvrir la photographie : carnets,1961,ar,265,C61,E06
+L2268,Le cloud : le guide complet — repères,2000,en,589,C27,E12
+L2269,Le secret des étoiles : édition de poche,2013,fr,64,C51,E19
+L2270,Comprendre la modernité : le récit,1979,en,717,C34,E22
+L2271,Apprendre MongoDB en 30 jours : nouvelle édition,1984,fr,442,C22,E15
+L2272,Maîtriser Linux,2006,fr,710,C21,E19
+L2273,Le secret de Petit Lion : perspectives,1970,fr,106,C51,E19
+L2274,Les clés de la stratégie : repères,2002,fr,302,C44,E03
+L2275,Précis de l'algèbre linéaire : carnets,1977,ar,463,C13,E18
+L2276,Histoire de la conscience : enjeux et débats,2009,ar,398,C33,E16
+L2277,Maîtriser les graphes,1998,en,137,C26,E14
+L2278,Une saison pour la nuit : notions essentielles,2003,en,735,C07,E21
+L2279,Les chemins de l'oubli : perspectives,2000,fr,468,C03,E22
+L2280,Précis de la topologie : le récit,1979,fr,352,C12,E10
+L2281,Réussir l'économie circulaire : carnets,2014,en,376,C44,E11
+L2282,Lettres de la poussière - Tome 2,2023,ar,656,C04,E02
+L2283,Après Fès : le récit,2021,ar,530,C06,E18
+L2284,Les clés de la gestion de projet : nouvelle édition,2003,ar,280,C43,E24
+L2285,Le silence de la poussière : regards croisés,2008,fr,391,C04,E19
+L2286,Regards sur Majorelle : approche critique,1968,en,504,C61,E11
+L2287,Introduction aux réseaux de neurones : carnets,2000,fr,146,C25,E22
+L2288,Les clés du droit des affaires : carnets,2015,fr,352,C44,E17
+L2289,Essai sur la ville,2018,fr,102,C31,E10
+L2290,Maîtriser Python : perspectives,2021,fr,709,C27,E13
+L2291,Introduction à Python : le récit,2016,fr,115,C26,E05
+L2292,Neo4j : niveau avancé — nouvelle édition,1979,fr,760,C25,E05
+L2293,Apprendre Neo4j en 30 jours : édition de poche,1964,fr,144,C24,E24
+L2294,Le secret du dragon de l'Atlas : le récit,2009,ar,77,C53,E16
+L2295,Après la mer : approche critique,1961,fr,498,C07,E24
+L2296,L'entrepreneuriat au Maroc : repères,2008,fr,144,C43,E01
+L2297,Introduction à Kubernetes : études de cas,2013,en,644,C21,E13
+L2298,Essai sur l'identité : regards croisés,2006,fr,192,C34,E13
+L2299,Une saison pour la pluie : perspectives,2017,fr,610,C04,E26
+L2300,Les aventures de Nour : édition augmentée,1977,fr,61,C53,E09
+L2301,Essai sur la liberté : édition de poche,2011,fr,721,C34,E03
+L2302,Introduction à l'algèbre linéaire : nouvelle édition,2002,fr,396,C11,E01
+L2303,Lettres de la poussière - Tome 3,1994,fr,475,C04,E17
+L2304,L'art et le malhoun : édition de poche,2022,fr,369,C61,E10
+L2305,Java par la pratique : perspectives,1971,fr,530,C21,E11
+L2306,Manuel de l'économie circulaire : le récit,2011,fr,238,C44,E09
+L2307,Apprendre les réseaux de neurones en 30 jours : repères,1960,en,440,C25,E04
+L2308,MongoDB : le guide complet — carnets,2015,en,346,C25,E13
+L2309,Les chemins de Tanger : édition augmentée,2016,fr,582,C05,E04
+L2310,Le silence de la caravane : regards croisés,1987,fr,145,C03,E25
+L2311,Manuel de la finance islamique : notions essentielles,2026,fr,105,C41,E15
+L2312,Maîtriser les microservices : repères,2019,fr,621,C22,E03
+L2313,Retour vers l'exil : repères,1994,fr,716,C07,E03
+L2314,Retour vers Tanger,2020,en,733,C03,E19
+L2315,Les migrations : une enquête — édition augmentée,1968,fr,460,C33,E09
+L2316,Réussir le marketing digital : le récit,2017,ar,558,C41,E25
+L2317,Les algorithmes : le guide complet — carnets,2007,fr,295,C26,E05
+L2318,Précis des probabilités : édition augmentée,2011,ar,386,C12,E19
+L2319,Penser la conscience : perspectives,1965,ar,137,C33,E12
+L2320,Retour vers la frontière : édition augmentée,2007,fr,717,C06,E12
+L2321,Le silence de l'hiver : études de cas,2026,fr,679,C03,E23
+L2322,Penser la Méditerranée : approche critique,1994,en,228,C32,E15
+L2323,Le NLP : le guide complet — repères,2017,fr,139,C25,E17
+L2324,La chimie organique pour l'ingénieur : regards croisés,1978,fr,359,C14,E11
+L2325,Manuel de l'entrepreneuriat : approche critique,1995,fr,225,C45,E23
+L2326,Maîtriser TCP/IP : carnets,2023,fr,278,C24,E07
+L2327,Retour vers l'exil : études de cas,2011,ar,337,C05,E13
+L2328,Lettres de l'hiver : le récit,1976,fr,595,C06,E19
+L2329,L'analyse pour l'ingénieur : approche critique,2025,en,731,C14,E26
+L2330,Les chemins de la caravane : notions essentielles,2022,ar,751,C05,E12
+L2331,Les aventures des étoiles : carnets,2018,fr,53,C53,E07
+L2332,La Renaissance : une enquête — édition de poche,2000,fr,110,C31,E09
+L2333,Une saison pour la mer : études de cas,2010,en,562,C04,E22
+L2334,Lettres de Mogador : repères,2011,ar,154,C06,E04
+L2335,Une saison pour la mémoire : le récit,2009,ar,608,C05,E08
+L2336,L'art et Majorelle : perspectives,2003,ar,565,C63,E05
+L2337,Introduction aux statistiques : carnets,2025,fr,604,C13,E07
+L2338,Retour vers Mogador : repères,2012,en,148,C03,E01
+L2339,Une saison pour Tanger : études de cas,2023,ar,630,C03,E13
+L2340,Une saison pour la mer : édition augmentée,2009,fr,189,C07,E22
+L2341,Réussir l'économie circulaire : perspectives,1976,fr,227,C45,E26
+L2342,Les clés du marketing digital : carnets,2003,fr,424,C41,E24
+L2343,SQL : le guide complet — le récit,2018,en,777,C26,E05
+L2344,Précis de la mécanique quantique : enjeux et débats,2016,ar,429,C13,E01
+L2345,Les chemins de l'hiver : perspectives,2003,fr,535,C06,E25
+L2346,La lune et le grand voyage : carnets,2023,fr,100,C51,E13
+L2347,Les réseaux de neurones par la pratique : perspectives,2005,fr,648,C21,E21
+L2348,Penser la conscience : enjeux et débats,2015,fr,99,C31,E17
+L2349,Comprendre l'identité : enjeux et débats,2000,fr,654,C34,E06
+L2350,Une saison pour l'exil : enjeux et débats,2014,ar,304,C04,E11
+L2351,Maîtriser Spark : le récit,1981,fr,595,C22,E17
+L2352,La stratégie : théorie et pratique — nouvelle édition,1961,fr,630,C41,E22
+L2353,Fès en héritage : repères,2008,en,90,C04,E21
+L2354,Une saison pour la pluie - Tome 2,2002,fr,108,C04,E11
+L2355,Une saison pour l'exil : carnets,1967,fr,610,C05,E07
+L2356,Le droit des affaires : théorie et pratique — édition augmentée,2004,fr,335,C44,E06
+L2357,Essai sur la ville : édition augmentée,2009,fr,684,C31,E02
+L2358,L'écologie pour l'ingénieur : approche critique,2018,ar,767,C11,E14
+L2359,La caravane en héritage : regards croisés,1978,fr,409,C07,E08
+L2360,Après Fès : approche critique,1993,fr,434,C07,E09
+L2361,Apprendre Linux en 30 jours : nouvelle édition,2014,en,187,C27,E13
+L2362,La comptabilité au Maroc : perspectives,2003,fr,235,C45,E24
+L2363,Après Fès : édition augmentée,2003,fr,144,C03,E18
+L2364,Histoire de la mémoire collective : le récit,1986,en,688,C33,E03
+L2365,Le silence de l'hiver : édition augmentée,1987,fr,698,C06,E18
+L2366,Les clés de la gouvernance : édition augmentée,2026,fr,242,C45,E22
+L2367,Le droit des affaires au Maroc : édition de poche,1964,ar,606,C45,E01
+L2368,Les aventures de la tortue : édition de poche,2022,ar,54,C53,E15
+L2369,Maîtriser Python : enjeux et débats,1977,fr,440,C21,E19
+L2370,Les clés de l'économie circulaire : enjeux et débats,1967,ar,789,C41,E18
+L2371,Maîtriser TCP/IP : repères,2010,fr,446,C27,E24
+L2372,Introduction à la thermodynamique : édition augmentée,2000,fr,357,C12,E01
+L2373,Le NLP par la pratique,1964,fr,556,C25,E13
+L2374,Les clés de l'entrepreneuriat : le récit,1981,fr,164,C43,E09
+L2375,Penser la mémoire collective : carnets,2008,fr,609,C32,E24
+L2376,Une saison pour la nuit : perspectives,2025,en,445,C03,E21
+L2377,Les algorithmes : le guide complet — approche critique,2021,fr,113,C25,E07
+L2378,Comprendre les migrations : notions essentielles,2018,fr,299,C31,E06
+L2379,Regards sur la photographie : notions essentielles,2000,fr,378,C61,E16
+L2380,Hadoop par la pratique : nouvelle édition,2004,en,391,C25,E10
+L2381,Le silence de la caravane : édition de poche,1976,fr,554,C07,E11
+L2382,Le cloud : le guide complet — études de cas,2020,en,523,C26,E15
+L2383,Essai sur la ville : repères,2018,ar,772,C33,E26
+L2384,Regards sur le cinéma marocain : approche critique,2006,fr,454,C62,E04
+L2385,Manuel de la stratégie : repères,2002,fr,467,C44,E04
+L2386,Lettres de Mogador : enjeux et débats,2023,fr,172,C05,E07
+L2387,L'aube en héritage : édition de poche,2002,ar,718,C04,E26
+L2388,Précis de l'optique : repères,2001,ar,446,C11,E01
+L2389,Les algorithmes par la pratique : édition augmentée,2005,fr,758,C21,E05
+L2390,Réussir l'entrepreneuriat : carnets,2023,fr,848,C45,E14
+L2391,Le silence de la médina : approche critique,1974,fr,644,C06,E20
+L2392,Une saison pour l'oubli : carnets,2002,fr,784,C06,E11
+L2393,La médina en héritage : regards croisés,1987,fr,566,C06,E23
+L2394,Retour vers l'oubli : regards croisés,1982,fr,308,C07,E05
+L2395,Introduction à l'écologie : perspectives,1969,fr,204,C11,E19
+L2396,Précis de la thermodynamique : enjeux et débats,1972,fr,826,C14,E08
+L2397,La mémoire collective : une enquête — le récit,2018,fr,179,C31,E25
+L2398,Une saison pour la caravane : notions essentielles,2008,ar,704,C05,E22
+L2399,Le NLP : le guide complet — approche critique,2009,en,263,C26,E06
+L2400,L'entrepreneuriat au Maroc : notions essentielles,1983,fr,502,C41,E24
+L2401,Java : niveau avancé — enjeux et débats,2007,en,514,C25,E07
+L2402,Précis de la topologie : enjeux et débats,2023,fr,396,C11,E22
+L2403,Spark : niveau avancé — édition de poche,2015,fr,306,C24,E21
+L2404,Histoire de l'identité : édition augmentée,2016,fr,371,C34,E15
+L2405,Les chemins de la mer : le récit,2026,ar,173,C07,E18
+L2406,Maîtriser les réseaux de neurones : le récit,2022,fr,274,C27,E16
+L2407,Sami et Lina apprend à lire : enjeux et débats,1984,ar,65,C53,E22
+L2408,Les aventures du dragon de l'Atlas : édition de poche,1999,en,116,C53,E26
+L2409,Linux par la pratique : enjeux et débats,1980,fr,241,C22,E25
+L2410,Les chemins de Mogador : regards croisés,2021,en,810,C05,E16
+L2411,Précis de la chimie organique : carnets,1980,fr,645,C12,E10
+L2412,Essai sur la modernité : notions essentielles,2014,fr,210,C34,E14
+L2413,L'exil en héritage : approche critique,2024,ar,758,C07,E13
+L2414,Essai sur la conscience : nouvelle édition,2015,fr,497,C31,E12
+L2415,Retour vers l'aube : édition augmentée,2024,fr,608,C04,E01
+L2416,La ville : une enquête — approche critique,2005,fr,226,C34,E04
+L2417,Une saison pour Tanger : le récit,1977,fr,511,C05,E04
+L2418,Le silence de la nuit : regards croisés,2022,fr,191,C06,E24
+L2419,Essai sur les migrations : le récit,2016,fr,266,C33,E16
+L2420,Maîtriser Hadoop : édition augmentée,2008,fr,233,C21,E01
+L2421,Le silence de la poussière : le récit,1968,en,225,C07,E08
+L2422,Introduction à l'analyse : études de cas,1996,fr,753,C11,E02
+L2423,Introduction à la cybersécurité : carnets,2019,en,751,C22,E23
+L2424,Retour vers la frontière : notions essentielles,2015,en,409,C04,E01
+L2425,Le chameau bleu et le grand voyage : édition de poche,1966,ar,114,C51,E01
+L2426,Neo4j : niveau avancé — repères,1992,fr,438,C26,E18
+L2427,Les clés de l'entrepreneuriat : édition de poche,2022,ar,534,C42,E16
+L2428,Apprendre TCP/IP en 30 jours : le récit,1968,en,326,C27,E14
+L2429,La stratégie : théorie et pratique — repères,2021,en,308,C43,E18
+L2430,Maîtriser Hadoop : carnets,2020,fr,317,C25,E25
+L2431,Les clés de l'économie circulaire : perspectives,1970,fr,571,C44,E11
+L2432,Les graphes : le guide complet — édition de poche,1994,en,660,C21,E04
+L2433,La tortue et le grand voyage : perspectives,2004,fr,42,C51,E25
+L2434,Les chemins de la mer : regards croisés,2011,fr,179,C07,E26
+L2435,L'entrepreneuriat : théorie et pratique — études de cas,2004,en,401,C44,E09
+L2436,Réussir le marketing digital : approche critique,2015,fr,575,C42,E13
+L2437,La modernité : une enquête — le récit,2025,fr,528,C32,E04
+L2438,Comprendre l'identité : approche critique,2026,en,465,C32,E14
+L2439,Introduction à Kubernetes : édition de poche,2002,fr,365,C22,E17
+L2440,Les étoiles apprend à lire : édition augmentée,2010,fr,93,C53,E16
+L2441,Regards sur l'impressionnisme : études de cas,1983,fr,359,C62,E06
+L2442,Les chemins de la poussière : regards croisés,1964,fr,627,C05,E07
+L2443,Les aventures de Mimi la chatte : repères,2017,en,73,C52,E24
+L2444,Apprendre Cassandra en 30 jours : carnets,1977,en,422,C22,E08
+L2445,L'art et la photographie : études de cas,1972,ar,249,C61,E04
+L2446,Les chemins de l'enfance : approche critique,1983,ar,687,C04,E24
+L2447,Les clés de la gestion de projet : carnets,1966,ar,121,C43,E03
+L2448,L'analyse : cours et exercices — nouvelle édition,2013,fr,708,C12,E01
+L2449,Retour vers l'exil : le récit,1965,fr,129,C06,E20
+L2450,Les graphes : niveau avancé — enjeux et débats,1987,fr,242,C26,E14
+L2451,Les chemins de la caravane : enjeux et débats,2005,en,523,C03,E17
+L2452,Essai sur le Maghreb : études de cas,2001,fr,337,C34,E17
+L2453,L'économie circulaire au Maroc : repères,1982,fr,618,C45,E10
+L2454,Retour vers Fès : notions essentielles,2025,ar,540,C03,E05
+L2455,Histoire des migrations : études de cas,2001,en,743,C31,E06
+L2456,Maîtriser les graphes : approche critique,1970,fr,374,C22,E15
+L2457,L'algèbre linéaire : cours et exercices — édition augmentée,2025,ar,681,C11,E21
+L2458,Apprendre le cloud en 30 jours : carnets,2021,fr,463,C26,E09
+L2459,Lettres de Mogador : études de cas,2013,en,652,C06,E25
+L2460,Le jazz : une histoire — édition augmentée,2026,ar,779,C61,E05
+L2461,La médina en héritage : le récit,2014,fr,291,C06,E07
+L2462,Histoire de la modernité,2024,fr,798,C31,E06
+L2463,Réussir le commerce international : perspectives,2008,fr,622,C43,E17
+L2464,Une saison pour Fès : carnets,2020,ar,443,C07,E23
+L2465,Histoire de la mémoire collective : édition de poche,2017,fr,293,C33,E14
+L2466,Les réseaux de neurones : le guide complet — approche critique,2025,en,835,C27,E07
+L2467,Sami et Lina apprend à lire : édition augmentée,2023,ar,63,C53,E05
+L2468,Lettres de la médina : nouvelle édition,1961,fr,797,C04,E02
+L2469,La gouvernance : théorie et pratique — édition augmentée,1986,fr,240,C45,E17
+L2470,Retour vers Tanger : carnets,2008,fr,754,C05,E10
+L2471,Après l'hiver : perspectives,2004,ar,630,C05,E16
+L2472,La gouvernance au Maroc : nouvelle édition,1965,ar,830,C41,E21
+L2473,Une saison pour la mémoire : nouvelle édition,2010,ar,773,C05,E22
+L2474,Python par la pratique : notions essentielles,2023,en,704,C27,E18
+L2475,Le silence de l'Atlas : édition de poche,2003,ar,385,C04,E21
+L2476,Le silence de la nuit : perspectives,2019,fr,374,C04,E23
+L2477,Histoire de la mémoire collective : notions essentielles,2022,fr,513,C34,E23
+L2478,Les chemins de Fès : nouvelle édition,2002,fr,539,C07,E01
+L2479,Découvrir l'impressionnisme : nouvelle édition,2010,ar,600,C61,E06
+L2480,Le cloud : le guide complet — édition de poche,2014,fr,711,C26,E25
+L2481,Introduction à la mécanique quantique : études de cas,2000,fr,652,C14,E26
+L2482,Une saison pour l'exil : édition augmentée,2026,fr,223,C03,E08
+L2483,Le silence de la poussière : carnets,2016,en,737,C07,E17
+L2484,Introduction au cloud : études de cas,2006,en,407,C22,E15
+L2485,Après l'enfance : édition de poche,2022,fr,501,C03,E19
+L2486,Manuel de la gouvernance : édition augmentée,2019,ar,387,C42,E25
+L2487,La comptabilité au Maroc : notions essentielles,1960,fr,355,C44,E16
+L2488,La chimie organique pour l'ingénieur : édition augmentée,2000,en,602,C11,E23
+L2489,Histoire de l'Empire almohade : édition augmentée,2020,fr,393,C31,E14
+L2490,Java par la pratique : nouvelle édition,2013,fr,575,C25,E21
+L2491,Précis des probabilités : nouvelle édition,1967,fr,426,C13,E24
+L2492,La modernité : une enquête — repères,1982,ar,757,C34,E02
+L2493,L'apprentissage automatique : niveau avancé — études de cas,2023,fr,367,C27,E19
+L2494,Après l'hiver : regards croisés,1994,ar,770,C07,E11
+L2495,Comprendre la mémoire collective : études de cas,2014,fr,124,C31,E19
+L2496,Kafka : le guide complet — repères,1968,en,544,C27,E26
+L2497,L'Atlas en héritage : approche critique,1983,fr,768,C07,E21
+L2498,Introduction à SQL : édition de poche,2018,en,147,C27,E26
+L2499,Les chemins de la pluie : édition augmentée,2007,ar,418,C04,E22
+L2500,Le zellige : une histoire — regards croisés,2011,fr,584,C63,E25
+L2501,Maîtriser le NLP : regards croisés,1965,en,483,C25,E22
+L2502,Les clés du marketing digital : édition de poche,2012,fr,534,C42,E16
+L2503,Apprendre Hadoop en 30 jours : édition de poche,2011,en,218,C21,E02
+L2504,Les clés de la finance islamique : nouvelle édition,2018,fr,289,C44,E12
+L2505,Après la mer : regards croisés,1960,fr,223,C04,E02
+L2506,Lettres de la nuit : le récit,2018,ar,536,C05,E12
+L2507,Maîtriser le cloud : édition augmentée,2021,en,671,C26,E23
+L2508,La mémoire en héritage : nouvelle édition,1986,fr,534,C05,E02
+L2509,Hadoop : niveau avancé — nouvelle édition,1985,fr,755,C26,E21
+L2510,Après l'enfance : le récit,2011,ar,152,C04,E05
+L2511,La musique gnaoua : une histoire — études de cas,2008,fr,530,C63,E26
+L2512,Introduction à TCP/IP : nouvelle édition,1967,en,773,C26,E09
+L2513,Les chemins d'Essaouira : perspectives,2002,fr,533,C04,E01
+L2514,Retour vers Fès : enjeux et débats,2005,fr,235,C04,E23
+L2515,La cybersécurité par la pratique : études de cas,1994,fr,574,C21,E20
+L2516,La pluie en héritage : études de cas,1993,fr,644,C06,E10
+L2517,Précis de l'optique : études de cas,2019,fr,790,C11,E08
+L2518,Manuel de la finance islamique : enjeux et débats,2010,fr,584,C42,E23
+L2519,Penser la Renaissance : notions essentielles,2024,fr,798,C31,E03
+L2520,Après la mer : perspectives,1968,ar,531,C07,E01
+L2521,Les chemins de la médina : approche critique,2001,ar,759,C03,E11
+L2522,Les réseaux de neurones : le guide complet — édition de poche,2001,fr,593,C21,E13

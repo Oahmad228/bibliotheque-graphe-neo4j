@@ -1,0 +1,40 @@
+id_categorie,nom,id_parent
+C01,Littérature,
+C02,Roman,C01
+C03,Poésie,C01
+C04,Théâtre,C01
+C05,Littérature maghrébine,C01
+C06,Science-fiction,C02
+C07,Policier,C02
+C10,Sciences,
+C11,Mathématiques,C10
+C12,Physique,C10
+C13,Biologie,C10
+C14,Chimie,C10
+C20,Informatique,
+C21,Algorithmique,C20
+C22,Programmation,C20
+C23,Bases de données,C20
+C24,NoSQL,C23
+C25,Big Data,C23
+C26,Intelligence artificielle,C20
+C27,Réseaux,C20
+C30,Sciences humaines,
+C31,Histoire,C30
+C32,Philosophie,C30
+C33,Sociologie,C30
+C34,Psychologie,C30
+C40,Économie & Gestion,
+C41,Économie,C40
+C42,Management,C40
+C43,Finance,C40
+C44,Marketing,C40
+C45,Droit,C40
+C50,Jeunesse,
+C51,Album,C50
+C52,Conte,C50
+C53,Bande dessinée,C50
+C60,Arts,
+C61,Musique,C60
+C62,Cinéma,C60
+C63,Peinture,C60
