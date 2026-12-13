@@ -8,6 +8,9 @@
 # Le mot de passe ci-dessous est un mot de passe de démonstration pour un
 # environnement local de TP ; il ne doit pas être réutilisé ailleurs.
 
+# Nom fixe : le projet reste le même quel que soit le dossier où il est copié.
+name: bibliotheque-graphe-neo4j
+
 services:
   neo4j:
     image: neo4j:5.26-community
